@@ -1,0 +1,114 @@
+{
+  "schemaVersion": 1,
+  "game": "三角洲行动",
+  "scope": "烽火地带已核实的数值型入场战备门槛（机密 / 绝密）",
+  "currencyLabel": "哈夫币",
+  "metric": "入场战备值",
+  "basis": "截至记录时公开可查的第三方攻略口径（非腾讯官方接口，也未从游戏客户端直接验证）",
+  "recordedAt": "2026-12-25T14:41:15+08:00",
+  "excluded": [
+    "普通大坝：没有已核实的数值型入场战备门槛，不写入本记录；普通大坝页面已按用户要求删除，不展示、不生成普通档方案。"
+  ],
+  "useForFutureUpdates": {
+    "reuseThisRecord": true,
+    "refreshOnlyWhen": [
+      "用户明确要求重新核对门槛",
+      "游戏版本更新或官方公告显示门槛有调整",
+      "游戏内整备界面显示的门槛与本记录不一致"
+    ],
+    "stillRequiredOnEachUpdate": "重新查询当前物价、用最新价格重算购买清单与合计；本记录只免除重复查询门槛。"
+  },
+  "modes": [
+    {
+      "id": "confidential",
+      "name": "机密",
+      "requirementType": "minimum_readiness",
+      "summary": "零号大坝 / 长弓溪谷为 112,500；航天基地 / 巴克什为 187,500。",
+      "maps": [
+        {
+          "map": "零号大坝",
+          "minimumReadiness": 112500
+        },
+        {
+          "map": "长弓溪谷",
+          "minimumReadiness": 112500
+        },
+        {
+          "map": "航天基地",
+          "minimumReadiness": 187500
+        },
+        {
+          "map": "巴克什",
+          "minimumReadiness": 187500
+        }
+      ],
+      "sourceRefs": [
+        "ntgame-beginner-2026-11-09",
+        "9game-readiness-2026-12-05",
+        "bjdgy-readiness-2026-11-21"
+      ],
+      "notes": [
+        "九游 2026-12-05 的攻略把零号大坝 / 长弓溪谷写作 11 万；NTGame 2026-11-09 与达创软件站 2026-11-21 写作 11.25 万。本记录采用较高且较常见的 112,500，达到后可同时覆盖两种写法。",
+        "九游 2026-12-05 的同一篇攻略也列出航天基地 / 巴克什 18.75 万。"
+      ]
+    },
+    {
+      "id": "top-secret",
+      "name": "绝密",
+      "requirementType": "minimum_readiness",
+      "summary": "巴克什为 550,000；航天基地为 600,000；潮汐监狱为 780,000。",
+      "maps": [
+        {
+          "map": "巴克什",
+          "minimumReadiness": 550000
+        },
+        {
+          "map": "航天基地",
+          "minimumReadiness": 600000
+        },
+        {
+          "map": "潮汐监狱",
+          "minimumReadiness": 780000
+        }
+      ],
+      "sourceRefs": [
+        "ntgame-beginner-2026-11-09",
+        "9game-readiness-2026-12-05",
+        "bjdgy-readiness-2026-11-21"
+      ],
+      "notes": [
+        "NTGame、达创软件站及九游攻略支持 60 万与 78 万档；巴克什 55 万由 NTGame、达创软件站支持。",
+        "这些是写方案时的规划门槛，最终准入以游戏内整备界面显示为准。"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "ntgame-beginner-2026-11-09",
+      "title": "新手入门与起步流程 — 三角洲行动",
+      "publisher": "NTGame",
+      "url": "https://ntgame.com/delta-force/beginner-guide/",
+      "date": "2026-11-09",
+      "dateMeaning": "页面标注的内容最后验证日期",
+      "retrievedOn": "2026-12-25"
+    },
+    {
+      "id": "9game-readiness-2026-12-05",
+      "title": "三角洲行动战备值怎么提升 门槛达标与省钱搭配",
+      "publisher": "九游 · 鹰眼",
+      "url": "https://www.9game.cn/sjzxd/12255365.html",
+      "date": "2026-12-05",
+      "dateMeaning": "发布时间",
+      "retrievedOn": "2026-12-25"
+    },
+    {
+      "id": "bjdgy-readiness-2026-11-21",
+      "title": "三角洲行动如何卡战备值",
+      "publisher": "达创软件站",
+      "url": "https://www.bjdgy.com/adjzx07/8033.html",
+      "date": "2026-11-21",
+      "dateMeaning": "更新时间",
+      "retrievedOn": "2026-12-25"
+    }
+  ]
+}

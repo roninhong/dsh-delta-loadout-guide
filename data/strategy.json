@@ -1,0 +1,181 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-29T19:46:06+08:00",
+  "scope": "三角洲行动 · 烽火地带卡战备方案的当前用户偏好与核算规则",
+  "revisionNote": "2026-12-29 第四次更新：主价格源改为 DerGame 小Der数据报的表格式行情（不再逐页查询 Orzice 全部物品）；用 DFLoadout 每小时最低挂牌价作交叉核对。沿用单枪、无甲、紫胸挂/蓝紫实用背包、每档省钱+多带出双端点。",
+  "pricing": {
+    "primaryPriceSource": {
+      "name": "DerGame 小Der数据报 · 行情表（表格式 API 响应）",
+      "url": "https://dergame.cn/",
+      "api": "POST https://dergame.cn/api/Items/search",
+      "method": "按枪械/头盔/护甲/胸挂/背包/配件表格式接口批量取数；分类接口上限100条，按 DFTTK 库缺失零件名称补查，规范化后汇总为 market-table。仅用表中的 value.new 与 combat_value，不再逐页点开 Orzice 全市场。",
+      "priceMeaning": "data[].value.new（参考价）；与 DFLoadout.gg 公开拍卖行的“最低挂牌价（每小时更新）”抽样交叉核对一致（M700 120,000、XCOG 14800）。",
+      "sourceItemCount": 823,
+      "pricedAndValuedCount": 820,
+      "retrievedAtStart": "2026-12-29T19:43:00+08:00",
+      "retrievedAtEnd": "2026-12-29T19:44:02+08:00",
+      "priceEvidence": "data/sources/market-table-2026-12-29.json",
+      "rawEvidence": ["data/sources/dergame-2026-12-29.json", "data/sources/dergame-attachments-2026-12-29.json", "data/sources/dergame-missing-parts-2026-12-29.json"],
+      "note": "先查到每日行情表 kuaika-daily（来源准星，更新到12-29 18:31），但它只提供15套精选配装与231条制造摘要，不含全量单件价格；chengluo2008 的 DerGame 看板只覆盖变卖物；kingsxiao 的 tradehouse 表停留在11-09。最终采用 DerGame 表格 API 原始响应，一次取整表而不是在 Orzice 逐项抓 819 件。Orzice 仅继续提供胸挂/背包公开的格数与负面属性。"
+    },
+    "combatValueSource": {
+      "name": "DerGame",
+      "url": "https://dergame.cn/",
+      "api": "POST https://dergame.cn/api/Items/search",
+      "field": "combat_value",
+      "sourceUpdatedAt": "2026-12-29 19:36:32",
+      "capturedAt": "2026-12-29T19:43:00–19:44:02+08:00（本轮刷新）",
+      "note": "本轮价格 value.new 与战备估值 combat_value 取同一批 DerGame 表格式响应；均为第三方参考，不保证游戏内即时可成交。失败时不得回填旧价格。"
+    },
+    "currency": "哈夫币",
+    "quantity": "1 件为一行，同枪/配件多件才拆行；本轮均为单件。"
+  },
+  "displayModes": [
+    "confidential",
+    "top-secret"
+  ],
+  "removedPages": [
+    "normal"
+  ],
+  "armor": {
+    "allowed": false,
+    "note": "不购买、不列出、不计入护甲。"
+  },
+  "wornGear": {
+    "required": [
+      "helmet",
+      "chestRig",
+      "backpack"
+    ],
+    "requiredGrades": {
+      "chestRig": {
+        "grade": 4,
+        "color": "紫"
+      },
+      "backpack": {
+        "grades": [
+          3,
+          4
+        ],
+        "colors": [
+          "蓝",
+           "紫"
+        ]
+      }
+    },
+    "note": "除头盔外，身上只带胸挂和背包，各恰好一件。胸挂仅紫色（Orzice/DerGame grade=4）；背包仅蓝色或紫色（grade=3或4）。在合规且非明显坑包的候选内，以战备达标下的省钱/容量两套目标选择。"
+  },
+  "helmet": {
+    "priority": [
+      "currentPriceAscending",
+      "hearingBonusDescending"
+    ],
+    "selectionRule": "只比较带拾音范围加成的头盔：先选当前参考价最低的；只有价格相同才选听力加成更高的。不为更高防护等级付费。",
+    "selected": {
+      "id": "1101000100402",
+      "name": "户外棒球帽（破损）",
+      "price": 7000,
+      "combatValue": 6400,
+      "hearingBonusPercent": 10,
+      "priceSource": "DerGame 行情表 value.new（源自报更新 2026-12-29 19:36:32）"
+    },
+    "evidence": [
+      {
+        "title": "Delta Force Tools：户外棒球帽（破损）装备资料，拾音范围 +10%",
+        "url": "https://deltaforcetools.gg/tw/wiki/gear/%E6%88%B7%E5%A4%96%E6%A3%92%E7%90%83%E5%B8%BD%20%28%E7%A0%B4%E6%90%8D%29"
+      },
+      {
+        "title": "17173：烽火地带局内小知识，头盔被打碎后仍保留拾音范围加成",
+        "url": "https://news.17173.com/content/11012026/100720117.shtml"
+      }
+    ]
+  },
+  "guns": {
+    "countPerPlan": 1,
+    "maxCount": 1,
+    "singleGunPreference": "为本局战利品保留另一个主武器槽位；本轮所有档位都找到了可达标的单枪方案，所以全部方案严格只列一把。",
+    "fallback": "若未来版本单枪无法达到门槛，先在该武器允许配件内继续寻找，再考虑用更高合规胸挂/背包补足；仍不能达标才重新征询是否允许第二把枪。",
+    "strongPool": [
+      "K437突击步枪",
+      "K416突击步枪",
+      "SR-25射手步枪",
+      "M700狙击步枪"
+    ],
+    "strongPoolBasis": [
+      {
+        "title": "九游：S12赛季版本答案武器推荐（2026-12-10）",
+        "url": "https://9game.cn/sjzxd/12270604.html",
+        "note": "第三方梯度点名 K437、K416、SR-25、M700；不是官方排名。"
+      }
+    ],
+    "attachmentsAllowed": true,
+    "attachmentRule": "每把枪只带一件主武器；可在枪口、枪管、枪托、弹匣、护木、瞄具、前握把、后握把、功能配件九类中每类至多选一件可核实的兼容配件。",
+    "compatibility": {
+      "source": "DFTTK v3 SOL 零件库",
+      "url": "https://dfttk.com/data/v3/library/sol.json",
+      "datasetVersion": "20261210-midseason-balance.1",
+      "rule": "配件的 library weaponIds 必须包含所属枪械 ID，且只取已取得 Orzice 价格和 DerGame 战备估值的配件。"
+    },
+    "currentSelection": "低门槛 M700；绝密省钱 550k/600k 用 SR-25、780k 也用 SR-25；绝密多带出 550k 用 M700、600k 用 K437、780k 用 SR-25。K416 仍在候选池但本轮未入选；不同档位不再固定同一把枪。"
+  },
+  "lootCapacity": {
+    "metric": "总格数 = 胸挂格数 + 背包格数（按 Orzice 当前物品详情页的格数；不含口袋/安全箱，也不保证每件战利品都能无损摆下）",
+    "objective": "同时追求低入场参考价与高可携出容量；每个档位给“省钱”和“多带出”两个非支配端点，不用任意权重合成一个分数。",
+    "variants": {
+      "save": "实用布局背包池内，满足该档缓冲搜索线的最低合计参考价方案，再以容量作为说明。",
+      "carry": "实用布局背包池内，最大化胸挂+背包总格数（45格），同容量取更便宜的组合；当前为 GIR野战胸挂20格 + GT1户外登山包25格。"
+    },
+    "practicalBackpackPool": {
+      "allowed": [
+        "GA野战背包",
+        "GT1户外登山包",
+        "D2战术登山包",
+        "野战徒步背包"
+      ],
+      "reason": "按公开评论筛掉明确因布局碎裂/体型暴露/容量偏低而不利带出的蓝色或紫色包；保留 GA（蓝色20格、4×5）、GT1户外（紫色25格、5×5）、D2（紫色24格、4×6）和野战徒步（紫色24格、性价比）。",
+      "excludedExamples": [
+        "生存战术背包：标称28格但分隔碎片化严重",
+        "MAP侦察背包：24格但布局受限、评论评价为坑包",
+        "雨林猎手背包：21格但狭长外形暴露风险高",
+        "大型登山包/DASH/3H战术背包等：容量较小或未被列为带出优先的推荐款"
+      ],
+      "reviews": [
+        "https://news.17173.com/content/02242026/130639443.shtml",
+        "https://news.17173.com/content/05172026/180724818.shtml"
+      ],
+      "note": "这是基于公开评论的实用筛选，不是官方评级；所有合规颜色条目仍留在原始价格快照与研究前沿中。"
+    },
+    "currentBagFacts": {
+      "蓝色GA野战背包": {"grade": 3, "price": 23200, "capacity": 20, "mobility": "无减速记录"},
+      "紫色GT1户外登山包": {"grade": 4, "price": 55000, "capacity": 25, "mobility": "移动速度 -1%"},
+      "紫色D2战术登山包": {"grade": 4, "price": 52800, "capacity": 24, "mobility": "移动速度 -1%"},
+      "紫色野战徒步背包": {"grade": 4, "price": 29100, "capacity": 24, "mobility": "移动速度 -2%"}
+    },
+    "currentChestRigFacts": {
+      "强袭战术背心": {"grade": 4, "price": 25300, "capacity": 14, "combatValue": 24600, "modifier": "瞄准速度 -1%"},
+      "突击者战术背心": {"grade": 4, "price": 57300, "capacity": 16, "combatValue": 57000, "modifier": "移动速度 -1%"},
+      "DRC先进侦察胸挂": {"grade": 4, "price": 92000, "capacity": 17, "combatValue": 87700, "modifier": "无减速记录"},
+      "GIR野战胸挂": {"grade": 4, "price": 124200, "capacity": 20, "combatValue": 119800, "modifier": "无减速记录"}
+    },
+    "capacityEvidence": "data/sources/orzice-containers-2026-12-29.json（仅14件合规胸挂/背包的公开详情格数与负面属性，不使用其中的价格）"
+  },
+  "objective": {
+    "hardConstraints": "只保留机密/绝密；无护甲；头盔为规则指定款；胸挂grade4、背包grade3/4且属于实用布局池；恰好一把强枪；配件按类别唯一且兼容；总战备估值≥缓冲搜索线。",
+    "bufferFloors": {
+      "confidential-112500": 115000,
+      "confidential-187500": 200000,
+      "top-secret-550000": 557000,
+      "top-secret-600000": 606000,
+      "top-secret-780000": 788000
+    },
+    "method": "单枪：九类配件逐类选择并保留(价格,战备) Pareto 前沿；合规穿戴物组成(价格,战备,总格数)候选。对每个容量保留最便宜达标组合，再按价格升序、容量递增筛选非支配点，形成“省钱—多带出”前沿。",
+    "bufferExplanation": "缓冲搜索线是本轮自定的规划参数，不是官方门槛；实际缓冲=实算战备−官方门槛，随离散候选不同。"
+  },
+  "limits": [
+    "DerGame 表格式行情 value.new 是第三方参考价；与 DFLoadout.gg 拍卖行“最低挂牌价（每小时更新）”的抽样 (M700=120,000、XCOG=14800) 一致，但它不是 Orzice 的当前成交价，两者口径不同（如 XCOG Orzice 12-28 约47,261、DerGame/DFLoadout最低挂牌14,800）。本轮明确采用 DerGame 表价格用于低买入成本；实际交易所以游戏内为准。",
+    "战备估值与价格同取 DerGame 2026-12-29 19:36:32 更新数据；抓取于19:43:00–19:44:03。第三方数据可能延迟、个别价差或缺失。",
+    "胸挂/背包总格数来自 Orzice 当前物品详情的“背包格数”，只是容量上界代理；实际带出取决于战利品形状、撤离与敌对风险；已按社区评测避开明显碎片化/暴露包，但未做逐件装箱求解。",
+    "不保证移速/瞄准惩罚对实战无影响；清单逐项标出这些负面属性供选择。",
+    "不计子弹、药品、维修、手续费；不判断库存、限购或账号解锁。"
+  ]
+}

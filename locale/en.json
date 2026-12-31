@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Delta Force loadout purchase guide",
+    "description": "Opens a persistent page from the left sidebar entry \"Loadout purchase guide\". It shows single-gun Confidential and Top Secret plans with low-cost and maximum-practical-carry variants (10 plans, 81 purchase steps). A button on the page manually fetches the latest DerGame tabular market data and recalculates every plan; nothing is fetched automatically, and no keys or accounts are read. Every row shows readiness value, price, and difference. Plans use no armor, a fixed hearing headset, a purple chest rig and a blue-or-purple backpack. Page, data and instructions are portable; disabling or uninstalling removes only this plugin's entry and page."
+  }
+}

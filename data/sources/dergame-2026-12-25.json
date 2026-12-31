@@ -1,0 +1,6614 @@
+{
+  "endpoint": "https://dergame.cn/api/Items/search",
+  "queriedAt": "2026-12-25T08:38:18.519Z",
+  "responses": {
+    "guns": {
+      "request": {
+        "type": [
+          "枪械"
+        ]
+      },
+      "code": 0,
+      "updateTime": "2026-12-25 16:12:52",
+      "msg": "获取成功",
+      "data": [
+        {
+          "id": "18020000001",
+          "name": "MP5冲锋枪",
+          "grade": "0",
+          "primary": "枪械",
+          "second": "冲锋枪",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/18020000001.png",
+          "length": "4",
+          "width": "2",
+          "combat_value": 41700,
+          "dept_value": null,
+          "value": {
+            "new": 44500,
+            "7zf": 0,
+            "7df": -15.79,
+            "7top": 44500,
+            "7down": 38432
+          }
+        },
+        {
+          "id": "18020000002",
+          "name": "P90冲锋枪",
+          "grade": "0",
+          "primary": "枪械",
+          "second": "冲锋枪",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/18020000002.png",
+          "length": "4",
+          "width": "2",
+          "combat_value": 64300,
+          "dept_value": null,
+          "value": {
+            "new": 51800,
+            "7zf": 17.67,
+            "7df": 0,
+            "7top": 60955,
+            "7down": 51800
+          }
+        },
+        {
+          "id": "18020000003",
+          "name": "Vector冲锋枪",
+          "grade": "0",
+          "primary": "枪械",
+          "second": "冲锋枪",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/18020000003.png",
+          "length": "4",
+          "width": "2",
+          "combat_value": 166100,
+          "dept_value": null,
+          "value": {
+            "new": 151200,
+            "7zf": 6.91,
+            "7df": 0,
+            "7top": 161655,
+            "7down": 151200
+          }
+        },
+        {
+          "id": "18020000004",
+          "name": "UZI冲锋枪",
+          "grade": "0",
+          "primary": "枪械",
+          "second": "冲锋枪",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/18020000004.png",
+          "length": "3",
+          "width": "2",
+          "combat_value": 11700,
+          "dept_value": null,
+          "value": {
+            "new": 12000,
+            "7zf": 0.55,
+            "7df": 0,
+            "7top": 12066,
+            "7down": 12000
+          }
+        },
+        {
+          "id": "18020000005",
+          "name": "野牛冲锋枪",
+          "grade": "0",
+          "primary": "枪械",
+          "second": "冲锋枪",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/18020000005.png",
+          "length": "4",
+          "width": "2",
+          "combat_value": 11700,
+          "dept_value": null,
+          "value": {
+            "new": 12100,
+            "7zf": 0.03,
+            "7df": 0,
+            "7top": 12104,
+            "7down": 12100
+          }
+        },
+        {
+          "id": "18020000006",
+          "name": "SMG-45冲锋枪",
+          "grade": "0",
+          "primary": "枪械",
+          "second": "冲锋枪",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/18020000006.png",
+          "length": "4",
+          "width": "2",
+          "combat_value": 49300,
+          "dept_value": null,
+          "value": {
+            "new": 50200,
+            "7zf": 0,
+            "7df": -2.96,
+            "7top": 50200,
+            "7down": 48756
+          }
+        },
+        {
+          "id": "18020000008",
+          "name": "SR-3M紧凑突击步枪",
+          "grade": "0",
+          "primary": "枪械",
+          "second": "冲锋枪",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/18020000008.png",
+          "length": "4",
+          "width": "2",
+          "combat_value": 89800,
+          "dept_value": null,
+          "value": {
+            "new": 75600,
+            "7zf": 4.13,
+            "7df": 0,
+            "7top": 78723,
+            "7down": 75600
+          }
+        },
+        {
+          "id": "18020000009",
+          "name": "勇士冲锋枪",
+          "grade": "0",
+          "primary": "枪械",
+          "second": "冲锋枪",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/18020000009.png",
+          "length": "4",
+          "width": "2",
+          "combat_value": 43200,
+          "dept_value": null,
+          "value": {
+            "new": 47100,
+            "7zf": 0,
+            "7df": -23.83,
+            "7top": 47100,
+            "7down": 38035
+          }
+        },
+        {
+          "id": "18020000010",
+          "name": "MP7冲锋枪",
+          "grade": "0",
+          "primary": "枪械",
+          "second": "冲锋枪",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/18020000010.png",
+          "length": "4",
+          "width": "2",
+          "combat_value": 174400,
+          "dept_value": null,
+          "value": {
+            "new": 166800,
+            "7zf": 9.42,
+            "7df": 0,
+            "7top": 182515,
+            "7down": 166800
+          }
+        },
+        {
+          "id": "18020000011",
+          "name": "QCQ171冲锋枪",
+          "grade": "0",
+          "primary": "枪械",
+          "second": "冲锋枪",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/18020000011.png",
+          "length": "4",
+          "width": "2",
+          "combat_value": 97500,
+          "dept_value": null,
+          "value": {
+            "new": 90800,
+            "7zf": 26.74,
+            "7df": 0,
+            "7top": 115083,
+            "7down": 90800
+          }
+        },
+        {
+          "id": "18020000012",
+          "name": "MK4冲锋枪",
+          "grade": "0",
+          "primary": "枪械",
+          "second": "冲锋枪",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/18020000012.png",
+          "length": "4",
+          "width": "2",
+          "combat_value": 146100,
+          "dept_value": null,
+          "value": {
+            "new": 135200,
+            "7zf": 77.07,
+            "7df": 0,
+            "7top": 239393,
+            "7down": 135200
+          }
+        },
+        {
+          "id": "18020000046",
+          "name": "汤姆逊冲锋枪",
+          "grade": "0",
+          "primary": "枪械",
+          "second": "冲锋枪",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/18020000046.png",
+          "length": "4",
+          "width": "2",
+          "combat_value": 46623,
+          "dept_value": null,
+          "value": {
+            "new": 48615,
+            "7zf": 9.38,
+            "7df": -3.23,
+            "7top": 53175,
+            "7down": 47095
+          }
+        },
+        {
+          "id": "18070000002",
+          "name": "QSZ92G",
+          "grade": "0",
+          "primary": "枪械",
+          "second": "手枪",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/18070000002.png",
+          "length": "2",
+          "width": "1",
+          "combat_value": 4700,
+          "dept_value": null,
+          "value": {
+            "new": 4800,
+            "7zf": 4.17,
+            "7df": 0,
+            "7top": 5000,
+            "7down": 4800
+          }
+        },
+        {
+          "id": "18070000003",
+          "name": ".357左轮",
+          "grade": "0",
+          "primary": "枪械",
+          "second": "手枪",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/18070000003.png",
+          "length": "2",
+          "width": "1",
+          "combat_value": 13300,
+          "dept_value": null,
+          "value": {
+            "new": 13900,
+            "7zf": 1.65,
+            "7df": 0,
+            "7top": 14130,
+            "7down": 13900
+          }
+        },
+        {
+          "id": "18070000004",
+          "name": "沙漠之鹰",
+          "grade": "0",
+          "primary": "枪械",
+          "second": "手枪",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/18070000004.png",
+          "length": "2",
+          "width": "1",
+          "combat_value": 13800,
+          "dept_value": null,
+          "value": {
+            "new": 13300,
+            "7zf": 18.87,
+            "7df": -36.97,
+            "7top": 15810,
+            "7down": 9710
+          }
+        },
+        {
+          "id": "18070000005",
+          "name": "G18",
+          "grade": "0",
+          "primary": "枪械",
+          "second": "手枪",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/18070000005.png",
+          "length": "2",
+          "width": "1",
+          "combat_value": 18400,
+          "dept_value": null,
+          "value": {
+            "new": 19100,
+            "7zf": 1.54,
+            "7df": 0,
+            "7top": 19395,
+            "7down": 19100
+          }
+        },
+        {
+          "id": "18070000006",
+          "name": "93R",
+          "grade": "0",
+          "primary": "枪械",
+          "second": "手枪",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/18070000006.png",
+          "length": "2",
+          "width": "1",
+          "combat_value": 14800,
+          "dept_value": null,
+          "value": {
+            "new": 15600,
+            "7zf": 0,
+            "7df": -13.99,
+            "7top": 15600,
+            "7down": 13685
+          }
+        },
+        {
+          "id": "18070000010",
+          "name": "G17",
+          "grade": "0",
+          "primary": "枪械",
+          "second": "手枪",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/18070000010.png",
+          "length": "2",
+          "width": "1",
+          "combat_value": 4700,
+          "dept_value": null,
+          "value": {
+            "new": 5000,
+            "7zf": 0,
+            "7df": -4.17,
+            "7top": 5000,
+            "7down": 4800
+          }
+        },
+        {
+          "id": "18070000033",
+          "name": "M1911",
+          "grade": "0",
+          "primary": "枪械",
+          "second": "手枪",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/18070000033.png",
+          "length": "2",
+          "width": "1",
+          "combat_value": 12500,
+          "dept_value": null,
+          "value": {
+            "new": 10300,
+            "7zf": 0,
+            "7df": -21.32,
+            "7top": 10300,
+            "7down": 8490
+          }
+        },
+        {
+          "id": "18010000001",
+          "name": "M4A1突击步枪",
+          "grade": "0",
+          "primary": "枪械",
+          "second": "步枪",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/18010000001.png",
+          "length": "5",
+          "width": "2",
+          "combat_value": 110300,
+          "dept_value": null,
+          "value": {
+            "new": 183300,
+            "7zf": 0,
+            "7df": -97.49,
+            "7top": 183300,
+            "7down": 92813
+          }
+        },
+        {
+          "id": "18010000006",
+          "name": "AKM突击步枪",
+          "grade": "0",
+          "primary": "枪械",
+          "second": "步枪",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/18010000006.png",
+          "length": "5",
+          "width": "2",
+          "combat_value": 87700,
+          "dept_value": null,
+          "value": {
+            "new": 72000,
+            "7zf": 12.66,
+            "7df": 0,
+            "7top": 81112,
+            "7down": 72000
+          }
+        },
+        {
+          "id": "18010000008",
+          "name": "QBZ95-1突击步枪",
+          "grade": "0",
+          "primary": "枪械",
+          "second": "步枪",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/18010000008.png",
+          "length": "5",
+          "width": "2",
+          "combat_value": 42400,
+          "dept_value": null,
+          "value": {
+            "new": 46600,
+            "7zf": 0,
+            "7df": -19.97,
+            "7top": 46600,
+            "7down": 38843
+          }
+        },
+        {
+          "id": "18010000010",
+          "name": "AKS-74U突击步枪",
+          "grade": "0",
+          "primary": "枪械",
+          "second": "步枪",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/18010000010.png",
+          "length": "5",
+          "width": "2",
+          "combat_value": 11700,
+          "dept_value": null,
+          "value": {
+            "new": 12000,
+            "7zf": 0.57,
+            "7df": 0,
+            "7top": 12068,
+            "7down": 12000
+          }
+        },
+        {
+          "id": "18010000012",
+          "name": "ASh-12战斗步枪",
+          "grade": "0",
+          "primary": "枪械",
+          "second": "步枪",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/18010000012.png",
+          "length": "5",
+          "width": "2",
+          "combat_value": 246800,
+          "dept_value": null,
+          "value": {
+            "new": 224000,
+            "7zf": 19.05,
+            "7df": 0,
+            "7top": 266681,
+            "7down": 224000
+          }
+        },
+        {
+          "id": "18010000013",
+          "name": "K416突击步枪",
+          "grade": "0",
+          "primary": "枪械",
+          "second": "步枪",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/18010000013.png",
+          "length": "5",
+          "width": "2",
+          "combat_value": 182900,
+          "dept_value": null,
+          "value": {
+            "new": 169800,
+            "7zf": 12.52,
+            "7df": 0,
+            "7top": 191064,
+            "7down": 169800
+          }
+        },
+        {
+          "id": "18010000014",
+          "name": "M16A4突击步枪",
+          "grade": "0",
+          "primary": "枪械",
+          "second": "步枪",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/18010000014.png",
+          "length": "5",
+          "width": "2",
+          "combat_value": 11600,
+          "dept_value": null,
+          "value": {
+            "new": 12200,
+            "7zf": 0.78,
+            "7df": -13.49,
+            "7top": 12295,
+            "7down": 10750
+          }
+        },
+        {
+          "id": "18010000015",
+          "name": "AUG突击步枪",
+          "grade": "0",
+          "primary": "枪械",
+          "second": "步枪",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/18010000015.png",
+          "length": "4",
+          "width": "2",
+          "combat_value": 111900,
+          "dept_value": null,
+          "value": {
+            "new": 140400,
+            "7zf": 0,
+            "7df": -39.16,
+            "7top": 140400,
+            "7down": 100894
+          }
+        },
+        {
+          "id": "18010000016",
+          "name": "M7战斗步枪",
+          "grade": "0",
+          "primary": "枪械",
+          "second": "步枪",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/18010000016.png",
+          "length": "5",
+          "width": "2",
+          "combat_value": 250000,
+          "dept_value": null,
+          "value": {
+            "new": 235000,
+            "7zf": 15.96,
+            "7df": 0,
+            "7top": 272499,
+            "7down": 235000
+          }
+        },
+        {
+          "id": "18010000017",
+          "name": "SG552突击步枪",
+          "grade": "0",
+          "primary": "枪械",
+          "second": "步枪",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/18010000017.png",
+          "length": "5",
+          "width": "2",
+          "combat_value": 41700,
+          "dept_value": null,
+          "value": {
+            "new": 48400,
+            "7zf": 0,
+            "7df": -23.92,
+            "7top": 48400,
+            "7down": 39059
+          }
+        },
+        {
+          "id": "18010000018",
+          "name": "AK-12突击步枪",
+          "grade": "0",
+          "primary": "枪械",
+          "second": "步枪",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/18010000018.png",
+          "length": "5",
+          "width": "2",
+          "combat_value": 83900,
+          "dept_value": null,
+          "value": {
+            "new": 94700,
+            "7zf": 0,
+            "7df": -36.66,
+            "7top": 94700,
+            "7down": 69297
+          }
+        },
+        {
+          "id": "18010000021",
+          "name": "SCARH战斗步枪",
+          "grade": "0",
+          "primary": "枪械",
+          "second": "步枪",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/18010000021.png",
+          "length": "5",
+          "width": "2",
+          "combat_value": 107800,
+          "dept_value": null,
+          "value": {
+            "new": 96300,
+            "7zf": 21.89,
+            "7df": 0,
+            "7top": 117380,
+            "7down": 96300
+          }
+        },
+        {
+          "id": "18010000023",
+          "name": "G3战斗步枪",
+          "grade": "0",
+          "primary": "枪械",
+          "second": "步枪",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/18010000023.png",
+          "length": "5",
+          "width": "2",
+          "combat_value": 50300,
+          "dept_value": null,
+          "value": {
+            "new": 53100,
+            "7zf": 0,
+            "7df": -6.17,
+            "7top": 53100,
+            "7down": 50012
+          }
+        },
+        {
+          "id": "18010000024",
+          "name": "PTR-32突击步枪",
+          "grade": "0",
+          "primary": "枪械",
+          "second": "步枪",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/18010000024.png",
+          "length": "5",
+          "width": "2",
+          "combat_value": 42600,
+          "dept_value": null,
+          "value": {
+            "new": 45800,
+            "7zf": 0,
+            "7df": -19.81,
+            "7top": 45800,
+            "7down": 38228
+          }
+        },
+        {
+          "id": "18010000031",
+          "name": "CAR-15突击步枪",
+          "grade": "0",
+          "primary": "枪械",
+          "second": "步枪",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/18010000031.png",
+          "length": "5",
+          "width": "2",
+          "combat_value": 11700,
+          "dept_value": null,
+          "value": {
+            "new": 12300,
+            "7zf": 0.03,
+            "7df": -9.01,
+            "7top": 12304,
+            "7down": 11283
+          }
+        },
+        {
+          "id": "18010000037",
+          "name": "AS Val突击步枪",
+          "grade": "0",
+          "primary": "枪械",
+          "second": "步枪",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/18010000037.png",
+          "length": "5",
+          "width": "2",
+          "combat_value": 199000,
+          "dept_value": null,
+          "value": {
+            "new": 183300,
+            "7zf": 34.33,
+            "7df": 0,
+            "7top": 246231,
+            "7down": 183300
+          }
+        },
+        {
+          "id": "18010000038",
+          "name": "腾龙突击步枪",
+          "grade": "0",
+          "primary": "枪械",
+          "second": "步枪",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/18010000038.png",
+          "length": "5",
+          "width": "2",
+          "combat_value": 109900,
+          "dept_value": null,
+          "value": {
+            "new": 90100,
+            "7zf": 16.71,
+            "7df": 0,
+            "7top": 105152,
+            "7down": 90100
+          }
+        },
+        {
+          "id": "18010000040",
+          "name": "K437突击步枪",
+          "grade": "0",
+          "primary": "枪械",
+          "second": "步枪",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/18010000040.png",
+          "length": "5",
+          "width": "2",
+          "combat_value": 239400,
+          "dept_value": null,
+          "value": {
+            "new": 219000,
+            "7zf": 14.67,
+            "7df": 0,
+            "7top": 251119,
+            "7down": 219000
+          }
+        },
+        {
+          "id": "18010000042",
+          "name": "KC17突击步枪",
+          "grade": "0",
+          "primary": "枪械",
+          "second": "步枪",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/18010000042.png",
+          "length": "5",
+          "width": "2",
+          "combat_value": 233200,
+          "dept_value": null,
+          "value": {
+            "new": 214700,
+            "7zf": 26.89,
+            "7df": 0,
+            "7top": 272431,
+            "7down": 214700
+          }
+        },
+        {
+          "id": "18010000043",
+          "name": "MK47突击步枪",
+          "grade": "0",
+          "primary": "枪械",
+          "second": "步枪",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/18010000043.png",
+          "length": "5",
+          "width": "2",
+          "combat_value": 161600,
+          "dept_value": null,
+          "value": {
+            "new": 154600,
+            "7zf": 0.03,
+            "7df": 0,
+            "7top": 154646,
+            "7down": 154600
+          }
+        },
+        {
+          "id": "18010000044",
+          "name": "MCX LT突击步枪",
+          "grade": "0",
+          "primary": "枪械",
+          "second": "步枪",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/18010000044.png",
+          "length": "5",
+          "width": "2",
+          "combat_value": 96200,
+          "dept_value": null,
+          "value": {
+            "new": 214700,
+            "7zf": 0,
+            "7df": -134.1,
+            "7top": 214700,
+            "7down": 91714
+          }
+        },
+        {
+          "id": "18010000045",
+          "name": "AR57突击步枪",
+          "grade": "0",
+          "primary": "枪械",
+          "second": "步枪",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/18010000045.png",
+          "length": "5",
+          "width": "2",
+          "combat_value": 196700,
+          "dept_value": null,
+          "value": {
+            "new": 186600,
+            "7zf": 31.48,
+            "7df": 0,
+            "7top": 245341,
+            "7down": 186600
+          }
+        },
+        {
+          "id": "18010000049",
+          "name": "RM277突击步枪",
+          "grade": "0",
+          "primary": "枪械",
+          "second": "步枪",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/18010000049.png",
+          "length": "5",
+          "width": "2",
+          "combat_value": 113200,
+          "dept_value": null,
+          "value": {
+            "new": 92800,
+            "7zf": 20.6,
+            "7df": 0,
+            "7top": 111915,
+            "7down": 92800
+          }
+        },
+        {
+          "id": "18010000051",
+          "name": "MDR战斗步枪",
+          "grade": "0",
+          "primary": "枪械",
+          "second": "步枪",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/18010000051.png",
+          "length": "5",
+          "width": "2",
+          "combat_value": 159342,
+          "dept_value": null,
+          "value": {
+            "new": 140498,
+            "7zf": 7.41,
+            "7df": -3.85,
+            "7top": 150908,
+            "7down": 135293
+          }
+        },
+        {
+          "id": "18010000052",
+          "name": "AN94突击步枪",
+          "grade": "0",
+          "primary": "枪械",
+          "second": "步枪",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/18010000052.png",
+          "length": "5",
+          "width": "2",
+          "combat_value": 101660,
+          "dept_value": null,
+          "value": {
+            "new": 102462,
+            "7zf": 29.43,
+            "7df": 0,
+            "7top": 132612,
+            "7down": 102462
+          }
+        },
+        {
+          "id": "18150000001",
+          "name": "复合弓",
+          "grade": "0",
+          "primary": "枪械",
+          "second": "特殊武器",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/18150000001.png",
+          "length": "4",
+          "width": "2",
+          "combat_value": 117100,
+          "dept_value": null,
+          "value": {
+            "new": 117000,
+            "7zf": 2.56,
+            "7df": -5.41,
+            "7top": 120000,
+            "7down": 111000
+          }
+        },
+        {
+          "id": "18060000007",
+          "name": "SV-98狙击步枪",
+          "grade": "0",
+          "primary": "枪械",
+          "second": "狙击步枪",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/18060000007.png",
+          "length": "6",
+          "width": "1",
+          "combat_value": 99600,
+          "dept_value": null,
+          "value": {
+            "new": 126000,
+            "7zf": 0,
+            "7df": -2.44,
+            "7top": 126000,
+            "7down": 123000
+          }
+        },
+        {
+          "id": "18060000008",
+          "name": "R93狙击步枪",
+          "grade": "0",
+          "primary": "枪械",
+          "second": "狙击步枪",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/18060000008.png",
+          "length": "5",
+          "width": "1",
+          "combat_value": 95700,
+          "dept_value": null,
+          "value": {
+            "new": 120000,
+            "7zf": 0,
+            "7df": -2.56,
+            "7top": 120000,
+            "7down": 117000
+          }
+        },
+        {
+          "id": "18060000009",
+          "name": "M700狙击步枪",
+          "grade": "0",
+          "primary": "枪械",
+          "second": "狙击步枪",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/18060000009.png",
+          "length": "5",
+          "width": "1",
+          "combat_value": 114600,
+          "dept_value": null,
+          "value": {
+            "new": 108000,
+            "7zf": 11.11,
+            "7df": -5.88,
+            "7top": 120000,
+            "7down": 102000
+          }
+        },
+        {
+          "id": "18060000011",
+          "name": "AWM狙击步枪",
+          "grade": "0",
+          "primary": "枪械",
+          "second": "狙击步枪",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/18060000011.png",
+          "length": "6",
+          "width": "1",
+          "combat_value": 738300,
+          "dept_value": null,
+          "value": {
+            "new": 838400,
+            "7zf": 0,
+            "7df": -1.8,
+            "7top": 838400,
+            "7down": 823579
+          }
+        },
+        {
+          "id": "18060000033",
+          "name": "M82狙击步枪",
+          "grade": "0",
+          "primary": "枪械",
+          "second": "狙击步枪",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/18060000033.png",
+          "length": "6",
+          "width": "2",
+          "combat_value": 271000,
+          "dept_value": null,
+          "value": {
+            "new": 281900,
+            "7zf": 2.64,
+            "7df": -15.15,
+            "7top": 289339,
+            "7down": 244819
+          }
+        },
+        {
+          "id": "18050000002",
+          "name": "Mini-14射手步枪",
+          "grade": "0",
+          "primary": "枪械",
+          "second": "精确射手步枪",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/18050000002.png",
+          "length": "5",
+          "width": "2",
+          "combat_value": 38100,
+          "dept_value": null,
+          "value": {
+            "new": 39600,
+            "7zf": 0.17,
+            "7df": -7.24,
+            "7top": 39668,
+            "7down": 36928
+          }
+        },
+        {
+          "id": "18050000003",
+          "name": "VSS射手步枪",
+          "grade": "0",
+          "primary": "枪械",
+          "second": "精确射手步枪",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/18050000003.png",
+          "length": "5",
+          "width": "2",
+          "combat_value": 46800,
+          "dept_value": null,
+          "value": {
+            "new": 50100,
+            "7zf": 0,
+            "7df": -10.99,
+            "7top": 50100,
+            "7down": 45138
+          }
+        },
+        {
+          "id": "18050000004",
+          "name": "SVD狙击步枪",
+          "grade": "0",
+          "primary": "枪械",
+          "second": "精确射手步枪",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/18050000004.png",
+          "length": "5",
+          "width": "2",
+          "combat_value": 105800,
+          "dept_value": null,
+          "value": {
+            "new": 94500,
+            "7zf": 14.29,
+            "7df": -2.94,
+            "7top": 108000,
+            "7down": 91800
+          }
+        },
+        {
+          "id": "18050000005",
+          "name": "M14射手步枪",
+          "grade": "0",
+          "primary": "枪械",
+          "second": "精确射手步枪",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/18050000005.png",
+          "length": "5",
+          "width": "2",
+          "combat_value": 145900,
+          "dept_value": null,
+          "value": {
+            "new": 131800,
+            "7zf": 0.04,
+            "7df": 0,
+            "7top": 131850,
+            "7down": 131800
+          }
+        },
+        {
+          "id": "18050000006",
+          "name": "SKS射手步枪",
+          "grade": "0",
+          "primary": "枪械",
+          "second": "精确射手步枪",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/18050000006.png",
+          "length": "5",
+          "width": "2",
+          "combat_value": 39700,
+          "dept_value": null,
+          "value": {
+            "new": 40500,
+            "7zf": 0,
+            "7df": -2.27,
+            "7top": 40500,
+            "7down": 39600
+          }
+        },
+        {
+          "id": "18050000007",
+          "name": "SR-25射手步枪",
+          "grade": "0",
+          "primary": "枪械",
+          "second": "精确射手步枪",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/18050000007.png",
+          "length": "6",
+          "width": "2",
+          "combat_value": 273100,
+          "dept_value": null,
+          "value": {
+            "new": 244500,
+            "7zf": 19.2,
+            "7df": 0,
+            "7top": 291443,
+            "7down": 244500
+          }
+        },
+        {
+          "id": "18050000008",
+          "name": "SR9射手步枪",
+          "grade": "0",
+          "primary": "枪械",
+          "second": "精确射手步枪",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/18050000008.png",
+          "length": "5",
+          "width": "2",
+          "combat_value": 10500,
+          "dept_value": null,
+          "value": {
+            "new": 11200,
+            "7zf": 0.45,
+            "7df": -3.7,
+            "7top": 11250,
+            "7down": 10800
+          }
+        },
+        {
+          "id": "18050000031",
+          "name": "PSG-1射手步枪",
+          "grade": "0",
+          "primary": "枪械",
+          "second": "精确射手步枪",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/18050000031.png",
+          "length": "5",
+          "width": "2",
+          "combat_value": 96500,
+          "dept_value": null,
+          "value": {
+            "new": 81000,
+            "7zf": 26.67,
+            "7df": 0,
+            "7top": 102600,
+            "7down": 81000
+          }
+        },
+        {
+          "id": "18050000032",
+          "name": "杠杆式步枪",
+          "grade": "0",
+          "primary": "枪械",
+          "second": "精确射手步枪",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/18050000032.png",
+          "length": "5",
+          "width": "1",
+          "combat_value": 20700,
+          "dept_value": null,
+          "value": {
+            "new": 43400,
+            "7zf": 1.51,
+            "7df": -5.81,
+            "7top": 44055,
+            "7down": 41015
+          }
+        },
+        {
+          "id": "18050000033",
+          "name": "SVCH精确射手步枪",
+          "grade": "0",
+          "primary": "枪械",
+          "second": "精确射手步枪",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/18050000033.png",
+          "length": "5",
+          "width": "2",
+          "combat_value": 78500,
+          "dept_value": null,
+          "value": {
+            "new": 67600,
+            "7zf": 7.74,
+            "7df": 0,
+            "7top": 72833,
+            "7down": 67600
+          }
+        },
+        {
+          "id": "18040000001",
+          "name": "PKM通用机枪",
+          "grade": "0",
+          "primary": "枪械",
+          "second": "轻机枪",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/18040000001.png",
+          "length": "5",
+          "width": "2",
+          "combat_value": 85700,
+          "dept_value": null,
+          "value": {
+            "new": 72900,
+            "7zf": 8.41,
+            "7df": 0,
+            "7top": 79033,
+            "7down": 72900
+          }
+        },
+        {
+          "id": "18040000002",
+          "name": "M249轻机枪",
+          "grade": "0",
+          "primary": "枪械",
+          "second": "轻机枪",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/18040000002.png",
+          "length": "6",
+          "width": "2",
+          "combat_value": 51600,
+          "dept_value": null,
+          "value": {
+            "new": 45600,
+            "7zf": 0.15,
+            "7df": 0,
+            "7top": 45668,
+            "7down": 45600
+          }
+        },
+        {
+          "id": "18040000003",
+          "name": "M250通用机枪",
+          "grade": "0",
+          "primary": "枪械",
+          "second": "轻机枪",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/18040000003.png",
+          "length": "6",
+          "width": "2",
+          "combat_value": 256000,
+          "dept_value": null,
+          "value": {
+            "new": 261800,
+            "7zf": 0,
+            "7df": -19.52,
+            "7top": 261800,
+            "7down": 219049
+          }
+        },
+        {
+          "id": "18040000004",
+          "name": "QJB201轻机枪",
+          "grade": "0",
+          "primary": "枪械",
+          "second": "轻机枪",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/18040000004.png",
+          "length": "4",
+          "width": "5",
+          "combat_value": 95600,
+          "dept_value": null,
+          "value": {
+            "new": 85100,
+            "7zf": 7.16,
+            "7df": -3.69,
+            "7top": 91193,
+            "7down": 82073
+          }
+        },
+        {
+          "id": "18030000001",
+          "name": "M1014霰弹枪",
+          "grade": "0",
+          "primary": "枪械",
+          "second": "霰弹枪",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/18030000001.png",
+          "length": "5",
+          "width": "2",
+          "combat_value": 25800,
+          "dept_value": null,
+          "value": {
+            "new": 26500,
+            "7zf": 0.33,
+            "7df": -3.83,
+            "7top": 26588,
+            "7down": 25523
+          }
+        },
+        {
+          "id": "18030000002",
+          "name": "S12K霰弹枪",
+          "grade": "0",
+          "primary": "枪械",
+          "second": "霰弹枪",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/18030000002.png",
+          "length": "5",
+          "width": "2",
+          "combat_value": 39800,
+          "dept_value": null,
+          "value": {
+            "new": 40800,
+            "7zf": 0,
+            "7df": -3.04,
+            "7top": 40800,
+            "7down": 39595
+          }
+        },
+        {
+          "id": "18030000004",
+          "name": "M870霰弹枪",
+          "grade": "0",
+          "primary": "枪械",
+          "second": "霰弹枪",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/18030000004.png",
+          "length": "5",
+          "width": "1",
+          "combat_value": 4700,
+          "dept_value": null,
+          "value": {
+            "new": 5000,
+            "7zf": 0,
+            "7df": -8.7,
+            "7top": 5000,
+            "7down": 4600
+          }
+        },
+        {
+          "id": "18030000005",
+          "name": "725双管霰弹枪",
+          "grade": "0",
+          "primary": "枪械",
+          "second": "霰弹枪",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/18030000005.png",
+          "length": "5",
+          "width": "1",
+          "combat_value": 30400,
+          "dept_value": null,
+          "value": {
+            "new": 31900,
+            "7zf": 0,
+            "7df": -47.17,
+            "7top": 31900,
+            "7down": 21675
+          }
+        },
+        {
+          "id": "18030000006",
+          "name": "FS-12霰弹枪",
+          "grade": "0",
+          "primary": "枪械",
+          "second": "霰弹枪",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/18030000006.png",
+          "length": "4",
+          "width": "2",
+          "combat_value": 63800,
+          "dept_value": null,
+          "value": {
+            "new": 66100,
+            "7zf": 0.08,
+            "7df": -12.82,
+            "7top": 66150,
+            "7down": 58590
+          }
+        }
+      ]
+    },
+    "helmets": {
+      "request": {
+        "type": [
+          "头盔"
+        ]
+      },
+      "code": 0,
+      "updateTime": "2026-12-25 16:12:52",
+      "msg": "获取成功",
+      "data": [
+        {
+          "id": "11010001001",
+          "name": "老式钢盔",
+          "grade": "1",
+          "primary": "装备",
+          "second": "头盔",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/11010001001.png",
+          "length": "2",
+          "width": "2",
+          "combat_value": 1500,
+          "dept_value": null,
+          "value": {
+            "new": 1600,
+            "7zf": 1.94,
+            "7df": 0,
+            "7top": 1631,
+            "7down": 1600
+          }
+        },
+        {
+          "id": "11010001002",
+          "name": "安保头盔",
+          "grade": "1",
+          "primary": "装备",
+          "second": "头盔",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/11010001002.png",
+          "length": "2",
+          "width": "2",
+          "combat_value": 1800,
+          "dept_value": null,
+          "value": {
+            "new": 1900,
+            "7zf": 2.53,
+            "7df": -5.56,
+            "7top": 1948,
+            "7down": 1800
+          }
+        },
+        {
+          "id": "11010001003",
+          "name": "奔尼帽",
+          "grade": "1",
+          "primary": "装备",
+          "second": "头盔",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/11010001003.png",
+          "length": "2",
+          "width": "2",
+          "combat_value": 2100,
+          "dept_value": null,
+          "value": {
+            "new": 2100,
+            "7zf": 4.76,
+            "7df": 0,
+            "7top": 2200,
+            "7down": 2100
+          }
+        },
+        {
+          "id": "11010001004",
+          "name": "户外棒球帽",
+          "grade": "1",
+          "primary": "装备",
+          "second": "头盔",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/11010001004.png",
+          "length": "2",
+          "width": "2",
+          "combat_value": 9600,
+          "dept_value": null,
+          "value": {
+            "new": 10100,
+            "7zf": 0.1,
+            "7df": 0,
+            "7top": 10110,
+            "7down": 10100
+          }
+        },
+        {
+          "id": "11010002001",
+          "name": "复古摩托头盔",
+          "grade": "2",
+          "primary": "装备",
+          "second": "头盔",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/11010002001.png",
+          "length": "2",
+          "width": "2",
+          "combat_value": 8700,
+          "dept_value": null,
+          "value": {
+            "new": 9100,
+            "7zf": 0.98,
+            "7df": 0,
+            "7top": 9189,
+            "7down": 9100
+          }
+        },
+        {
+          "id": "11010002002",
+          "name": "H01 战术头盔",
+          "grade": "2",
+          "primary": "装备",
+          "second": "头盔",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/11010002002.png",
+          "length": "2",
+          "width": "2",
+          "combat_value": 7100,
+          "dept_value": null,
+          "value": {
+            "new": 7600,
+            "7zf": 3.95,
+            "7df": -4.15,
+            "7top": 7900,
+            "7down": 7297
+          }
+        },
+        {
+          "id": "11010002003",
+          "name": "DRO 战术头盔",
+          "grade": "2",
+          "primary": "装备",
+          "second": "头盔",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/11010002003.png",
+          "length": "2",
+          "width": "2",
+          "combat_value": 8300,
+          "dept_value": null,
+          "value": {
+            "new": 8300,
+            "7zf": 0.63,
+            "7df": -5.06,
+            "7top": 8352,
+            "7down": 7900
+          }
+        },
+        {
+          "id": "11010002004",
+          "name": "MC防弹头盔",
+          "grade": "2",
+          "primary": "装备",
+          "second": "头盔",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/11010002004.png",
+          "length": "2",
+          "width": "2",
+          "combat_value": 10900,
+          "dept_value": null,
+          "value": {
+            "new": 11400,
+            "7zf": 0.86,
+            "7df": -4.59,
+            "7top": 11498,
+            "7down": 10900
+          }
+        },
+        {
+          "id": "11010003001",
+          "name": "防暴头盔",
+          "grade": "3",
+          "primary": "装备",
+          "second": "头盔",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/11010003001.png",
+          "length": "2",
+          "width": "2",
+          "combat_value": 21900,
+          "dept_value": null,
+          "value": {
+            "new": 43100,
+            "7zf": 0,
+            "7df": -116.58,
+            "7top": 43100,
+            "7down": 19900
+          }
+        },
+        {
+          "id": "11010003002",
+          "name": "H07 战术头盔",
+          "grade": "3",
+          "primary": "装备",
+          "second": "头盔",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/11010003002.png",
+          "length": "2",
+          "width": "2",
+          "combat_value": 24800,
+          "dept_value": null,
+          "value": {
+            "new": 48400,
+            "7zf": 0,
+            "7df": -108.06,
+            "7top": 48400,
+            "7down": 23262
+          }
+        },
+        {
+          "id": "11010003003",
+          "name": "DAS 防弹头盔",
+          "grade": "3",
+          "primary": "装备",
+          "second": "头盔",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/11010003003.png",
+          "length": "2",
+          "width": "2",
+          "combat_value": 37600,
+          "dept_value": null,
+          "value": {
+            "new": 108200,
+            "7zf": 0,
+            "7df": -233.27,
+            "7top": 108200,
+            "7down": 32466
+          }
+        },
+        {
+          "id": "11010003004",
+          "name": "MC201 头盔",
+          "grade": "3",
+          "primary": "装备",
+          "second": "头盔",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/11010003004.png",
+          "length": "2",
+          "width": "2",
+          "combat_value": 44200,
+          "dept_value": null,
+          "value": {
+            "new": 43100,
+            "7zf": 6.96,
+            "7df": -7.48,
+            "7top": 46100,
+            "7down": 40100
+          }
+        },
+        {
+          "id": "11010004001",
+          "name": "D6 战术头盔",
+          "grade": "4",
+          "primary": "装备",
+          "second": "头盔",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/11010004001.png",
+          "length": "2",
+          "width": "2",
+          "combat_value": 49200,
+          "dept_value": null,
+          "value": {
+            "new": 48400,
+            "7zf": 0.13,
+            "7df": -3.87,
+            "7top": 48463,
+            "7down": 46598
+          }
+        },
+        {
+          "id": "11010004002",
+          "name": "MHS 战术头盔",
+          "grade": "4",
+          "primary": "装备",
+          "second": "头盔",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/11010004002.png",
+          "length": "2",
+          "width": "2",
+          "combat_value": 116100,
+          "dept_value": null,
+          "value": {
+            "new": 108200,
+            "7zf": 18.67,
+            "7df": -7.45,
+            "7top": 128400,
+            "7down": 100700
+          }
+        },
+        {
+          "id": "11010004003",
+          "name": "DICH 训练头盔",
+          "grade": "4",
+          "primary": "装备",
+          "second": "头盔",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/11010004003.png",
+          "length": "2",
+          "width": "2",
+          "combat_value": 152400,
+          "dept_value": null,
+          "value": {
+            "new": 153000,
+            "7zf": 6.27,
+            "7df": -14.26,
+            "7top": 162600,
+            "7down": 133900
+          }
+        },
+        {
+          "id": "11010004004",
+          "name": "GT1 战术头盔",
+          "grade": "4",
+          "primary": "装备",
+          "second": "头盔",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/11010004004.png",
+          "length": "2",
+          "width": "2",
+          "combat_value": 131600,
+          "dept_value": null,
+          "value": {
+            "new": 124900,
+            "7zf": 7.53,
+            "7df": -5.22,
+            "7top": 134300,
+            "7down": 118700
+          }
+        },
+        {
+          "id": "11010005001",
+          "name": "Mask-1铁壁头盔",
+          "grade": "5",
+          "primary": "装备",
+          "second": "头盔",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/11010005001.png",
+          "length": "2",
+          "width": "2",
+          "combat_value": 128600,
+          "dept_value": null,
+          "value": {
+            "new": 117900,
+            "7zf": 16.03,
+            "7df": -8.61,
+            "7top": 136800,
+            "7down": 108549
+          }
+        },
+        {
+          "id": "11010005002",
+          "name": "H09 防暴头盔",
+          "grade": "5",
+          "primary": "装备",
+          "second": "头盔",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/11010005002.png",
+          "length": "2",
+          "width": "2",
+          "combat_value": 300600,
+          "dept_value": null,
+          "value": {
+            "new": 291200,
+            "7zf": 10.21,
+            "7df": 0,
+            "7top": 320931,
+            "7down": 291200
+          }
+        },
+        {
+          "id": "11010005003",
+          "name": "DICH-1战术头盔",
+          "grade": "5",
+          "primary": "装备",
+          "second": "头盔",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/11010005003.png",
+          "length": "2",
+          "width": "2",
+          "combat_value": 308800,
+          "dept_value": null,
+          "value": {
+            "new": 294100,
+            "7zf": 14.3,
+            "7df": 0,
+            "7top": 336171,
+            "7down": 294100
+          }
+        },
+        {
+          "id": "11010005004",
+          "name": "GN 重型头盔",
+          "grade": "5",
+          "primary": "装备",
+          "second": "头盔",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/11010005004.png",
+          "length": "2",
+          "width": "2",
+          "combat_value": 247300,
+          "dept_value": null,
+          "value": {
+            "new": 222100,
+            "7zf": 17.68,
+            "7df": 0,
+            "7top": 261360,
+            "7down": 222100
+          }
+        },
+        {
+          "id": "11010005009",
+          "name": "GN 重型夜视头盔",
+          "grade": "5",
+          "primary": "装备",
+          "second": "头盔",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/11010005009.png",
+          "length": "2",
+          "width": "2",
+          "combat_value": 669400,
+          "dept_value": null,
+          "value": {
+            "new": 601100,
+            "7zf": 19.56,
+            "7df": 0,
+            "7top": 718700,
+            "7down": 601100
+          }
+        },
+        {
+          "id": "11010005010",
+          "name": "GN 久战重型夜视头盔",
+          "grade": "5",
+          "primary": "装备",
+          "second": "头盔",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/11010005010.png",
+          "length": "2",
+          "width": "2",
+          "combat_value": 228000,
+          "dept_value": null,
+          "value": {
+            "new": 224800,
+            "7zf": 25.58,
+            "7df": -10.3,
+            "7top": 282300,
+            "7down": 203800
+          }
+        },
+        {
+          "id": "11010006002",
+          "name": "H70 精英头盔",
+          "grade": "6",
+          "primary": "装备",
+          "second": "头盔",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/11010006002.png",
+          "length": "2",
+          "width": "2",
+          "combat_value": 1985500,
+          "dept_value": null,
+          "value": {
+            "new": 2393900,
+            "7zf": 56.67,
+            "7df": 0,
+            "7top": 3750500,
+            "7down": 2393900
+          }
+        },
+        {
+          "id": "1101000100101",
+          "name": "老式钢盔（几乎全新）",
+          "grade": "1",
+          "primary": "装备",
+          "second": "头盔",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/11010001001.png",
+          "length": "2",
+          "width": "2",
+          "combat_value": 1200,
+          "dept_value": null,
+          "value": {
+            "new": 1300,
+            "7zf": 1.85,
+            "7df": -39.19,
+            "7top": 1324,
+            "7down": 934
+          }
+        },
+        {
+          "id": "1101000100102",
+          "name": "老式钢盔（破损）",
+          "grade": "1",
+          "primary": "装备",
+          "second": "头盔",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/11010001001.png",
+          "length": "2",
+          "width": "2",
+          "combat_value": 1000,
+          "dept_value": null,
+          "value": {
+            "new": 1100,
+            "7zf": 4.27,
+            "7df": -0.73,
+            "7top": 1147,
+            "7down": 1092
+          }
+        },
+        {
+          "id": "1101000100201",
+          "name": "安保头盔（几乎全新）",
+          "grade": "1",
+          "primary": "装备",
+          "second": "头盔",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/11010001002.png",
+          "length": "2",
+          "width": "2",
+          "combat_value": 1400,
+          "dept_value": null,
+          "value": {
+            "new": 1500,
+            "7zf": 5.53,
+            "7df": 0,
+            "7top": 1583,
+            "7down": 1500
+          }
+        },
+        {
+          "id": "1101000100202",
+          "name": "安保头盔（破损）",
+          "grade": "1",
+          "primary": "装备",
+          "second": "头盔",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/11010001002.png",
+          "length": "2",
+          "width": "2",
+          "combat_value": 1200,
+          "dept_value": null,
+          "value": {
+            "new": 1300,
+            "7zf": 0.23,
+            "7df": 0,
+            "7top": 1303,
+            "7down": 1300
+          }
+        },
+        {
+          "id": "1101000100301",
+          "name": "奔尼帽（几乎全新）",
+          "grade": "1",
+          "primary": "装备",
+          "second": "头盔",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/11010001003.png",
+          "length": "2",
+          "width": "2",
+          "combat_value": 1700,
+          "dept_value": null,
+          "value": {
+            "new": 1800,
+            "7zf": 2.39,
+            "7df": 0,
+            "7top": 1843,
+            "7down": 1800
+          }
+        },
+        {
+          "id": "1101000100302",
+          "name": "奔尼帽（破损）",
+          "grade": "1",
+          "primary": "装备",
+          "second": "头盔",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/11010001003.png",
+          "length": "2",
+          "width": "2",
+          "combat_value": 1500,
+          "dept_value": null,
+          "value": {
+            "new": 1500,
+            "7zf": 1.2,
+            "7df": 0,
+            "7top": 1518,
+            "7down": 1500
+          }
+        },
+        {
+          "id": "1101000100401",
+          "name": "户外棒球帽（几乎全新）",
+          "grade": "1",
+          "primary": "装备",
+          "second": "头盔",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/11010001004.png",
+          "length": "2",
+          "width": "2",
+          "combat_value": 8000,
+          "dept_value": null,
+          "value": {
+            "new": 8600,
+            "7zf": 0.02,
+            "7df": 0,
+            "7top": 8602,
+            "7down": 8600
+          }
+        },
+        {
+          "id": "1101000100402",
+          "name": "户外棒球帽（破损）",
+          "grade": "1",
+          "primary": "装备",
+          "second": "头盔",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/11010001004.png",
+          "length": "2",
+          "width": "2",
+          "combat_value": 6400,
+          "dept_value": null,
+          "value": {
+            "new": 7000,
+            "7zf": 1.19,
+            "7df": 0,
+            "7top": 7083,
+            "7down": 7000
+          }
+        },
+        {
+          "id": "1101000200101",
+          "name": "复古摩托头盔（几乎全新）",
+          "grade": "2",
+          "primary": "装备",
+          "second": "头盔",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/11010002001.png",
+          "length": "2",
+          "width": "2",
+          "combat_value": 7300,
+          "dept_value": null,
+          "value": {
+            "new": 7400,
+            "7zf": 0.7,
+            "7df": -9.76,
+            "7top": 7452,
+            "7down": 6742
+          }
+        },
+        {
+          "id": "1101000200102",
+          "name": "复古摩托头盔（破损）",
+          "grade": "2",
+          "primary": "装备",
+          "second": "头盔",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/11010002001.png",
+          "length": "2",
+          "width": "2",
+          "combat_value": 5800,
+          "dept_value": null,
+          "value": {
+            "new": 5800,
+            "7zf": 0,
+            "7df": -32.75,
+            "7top": 5800,
+            "7down": 4369
+          }
+        },
+        {
+          "id": "1101000200201",
+          "name": "H01 战术头盔（几乎全新）",
+          "grade": "2",
+          "primary": "装备",
+          "second": "头盔",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/11010002002.png",
+          "length": "2",
+          "width": "2",
+          "combat_value": 5900,
+          "dept_value": null,
+          "value": {
+            "new": 6200,
+            "7zf": 0.05,
+            "7df": -4.77,
+            "7top": 6203,
+            "7down": 5918
+          }
+        },
+        {
+          "id": "1101000200202",
+          "name": "H01 战术头盔（破损）",
+          "grade": "2",
+          "primary": "装备",
+          "second": "头盔",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/11010002002.png",
+          "length": "2",
+          "width": "2",
+          "combat_value": 4700,
+          "dept_value": null,
+          "value": {
+            "new": 5100,
+            "7zf": 3.92,
+            "7df": -4.64,
+            "7top": 5300,
+            "7down": 4874
+          }
+        },
+        {
+          "id": "1101000200301",
+          "name": "DRO 战术头盔（几乎全新）",
+          "grade": "2",
+          "primary": "装备",
+          "second": "头盔",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/11010002003.png",
+          "length": "2",
+          "width": "2",
+          "combat_value": 6600,
+          "dept_value": null,
+          "value": {
+            "new": 7100,
+            "7zf": 0.04,
+            "7df": -5.97,
+            "7top": 7103,
+            "7down": 6700
+          }
+        },
+        {
+          "id": "1101000200302",
+          "name": "DRO 战术头盔（破损）",
+          "grade": "2",
+          "primary": "装备",
+          "second": "头盔",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/11010002003.png",
+          "length": "2",
+          "width": "2",
+          "combat_value": 5500,
+          "dept_value": null,
+          "value": {
+            "new": 5800,
+            "7zf": 0.93,
+            "7df": 0,
+            "7top": 5854,
+            "7down": 5800
+          }
+        },
+        {
+          "id": "1101000200401",
+          "name": "MC防弹头盔（几乎全新）",
+          "grade": "2",
+          "primary": "装备",
+          "second": "头盔",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/11010002004.png",
+          "length": "2",
+          "width": "2",
+          "combat_value": 9300,
+          "dept_value": null,
+          "value": {
+            "new": 8900,
+            "7zf": 8.99,
+            "7df": 0,
+            "7top": 9700,
+            "7down": 8900
+          }
+        },
+        {
+          "id": "1101000200402",
+          "name": "MC防弹头盔（破损）",
+          "grade": "2",
+          "primary": "装备",
+          "second": "头盔",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/11010002004.png",
+          "length": "2",
+          "width": "2",
+          "combat_value": 7600,
+          "dept_value": null,
+          "value": {
+            "new": 7600,
+            "7zf": 5.26,
+            "7df": 0,
+            "7top": 8000,
+            "7down": 7600
+          }
+        },
+        {
+          "id": "1101000300101",
+          "name": "防暴头盔（几乎全新）",
+          "grade": "3",
+          "primary": "装备",
+          "second": "头盔",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/11010003001.png",
+          "length": "2",
+          "width": "2",
+          "combat_value": 16800,
+          "dept_value": null,
+          "value": {
+            "new": 19200,
+            "7zf": 70.83,
+            "7df": -44.47,
+            "7top": 32800,
+            "7down": 13290
+          }
+        },
+        {
+          "id": "1101000300102",
+          "name": "防暴头盔（破损）",
+          "grade": "3",
+          "primary": "装备",
+          "second": "头盔",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/11010003001.png",
+          "length": "2",
+          "width": "2",
+          "combat_value": 13200,
+          "dept_value": null,
+          "value": {
+            "new": 11500,
+            "7zf": 162.61,
+            "7df": -11.28,
+            "7top": 30200,
+            "7down": 10334
+          }
+        },
+        {
+          "id": "1101000300201",
+          "name": "H07 战术头盔（几乎全新）",
+          "grade": "3",
+          "primary": "装备",
+          "second": "头盔",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/11010003002.png",
+          "length": "2",
+          "width": "2",
+          "combat_value": 19900,
+          "dept_value": null,
+          "value": {
+            "new": 19700,
+            "7zf": 108.63,
+            "7df": -7.84,
+            "7top": 41100,
+            "7down": 18268
+          }
+        },
+        {
+          "id": "1101000300202",
+          "name": "H07 战术头盔（破损）",
+          "grade": "3",
+          "primary": "装备",
+          "second": "头盔",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/11010003002.png",
+          "length": "2",
+          "width": "2",
+          "combat_value": 15500,
+          "dept_value": null,
+          "value": {
+            "new": 14400,
+            "7zf": 243.75,
+            "7df": -14.98,
+            "7top": 49500,
+            "7down": 12524
+          }
+        },
+        {
+          "id": "1101000300301",
+          "name": "DAS 防弹头盔（几乎全新）",
+          "grade": "3",
+          "primary": "装备",
+          "second": "头盔",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/11010003003.png",
+          "length": "2",
+          "width": "2",
+          "combat_value": 30300,
+          "dept_value": null,
+          "value": {
+            "new": 26300,
+            "7zf": 200.76,
+            "7df": -9.64,
+            "7top": 79100,
+            "7down": 23988
+          }
+        },
+        {
+          "id": "1101000300302",
+          "name": "DAS 防弹头盔（破损）",
+          "grade": "3",
+          "primary": "装备",
+          "second": "头盔",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/11010003003.png",
+          "length": "2",
+          "width": "2",
+          "combat_value": 23600,
+          "dept_value": null,
+          "value": {
+            "new": 25600,
+            "7zf": 202.73,
+            "7df": 0,
+            "7top": 77500,
+            "7down": 25600
+          }
+        },
+        {
+          "id": "1101000300401",
+          "name": "MC201 头盔（几乎全新）",
+          "grade": "3",
+          "primary": "装备",
+          "second": "头盔",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/11010003004.png",
+          "length": "2",
+          "width": "2",
+          "combat_value": 34100,
+          "dept_value": null,
+          "value": {
+            "new": 34100,
+            "7zf": 3.81,
+            "7df": -3.74,
+            "7top": 35400,
+            "7down": 32870
+          }
+        },
+        {
+          "id": "1101000300402",
+          "name": "MC201 头盔（破损）",
+          "grade": "3",
+          "primary": "装备",
+          "second": "头盔",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/11010003004.png",
+          "length": "2",
+          "width": "2",
+          "combat_value": 26600,
+          "dept_value": null,
+          "value": {
+            "new": 29100,
+            "7zf": 3.78,
+            "7df": -7.78,
+            "7top": 30200,
+            "7down": 27000
+          }
+        },
+        {
+          "id": "1101000400101",
+          "name": "D6 战术头盔（几乎全新）",
+          "grade": "4",
+          "primary": "装备",
+          "second": "头盔",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/11010004001.png",
+          "length": "2",
+          "width": "2",
+          "combat_value": 36600,
+          "dept_value": null,
+          "value": {
+            "new": 47500,
+            "7zf": 3.37,
+            "7df": -19.93,
+            "7top": 49100,
+            "7down": 39607
+          }
+        },
+        {
+          "id": "1101000400102",
+          "name": "D6 战术头盔（破损）",
+          "grade": "4",
+          "primary": "装备",
+          "second": "头盔",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/11010004001.png",
+          "length": "2",
+          "width": "2",
+          "combat_value": 27200,
+          "dept_value": null,
+          "value": {
+            "new": 48200,
+            "7zf": 2.7,
+            "7df": -8.8,
+            "7top": 49500,
+            "7down": 44300
+          }
+        },
+        {
+          "id": "1101000400201",
+          "name": "MHS 战术头盔（几乎全新）",
+          "grade": "4",
+          "primary": "装备",
+          "second": "头盔",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/11010004002.png",
+          "length": "2",
+          "width": "2",
+          "combat_value": 85700,
+          "dept_value": null,
+          "value": {
+            "new": 85500,
+            "7zf": 7.49,
+            "7df": -5.17,
+            "7top": 91900,
+            "7down": 81295
+          }
+        },
+        {
+          "id": "1101000400202",
+          "name": "MHS 战术头盔（破损）",
+          "grade": "4",
+          "primary": "装备",
+          "second": "头盔",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/11010004002.png",
+          "length": "2",
+          "width": "2",
+          "combat_value": 65500,
+          "dept_value": null,
+          "value": {
+            "new": 72200,
+            "7zf": 7.34,
+            "7df": -13.88,
+            "7top": 77500,
+            "7down": 63400
+          }
+        },
+        {
+          "id": "1101000400301",
+          "name": "DICH 训练头盔（几乎全新）",
+          "grade": "4",
+          "primary": "装备",
+          "second": "头盔",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/11010004003.png",
+          "length": "2",
+          "width": "2",
+          "combat_value": 111500,
+          "dept_value": null,
+          "value": {
+            "new": 119200,
+            "7zf": 13.59,
+            "7df": -7.39,
+            "7top": 135400,
+            "7down": 111000
+          }
+        },
+        {
+          "id": "1101000400302",
+          "name": "DICH 训练头盔（破损）",
+          "grade": "4",
+          "primary": "装备",
+          "second": "头盔",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/11010004003.png",
+          "length": "2",
+          "width": "2",
+          "combat_value": 83300,
+          "dept_value": null,
+          "value": {
+            "new": 111600,
+            "7zf": 14.07,
+            "7df": -21.97,
+            "7top": 127300,
+            "7down": 91500
+          }
+        },
+        {
+          "id": "1101000400401",
+          "name": "GT1 战术头盔（几乎全新）",
+          "grade": "4",
+          "primary": "装备",
+          "second": "头盔",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/11010004004.png",
+          "length": "2",
+          "width": "2",
+          "combat_value": 97200,
+          "dept_value": null,
+          "value": {
+            "new": 103500,
+            "7zf": 5.12,
+            "7df": -5.4,
+            "7top": 108800,
+            "7down": 98200
+          }
+        },
+        {
+          "id": "1101000400402",
+          "name": "GT1 战术头盔（破损）",
+          "grade": "4",
+          "primary": "装备",
+          "second": "头盔",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/11010004004.png",
+          "length": "2",
+          "width": "2",
+          "combat_value": 72300,
+          "dept_value": null,
+          "value": {
+            "new": 87500,
+            "7zf": 4.91,
+            "7df": -8.16,
+            "7top": 91800,
+            "7down": 80900
+          }
+        },
+        {
+          "id": "1101000500101",
+          "name": "Mask-1铁壁头盔（几乎全新）",
+          "grade": "5",
+          "primary": "装备",
+          "second": "头盔",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/11010005001.png",
+          "length": "2",
+          "width": "2",
+          "combat_value": 81900,
+          "dept_value": null,
+          "value": {
+            "new": 96200,
+            "7zf": 20.89,
+            "7df": -26.25,
+            "7top": 116300,
+            "7down": 76200
+          }
+        },
+        {
+          "id": "1101000500102",
+          "name": "Mask-1铁壁头盔（破损）",
+          "grade": "5",
+          "primary": "装备",
+          "second": "头盔",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/11010005001.png",
+          "length": "2",
+          "width": "2",
+          "combat_value": 52600,
+          "dept_value": null,
+          "value": {
+            "new": 138700,
+            "7zf": 7.14,
+            "7df": -7.69,
+            "7top": 148600,
+            "7down": 128800
+          }
+        },
+        {
+          "id": "1101000500201",
+          "name": "H09 防暴头盔（几乎全新）",
+          "grade": "5",
+          "primary": "装备",
+          "second": "头盔",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/11010005002.png",
+          "length": "2",
+          "width": "2",
+          "combat_value": 193900,
+          "dept_value": null,
+          "value": {
+            "new": 186800,
+            "7zf": 8.08,
+            "7df": -8.81,
+            "7top": 201900,
+            "7down": 171681
+          }
+        },
+        {
+          "id": "1101000500202",
+          "name": "H09 防暴头盔（破损）",
+          "grade": "5",
+          "primary": "装备",
+          "second": "头盔",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/11010005002.png",
+          "length": "2",
+          "width": "2",
+          "combat_value": 121200,
+          "dept_value": null,
+          "value": {
+            "new": 120600,
+            "7zf": 3.4,
+            "7df": -20.84,
+            "7top": 124700,
+            "7down": 99801
+          }
+        },
+        {
+          "id": "1101000500301",
+          "name": "DICH-1战术头盔（几乎全新）",
+          "grade": "5",
+          "primary": "装备",
+          "second": "头盔",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/11010005003.png",
+          "length": "2",
+          "width": "2",
+          "combat_value": 202600,
+          "dept_value": null,
+          "value": {
+            "new": 238100,
+            "7zf": 5.01,
+            "7df": -11.1,
+            "7top": 250036,
+            "7down": 214306
+          }
+        },
+        {
+          "id": "1101000500302",
+          "name": "DICH-1战术头盔（破损）",
+          "grade": "5",
+          "primary": "装备",
+          "second": "头盔",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/11010005003.png",
+          "length": "2",
+          "width": "2",
+          "combat_value": 129000,
+          "dept_value": null,
+          "value": {
+            "new": 161700,
+            "7zf": 0,
+            "7df": -22.17,
+            "7top": 161700,
+            "7down": 132357
+          }
+        },
+        {
+          "id": "1101000500401",
+          "name": "GN 重型头盔（几乎全新）",
+          "grade": "5",
+          "primary": "装备",
+          "second": "头盔",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/11010005004.png",
+          "length": "2",
+          "width": "2",
+          "combat_value": 157600,
+          "dept_value": null,
+          "value": {
+            "new": 149900,
+            "7zf": 3.74,
+            "7df": -12.47,
+            "7top": 155501,
+            "7down": 133281
+          }
+        },
+        {
+          "id": "1101000500402",
+          "name": "GN 重型头盔（破损）",
+          "grade": "5",
+          "primary": "装备",
+          "second": "头盔",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/11010005004.png",
+          "length": "2",
+          "width": "2",
+          "combat_value": 103300,
+          "dept_value": null,
+          "value": {
+            "new": 132600,
+            "7zf": 6.86,
+            "7df": -26.06,
+            "7top": 141700,
+            "7down": 105187
+          }
+        },
+        {
+          "id": "1101000500901",
+          "name": "GN 重型夜视头盔（几乎全新）",
+          "grade": "5",
+          "primary": "装备",
+          "second": "头盔",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/11010005009.png",
+          "length": "2",
+          "width": "2",
+          "combat_value": 426700,
+          "dept_value": null,
+          "value": {
+            "new": 399800,
+            "7zf": 13.91,
+            "7df": -2.84,
+            "7top": 455400,
+            "7down": 388772
+          }
+        },
+        {
+          "id": "1101000500902",
+          "name": "GN 重型夜视头盔（破损）",
+          "grade": "5",
+          "primary": "装备",
+          "second": "头盔",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/11010005009.png",
+          "length": "2",
+          "width": "2",
+          "combat_value": 279700,
+          "dept_value": null,
+          "value": {
+            "new": 429900,
+            "7zf": 17.03,
+            "7df": -23.68,
+            "7top": 503100,
+            "7down": 347600
+          }
+        },
+        {
+          "id": "1101000501001",
+          "name": "GN 久战重型夜视头盔（几乎全新）",
+          "grade": "5",
+          "primary": "装备",
+          "second": "头盔",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/11010005010.png",
+          "length": "2",
+          "width": "2",
+          "combat_value": 173800,
+          "dept_value": null,
+          "value": {
+            "new": 204400,
+            "7zf": 34.78,
+            "7df": -21.09,
+            "7top": 275500,
+            "7down": 168800
+          }
+        },
+        {
+          "id": "1101000501002",
+          "name": "GN 久战重型夜视头盔（破损）",
+          "grade": "5",
+          "primary": "装备",
+          "second": "头盔",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/11010005010.png",
+          "length": "2",
+          "width": "2",
+          "combat_value": 128600,
+          "dept_value": null,
+          "value": {
+            "new": 212200,
+            "7zf": 31.06,
+            "7df": -45.04,
+            "7top": 278100,
+            "7down": 146300
+          }
+        },
+        {
+          "id": "1101000600201",
+          "name": "H70 精英头盔（几乎全新）",
+          "grade": "6",
+          "primary": "装备",
+          "second": "头盔",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/11010006002.png",
+          "length": "2",
+          "width": "2",
+          "combat_value": 1195600,
+          "dept_value": null,
+          "value": {
+            "new": 825200,
+            "7zf": 68.49,
+            "7df": -28.06,
+            "7top": 1390400,
+            "7down": 644369
+          }
+        },
+        {
+          "id": "1101000600202",
+          "name": "H70 精英头盔（破损）",
+          "grade": "6",
+          "primary": "装备",
+          "second": "头盔",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/11010006002.png",
+          "length": "2",
+          "width": "2",
+          "combat_value": 738000,
+          "dept_value": null,
+          "value": {
+            "new": 623700,
+            "7zf": 14.93,
+            "7df": -4.68,
+            "7top": 716800,
+            "7down": 595827
+          }
+        }
+      ]
+    },
+    "armor": {
+      "request": {
+        "type": [
+          "护甲"
+        ]
+      },
+      "code": 0,
+      "updateTime": "2026-12-25 16:12:52",
+      "msg": "获取成功",
+      "data": [
+        {
+          "id": "11050001001",
+          "name": "摩托马甲",
+          "grade": "1",
+          "primary": "装备",
+          "second": "护甲",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/11050001001.png",
+          "length": "3",
+          "width": "3",
+          "combat_value": 1900,
+          "dept_value": null,
+          "value": {
+            "new": 2000,
+            "7zf": 5,
+            "7df": 0,
+            "7top": 2100,
+            "7down": 2000
+          }
+        },
+        {
+          "id": "11050001002",
+          "name": "安保防弹衣",
+          "grade": "1",
+          "primary": "装备",
+          "second": "护甲",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/11050001002.png",
+          "length": "3",
+          "width": "3",
+          "combat_value": 2200,
+          "dept_value": null,
+          "value": {
+            "new": 2300,
+            "7zf": 186.96,
+            "7df": 0,
+            "7top": 6600,
+            "7down": 2300
+          }
+        },
+        {
+          "id": "11050001003",
+          "name": "尼龙防弹衣",
+          "grade": "1",
+          "primary": "装备",
+          "second": "护甲",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/11050001003.png",
+          "length": "3",
+          "width": "3",
+          "combat_value": 2900,
+          "dept_value": null,
+          "value": {
+            "new": 3000,
+            "7zf": 176.67,
+            "7df": -3.45,
+            "7top": 8300,
+            "7down": 2900
+          }
+        },
+        {
+          "id": "11050001004",
+          "name": "轻型防弹衣",
+          "grade": "1",
+          "primary": "装备",
+          "second": "护甲",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/11050001004.png",
+          "length": "3",
+          "width": "3",
+          "combat_value": 3600,
+          "dept_value": null,
+          "value": {
+            "new": 3700,
+            "7zf": 181.08,
+            "7df": 0,
+            "7top": 10400,
+            "7down": 3700
+          }
+        },
+        {
+          "id": "11050002001",
+          "name": "简易防刺服",
+          "grade": "2",
+          "primary": "装备",
+          "second": "护甲",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/11050002001.png",
+          "length": "3",
+          "width": "3",
+          "combat_value": 6300,
+          "dept_value": null,
+          "value": {
+            "new": 6900,
+            "7zf": 101.45,
+            "7df": -4.55,
+            "7top": 13900,
+            "7down": 6600
+          }
+        },
+        {
+          "id": "11050002002",
+          "name": "HT战术背心",
+          "grade": "2",
+          "primary": "装备",
+          "second": "护甲",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/11050002002.png",
+          "length": "3",
+          "width": "3",
+          "combat_value": 8000,
+          "dept_value": null,
+          "value": {
+            "new": 8700,
+            "7zf": 259.77,
+            "7df": -4.82,
+            "7top": 31300,
+            "7down": 8300
+          }
+        },
+        {
+          "id": "11050002003",
+          "name": "TG战术防弹衣",
+          "grade": "2",
+          "primary": "装备",
+          "second": "护甲",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/11050002003.png",
+          "length": "3",
+          "width": "3",
+          "combat_value": 10400,
+          "dept_value": null,
+          "value": {
+            "new": 10900,
+            "7zf": 211.01,
+            "7df": -4.81,
+            "7top": 33900,
+            "7down": 10400
+          }
+        },
+        {
+          "id": "11050002004",
+          "name": "通用战术背心",
+          "grade": "2",
+          "primary": "装备",
+          "second": "护甲",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/11050002004.png",
+          "length": "3",
+          "width": "3",
+          "combat_value": 13900,
+          "dept_value": null,
+          "value": {
+            "new": 46700,
+            "7zf": 3.43,
+            "7df": -235.97,
+            "7top": 48300,
+            "7down": 13900
+          }
+        },
+        {
+          "id": "11050003001",
+          "name": "制式防弹背心",
+          "grade": "3",
+          "primary": "装备",
+          "second": "护甲",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/11050003001.png",
+          "length": "3",
+          "width": "3",
+          "combat_value": 33000,
+          "dept_value": null,
+          "value": {
+            "new": 53500,
+            "7zf": 0,
+            "7df": -70.93,
+            "7top": 53500,
+            "7down": 31300
+          }
+        },
+        {
+          "id": "11050003002",
+          "name": "Hvk快拆防弹衣",
+          "grade": "3",
+          "primary": "装备",
+          "second": "护甲",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/11050003002.png",
+          "length": "3",
+          "width": "3",
+          "combat_value": 32800,
+          "dept_value": null,
+          "value": {
+            "new": 114800,
+            "7zf": 13.59,
+            "7df": -251.34,
+            "7top": 130400,
+            "7down": 32675
+          }
+        },
+        {
+          "id": "11050003003",
+          "name": "TG-H防弹衣",
+          "grade": "3",
+          "primary": "装备",
+          "second": "护甲",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/11050003003.png",
+          "length": "3",
+          "width": "4",
+          "combat_value": 46400,
+          "dept_value": null,
+          "value": {
+            "new": 46700,
+            "7zf": 3.43,
+            "7df": -7.66,
+            "7top": 48300,
+            "7down": 43379
+          }
+        },
+        {
+          "id": "11050003004",
+          "name": "射手战术背心",
+          "grade": "3",
+          "primary": "装备",
+          "second": "护甲",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/11050003004.png",
+          "length": "3",
+          "width": "4",
+          "combat_value": 53200,
+          "dept_value": null,
+          "value": {
+            "new": 53500,
+            "7zf": 3.74,
+            "7df": -7.52,
+            "7top": 55500,
+            "7down": 49757
+          }
+        },
+        {
+          "id": "11050004001",
+          "name": "武士防弹背心",
+          "grade": "4",
+          "primary": "装备",
+          "second": "护甲",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/11050004001.png",
+          "length": "3",
+          "width": "3",
+          "combat_value": 102900,
+          "dept_value": null,
+          "value": {
+            "new": 103500,
+            "7zf": 7.92,
+            "7df": -8.53,
+            "7top": 111700,
+            "7down": 95367
+          }
+        },
+        {
+          "id": "11050004002",
+          "name": "突击手防弹背心",
+          "grade": "4",
+          "primary": "装备",
+          "second": "护甲",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/11050004002.png",
+          "length": "3",
+          "width": "4",
+          "combat_value": 137000,
+          "dept_value": null,
+          "value": {
+            "new": 134800,
+            "7zf": 5.27,
+            "7df": -11.76,
+            "7top": 141900,
+            "7down": 120620
+          }
+        },
+        {
+          "id": "11050004003",
+          "name": "DT-AVS防弹衣",
+          "grade": "4",
+          "primary": "装备",
+          "second": "护甲",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/11050004003.png",
+          "length": "3",
+          "width": "4",
+          "combat_value": 156300,
+          "dept_value": null,
+          "value": {
+            "new": 152800,
+            "7zf": 5.17,
+            "7df": -2.62,
+            "7top": 160700,
+            "7down": 148900
+          }
+        },
+        {
+          "id": "11050004004",
+          "name": "MK-2战术背心",
+          "grade": "4",
+          "primary": "装备",
+          "second": "护甲",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/11050004004.png",
+          "length": "3",
+          "width": "4",
+          "combat_value": 178000,
+          "dept_value": null,
+          "value": {
+            "new": 177400,
+            "7zf": 2.37,
+            "7df": -7.71,
+            "7top": 181600,
+            "7down": 164700
+          }
+        },
+        {
+          "id": "11050004007",
+          "name": "HMP特勤防弹衣",
+          "grade": "4",
+          "primary": "装备",
+          "second": "护甲",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/11050004007.png",
+          "length": "3",
+          "width": "4",
+          "combat_value": 121200,
+          "dept_value": null,
+          "value": {
+            "new": 114800,
+            "7zf": 13.59,
+            "7df": -10.07,
+            "7top": 130400,
+            "7down": 104300
+          }
+        },
+        {
+          "id": "11050005001",
+          "name": "精英防弹背心",
+          "grade": "5",
+          "primary": "装备",
+          "second": "护甲",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/11050005001.png",
+          "length": "3",
+          "width": "4",
+          "combat_value": 309600,
+          "dept_value": null,
+          "value": {
+            "new": 300600,
+            "7zf": 7.18,
+            "7df": 0,
+            "7top": 322170,
+            "7down": 300600
+          }
+        },
+        {
+          "id": "11050005002",
+          "name": "Hvk-2防弹衣",
+          "grade": "5",
+          "primary": "装备",
+          "second": "护甲",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/11050005002.png",
+          "length": "4",
+          "width": "4",
+          "combat_value": 310800,
+          "dept_value": null,
+          "value": {
+            "new": 296400,
+            "7zf": 6.26,
+            "7df": -3.22,
+            "7top": 314959,
+            "7down": 287164
+          }
+        },
+        {
+          "id": "11050005003",
+          "name": "FS复合防弹衣",
+          "grade": "5",
+          "primary": "装备",
+          "second": "护甲",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/11050005003.png",
+          "length": "3",
+          "width": "4",
+          "combat_value": 329400,
+          "dept_value": null,
+          "value": {
+            "new": 307400,
+            "7zf": 12.15,
+            "7df": 0,
+            "7top": 344753,
+            "7down": 307400
+          }
+        },
+        {
+          "id": "11050005004",
+          "name": "重型突击背心",
+          "grade": "5",
+          "primary": "装备",
+          "second": "护甲",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/11050005004.png",
+          "length": "4",
+          "width": "4",
+          "combat_value": 389900,
+          "dept_value": null,
+          "value": {
+            "new": 389700,
+            "7zf": 8.11,
+            "7df": 0,
+            "7top": 421306,
+            "7down": 389700
+          }
+        },
+        {
+          "id": "11050006002",
+          "name": "HA-2防弹装甲",
+          "grade": "6",
+          "primary": "装备",
+          "second": "护甲",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/11050006002.png",
+          "length": "4",
+          "width": "4",
+          "combat_value": 2522600,
+          "dept_value": null,
+          "value": {
+            "new": 2889800,
+            "7zf": 76.03,
+            "7df": 0,
+            "7top": 5086836,
+            "7down": 2889800
+          }
+        },
+        {
+          "id": "1105000100101",
+          "name": "摩托马甲（几乎全新）",
+          "grade": "1",
+          "primary": "装备",
+          "second": "护甲",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/11050001001.png",
+          "length": "3",
+          "width": "3",
+          "combat_value": 1600,
+          "dept_value": null,
+          "value": {
+            "new": 1700,
+            "7zf": 0.94,
+            "7df": -6.25,
+            "7top": 1716,
+            "7down": 1600
+          }
+        },
+        {
+          "id": "1105000100102",
+          "name": "摩托马甲（破损）",
+          "grade": "1",
+          "primary": "装备",
+          "second": "护甲",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/11050001001.png",
+          "length": "3",
+          "width": "3",
+          "combat_value": 1300,
+          "dept_value": null,
+          "value": {
+            "new": 1400,
+            "7zf": 0.79,
+            "7df": 0,
+            "7top": 1411,
+            "7down": 1400
+          }
+        },
+        {
+          "id": "1105000100201",
+          "name": "安保防弹衣（几乎全新）",
+          "grade": "1",
+          "primary": "装备",
+          "second": "护甲",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/11050001002.png",
+          "length": "3",
+          "width": "3",
+          "combat_value": 1900,
+          "dept_value": null,
+          "value": {
+            "new": 2000,
+            "7zf": 180,
+            "7df": -5.26,
+            "7top": 5600,
+            "7down": 1900
+          }
+        },
+        {
+          "id": "1105000100202",
+          "name": "安保防弹衣（破损）",
+          "grade": "1",
+          "primary": "装备",
+          "second": "护甲",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/11050001002.png",
+          "length": "3",
+          "width": "3",
+          "combat_value": 1500,
+          "dept_value": null,
+          "value": {
+            "new": 1600,
+            "7zf": 4.94,
+            "7df": -6.67,
+            "7top": 1679,
+            "7down": 1500
+          }
+        },
+        {
+          "id": "1105000100301",
+          "name": "尼龙防弹衣（几乎全新）",
+          "grade": "1",
+          "primary": "装备",
+          "second": "护甲",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/11050001003.png",
+          "length": "3",
+          "width": "3",
+          "combat_value": 2400,
+          "dept_value": null,
+          "value": {
+            "new": 2600,
+            "7zf": 173.08,
+            "7df": -4,
+            "7top": 7100,
+            "7down": 2500
+          }
+        },
+        {
+          "id": "1105000100302",
+          "name": "尼龙防弹衣（破损）",
+          "grade": "1",
+          "primary": "装备",
+          "second": "护甲",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/11050001003.png",
+          "length": "3",
+          "width": "3",
+          "combat_value": 2000,
+          "dept_value": null,
+          "value": {
+            "new": 2100,
+            "7zf": 0,
+            "7df": -5,
+            "7top": 2100,
+            "7down": 2000
+          }
+        },
+        {
+          "id": "1105000100401",
+          "name": "轻型防弹衣（几乎全新）",
+          "grade": "1",
+          "primary": "装备",
+          "second": "护甲",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/11050001004.png",
+          "length": "3",
+          "width": "3",
+          "combat_value": 3000,
+          "dept_value": null,
+          "value": {
+            "new": 3200,
+            "7zf": 187.5,
+            "7df": -3.23,
+            "7top": 9200,
+            "7down": 3100
+          }
+        },
+        {
+          "id": "1105000100402",
+          "name": "轻型防弹衣（破损）",
+          "grade": "1",
+          "primary": "装备",
+          "second": "护甲",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/11050001004.png",
+          "length": "3",
+          "width": "3",
+          "combat_value": 2500,
+          "dept_value": null,
+          "value": {
+            "new": 2700,
+            "7zf": 0,
+            "7df": -8,
+            "7top": 2700,
+            "7down": 2500
+          }
+        },
+        {
+          "id": "1105000200101",
+          "name": "简易防刺服（几乎全新）",
+          "grade": "2",
+          "primary": "装备",
+          "second": "护甲",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/11050002001.png",
+          "length": "3",
+          "width": "3",
+          "combat_value": 5200,
+          "dept_value": null,
+          "value": {
+            "new": 5600,
+            "7zf": 121.43,
+            "7df": -3.7,
+            "7top": 12400,
+            "7down": 5400
+          }
+        },
+        {
+          "id": "1105000200102",
+          "name": "简易防刺服（破损）",
+          "grade": "2",
+          "primary": "装备",
+          "second": "护甲",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/11050002001.png",
+          "length": "3",
+          "width": "3",
+          "combat_value": 4400,
+          "dept_value": null,
+          "value": {
+            "new": 4600,
+            "7zf": 1.11,
+            "7df": -8.46,
+            "7top": 4651,
+            "7down": 4241
+          }
+        },
+        {
+          "id": "1105000200201",
+          "name": "HT战术背心（几乎全新）",
+          "grade": "2",
+          "primary": "装备",
+          "second": "护甲",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/11050002002.png",
+          "length": "3",
+          "width": "3",
+          "combat_value": 6600,
+          "dept_value": null,
+          "value": {
+            "new": 7100,
+            "7zf": 274.65,
+            "7df": -4.41,
+            "7top": 26600,
+            "7down": 6800
+          }
+        },
+        {
+          "id": "1105000200202",
+          "name": "HT战术背心（破损）",
+          "grade": "2",
+          "primary": "装备",
+          "second": "护甲",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/11050002002.png",
+          "length": "3",
+          "width": "3",
+          "combat_value": 5500,
+          "dept_value": null,
+          "value": {
+            "new": 5800,
+            "7zf": 0,
+            "7df": -3.57,
+            "7top": 5800,
+            "7down": 5600
+          }
+        },
+        {
+          "id": "1105000200301",
+          "name": "TG战术防弹衣（几乎全新）",
+          "grade": "2",
+          "primary": "装备",
+          "second": "护甲",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/11050002003.png",
+          "length": "3",
+          "width": "3",
+          "combat_value": 8800,
+          "dept_value": null,
+          "value": {
+            "new": 9200,
+            "7zf": 213.04,
+            "7df": -8.39,
+            "7top": 28800,
+            "7down": 8488
+          }
+        },
+        {
+          "id": "1105000200302",
+          "name": "TG战术防弹衣（破损）",
+          "grade": "2",
+          "primary": "装备",
+          "second": "护甲",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/11050002003.png",
+          "length": "3",
+          "width": "3",
+          "combat_value": 7300,
+          "dept_value": null,
+          "value": {
+            "new": 7600,
+            "7zf": 0,
+            "7df": -4.11,
+            "7top": 7600,
+            "7down": 7300
+          }
+        },
+        {
+          "id": "1105000200401",
+          "name": "通用战术背心（几乎全新）",
+          "grade": "2",
+          "primary": "装备",
+          "second": "护甲",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/11050002004.png",
+          "length": "3",
+          "width": "3",
+          "combat_value": 11700,
+          "dept_value": null,
+          "value": {
+            "new": 36800,
+            "7zf": 3.8,
+            "7df": -225,
+            "7top": 38200,
+            "7down": 11323
+          }
+        },
+        {
+          "id": "1105000200402",
+          "name": "通用战术背心（破损）",
+          "grade": "2",
+          "primary": "装备",
+          "second": "护甲",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/11050002004.png",
+          "length": "3",
+          "width": "3",
+          "combat_value": 9700,
+          "dept_value": null,
+          "value": {
+            "new": 31500,
+            "7zf": 0,
+            "7df": -224.74,
+            "7top": 31500,
+            "7down": 9700
+          }
+        },
+        {
+          "id": "1105000300101",
+          "name": "制式防弹背心（几乎全新）",
+          "grade": "3",
+          "primary": "装备",
+          "second": "护甲",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/11050003001.png",
+          "length": "3",
+          "width": "3",
+          "combat_value": 26100,
+          "dept_value": null,
+          "value": {
+            "new": 37400,
+            "7zf": 13.1,
+            "7df": -51.42,
+            "7top": 42300,
+            "7down": 24700
+          }
+        },
+        {
+          "id": "1105000300102",
+          "name": "制式防弹背心（破损）",
+          "grade": "3",
+          "primary": "装备",
+          "second": "护甲",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/11050003001.png",
+          "length": "3",
+          "width": "3",
+          "combat_value": 20700,
+          "dept_value": null,
+          "value": {
+            "new": 34800,
+            "7zf": 0,
+            "7df": -64.93,
+            "7top": 34800,
+            "7down": 21100
+          }
+        },
+        {
+          "id": "1105000300201",
+          "name": "Hvk快拆防弹衣（几乎全新）",
+          "grade": "3",
+          "primary": "装备",
+          "second": "护甲",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/11050003002.png",
+          "length": "3",
+          "width": "3",
+          "combat_value": 26400,
+          "dept_value": null,
+          "value": {
+            "new": 90900,
+            "7zf": 4.95,
+            "7df": -287.01,
+            "7top": 95400,
+            "7down": 23488
+          }
+        },
+        {
+          "id": "1105000300202",
+          "name": "Hvk快拆防弹衣（破损）",
+          "grade": "3",
+          "primary": "装备",
+          "second": "护甲",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/11050003002.png",
+          "length": "3",
+          "width": "3",
+          "combat_value": 20600,
+          "dept_value": null,
+          "value": {
+            "new": 73100,
+            "7zf": 0,
+            "7df": -220.61,
+            "7top": 73100,
+            "7down": 22800
+          }
+        },
+        {
+          "id": "1105000300301",
+          "name": "TG-H防弹衣（几乎全新）",
+          "grade": "3",
+          "primary": "装备",
+          "second": "护甲",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/11050003003.png",
+          "length": "3",
+          "width": "4",
+          "combat_value": 36700,
+          "dept_value": null,
+          "value": {
+            "new": 36800,
+            "7zf": 3.8,
+            "7df": -23.59,
+            "7top": 38200,
+            "7down": 29775
+          }
+        },
+        {
+          "id": "1105000300302",
+          "name": "TG-H防弹衣（破损）",
+          "grade": "3",
+          "primary": "装备",
+          "second": "护甲",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/11050003003.png",
+          "length": "3",
+          "width": "4",
+          "combat_value": 28700,
+          "dept_value": null,
+          "value": {
+            "new": 31500,
+            "7zf": 0,
+            "7df": -3.96,
+            "7top": 31500,
+            "7down": 30300
+          }
+        },
+        {
+          "id": "1105000300401",
+          "name": "射手战术背心（几乎全新）",
+          "grade": "3",
+          "primary": "装备",
+          "second": "护甲",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/11050003004.png",
+          "length": "3",
+          "width": "4",
+          "combat_value": 42500,
+          "dept_value": null,
+          "value": {
+            "new": 35700,
+            "7zf": 18.49,
+            "7df": -21.98,
+            "7top": 42300,
+            "7down": 29267
+          }
+        },
+        {
+          "id": "1105000300402",
+          "name": "射手战术背心（破损）",
+          "grade": "3",
+          "primary": "装备",
+          "second": "护甲",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/11050003004.png",
+          "length": "3",
+          "width": "4",
+          "combat_value": 33000,
+          "dept_value": null,
+          "value": {
+            "new": 34800,
+            "7zf": 3.74,
+            "7df": -3.92,
+            "7top": 36100,
+            "7down": 33487
+          }
+        },
+        {
+          "id": "1105000400101",
+          "name": "武士防弹背心（几乎全新）",
+          "grade": "4",
+          "primary": "装备",
+          "second": "护甲",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/11050004001.png",
+          "length": "3",
+          "width": "3",
+          "combat_value": 78400,
+          "dept_value": null,
+          "value": {
+            "new": 85700,
+            "7zf": 5.37,
+            "7df": -5.67,
+            "7top": 90300,
+            "7down": 81100
+          }
+        },
+        {
+          "id": "1105000400102",
+          "name": "武士防弹背心（破损）",
+          "grade": "4",
+          "primary": "装备",
+          "second": "护甲",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/11050004001.png",
+          "length": "3",
+          "width": "3",
+          "combat_value": 58000,
+          "dept_value": null,
+          "value": {
+            "new": 74400,
+            "7zf": 2.55,
+            "7df": -8.3,
+            "7top": 76300,
+            "7down": 68700
+          }
+        },
+        {
+          "id": "1105000400201",
+          "name": "突击手防弹背心（几乎全新）",
+          "grade": "4",
+          "primary": "装备",
+          "second": "护甲",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/11050004002.png",
+          "length": "3",
+          "width": "4",
+          "combat_value": 103300,
+          "dept_value": null,
+          "value": {
+            "new": 114500,
+            "7zf": 5.24,
+            "7df": -5.53,
+            "7top": 120500,
+            "7down": 108500
+          }
+        },
+        {
+          "id": "1105000400202",
+          "name": "突击手防弹背心（破损）",
+          "grade": "4",
+          "primary": "装备",
+          "second": "护甲",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/11050004002.png",
+          "length": "3",
+          "width": "4",
+          "combat_value": 77300,
+          "dept_value": null,
+          "value": {
+            "new": 91800,
+            "7zf": 5.45,
+            "7df": -2.68,
+            "7top": 96800,
+            "7down": 89400
+          }
+        },
+        {
+          "id": "1105000400301",
+          "name": "DT-AVS防弹衣（几乎全新）",
+          "grade": "4",
+          "primary": "装备",
+          "second": "护甲",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/11050004003.png",
+          "length": "3",
+          "width": "4",
+          "combat_value": 119200,
+          "dept_value": null,
+          "value": {
+            "new": 126600,
+            "7zf": 5.29,
+            "7df": -2.68,
+            "7top": 133300,
+            "7down": 123300
+          }
+        },
+        {
+          "id": "1105000400302",
+          "name": "DT-AVS防弹衣（破损）",
+          "grade": "4",
+          "primary": "装备",
+          "second": "护甲",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/11050004003.png",
+          "length": "3",
+          "width": "4",
+          "combat_value": 88200,
+          "dept_value": null,
+          "value": {
+            "new": 104200,
+            "7zf": 5.28,
+            "7df": -5.57,
+            "7top": 109700,
+            "7down": 98700
+          }
+        },
+        {
+          "id": "1105000400401",
+          "name": "MK-2战术背心（几乎全新）",
+          "grade": "4",
+          "primary": "装备",
+          "second": "护甲",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/11050004004.png",
+          "length": "3",
+          "width": "4",
+          "combat_value": 134400,
+          "dept_value": null,
+          "value": {
+            "new": 136500,
+            "7zf": 2.64,
+            "7df": -5.57,
+            "7top": 140100,
+            "7down": 129300
+          }
+        },
+        {
+          "id": "1105000400402",
+          "name": "MK-2战术背心（破损）",
+          "grade": "4",
+          "primary": "装备",
+          "second": "护甲",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/11050004004.png",
+          "length": "3",
+          "width": "4",
+          "combat_value": 100400,
+          "dept_value": null,
+          "value": {
+            "new": 109400,
+            "7zf": 2.74,
+            "7df": -5.7,
+            "7top": 112400,
+            "7down": 103500
+          }
+        },
+        {
+          "id": "1105000400701",
+          "name": "HMP特勤防弹衣（几乎全新）",
+          "grade": "4",
+          "primary": "装备",
+          "second": "护甲",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/11050004007.png",
+          "length": "3",
+          "width": "4",
+          "combat_value": 92400,
+          "dept_value": null,
+          "value": {
+            "new": 88700,
+            "7zf": 7.55,
+            "7df": -5.22,
+            "7top": 95400,
+            "7down": 84300
+          }
+        },
+        {
+          "id": "1105000400702",
+          "name": "HMP特勤防弹衣（破损）",
+          "grade": "4",
+          "primary": "装备",
+          "second": "护甲",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/11050004007.png",
+          "length": "3",
+          "width": "4",
+          "combat_value": 68300,
+          "dept_value": null,
+          "value": {
+            "new": 73100,
+            "7zf": 4.92,
+            "7df": -5.33,
+            "7top": 76700,
+            "7down": 69400
+          }
+        },
+        {
+          "id": "1105000500101",
+          "name": "精英防弹背心（几乎全新）",
+          "grade": "5",
+          "primary": "装备",
+          "second": "护甲",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/11050005001.png",
+          "length": "3",
+          "width": "4",
+          "combat_value": 198500,
+          "dept_value": null,
+          "value": {
+            "new": 267700,
+            "7zf": 13.63,
+            "7df": -2.31,
+            "7top": 304200,
+            "7down": 261650
+          }
+        },
+        {
+          "id": "1105000500102",
+          "name": "精英防弹背心（破损）",
+          "grade": "5",
+          "primary": "装备",
+          "second": "护甲",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/11050005001.png",
+          "length": "3",
+          "width": "4",
+          "combat_value": 127200,
+          "dept_value": null,
+          "value": {
+            "new": 210500,
+            "7zf": 19.05,
+            "7df": -4.98,
+            "7top": 250600,
+            "7down": 200519
+          }
+        },
+        {
+          "id": "1105000500201",
+          "name": "Hvk-2防弹衣（几乎全新）",
+          "grade": "5",
+          "primary": "装备",
+          "second": "护甲",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/11050005002.png",
+          "length": "4",
+          "width": "4",
+          "combat_value": 200000,
+          "dept_value": null,
+          "value": {
+            "new": 220400,
+            "7zf": 10.71,
+            "7df": -7.66,
+            "7top": 244000,
+            "7down": 204712
+          }
+        },
+        {
+          "id": "1105000500202",
+          "name": "Hvk-2防弹衣（破损）",
+          "grade": "5",
+          "primary": "装备",
+          "second": "护甲",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/11050005002.png",
+          "length": "4",
+          "width": "4",
+          "combat_value": 128100,
+          "dept_value": null,
+          "value": {
+            "new": 188000,
+            "7zf": 13.78,
+            "7df": -3.55,
+            "7top": 213900,
+            "7down": 181554
+          }
+        },
+        {
+          "id": "1105000500301",
+          "name": "FS复合防弹衣（几乎全新）",
+          "grade": "5",
+          "primary": "装备",
+          "second": "护甲",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/11050005003.png",
+          "length": "3",
+          "width": "4",
+          "combat_value": 214700,
+          "dept_value": null,
+          "value": {
+            "new": 237500,
+            "7zf": 6.69,
+            "7df": -3.42,
+            "7top": 253400,
+            "7down": 229646
+          }
+        },
+        {
+          "id": "1105000500302",
+          "name": "FS复合防弹衣（破损）",
+          "grade": "5",
+          "primary": "装备",
+          "second": "护甲",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/11050005003.png",
+          "length": "3",
+          "width": "4",
+          "combat_value": 135500,
+          "dept_value": null,
+          "value": {
+            "new": 195600,
+            "7zf": 10.02,
+            "7df": -7.11,
+            "7top": 215200,
+            "7down": 182619
+          }
+        },
+        {
+          "id": "1105000500401",
+          "name": "重型突击背心（几乎全新）",
+          "grade": "5",
+          "primary": "装备",
+          "second": "护甲",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/11050005004.png",
+          "length": "4",
+          "width": "4",
+          "combat_value": 254400,
+          "dept_value": null,
+          "value": {
+            "new": 277500,
+            "7zf": 6.45,
+            "7df": -10.71,
+            "7top": 295400,
+            "7down": 250655
+          }
+        },
+        {
+          "id": "1105000500402",
+          "name": "重型突击背心（破损）",
+          "grade": "5",
+          "primary": "装备",
+          "second": "护甲",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/11050005004.png",
+          "length": "4",
+          "width": "4",
+          "combat_value": 160900,
+          "dept_value": null,
+          "value": {
+            "new": 206400,
+            "7zf": 10.71,
+            "7df": -7.68,
+            "7top": 228500,
+            "7down": 191674
+          }
+        },
+        {
+          "id": "1105000600201",
+          "name": "HA-2防弹装甲（几乎全新）",
+          "grade": "6",
+          "primary": "装备",
+          "second": "护甲",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/11050006002.png",
+          "length": "4",
+          "width": "4",
+          "combat_value": 1899000,
+          "dept_value": null,
+          "value": {
+            "new": 1005400,
+            "7zf": 92.88,
+            "7df": -20.68,
+            "7top": 1939200,
+            "7down": 833116
+          }
+        },
+        {
+          "id": "1105000600202",
+          "name": "HA-2防弹装甲（破损）",
+          "grade": "6",
+          "primary": "装备",
+          "second": "护甲",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/11050006002.png",
+          "length": "4",
+          "width": "4",
+          "combat_value": 1410100,
+          "dept_value": null,
+          "value": {
+            "new": 875300,
+            "7zf": 171.64,
+            "7df": -29.82,
+            "7top": 2377700,
+            "7down": 674265
+          }
+        }
+      ]
+    },
+    "chestRigs": {
+      "request": {
+        "type": [
+          "胸挂"
+        ]
+      },
+      "code": 0,
+      "updateTime": "2026-12-25 16:12:52",
+      "msg": "获取成功",
+      "data": [
+        {
+          "id": "11070001001",
+          "name": "便携胸包",
+          "grade": "1",
+          "primary": "装备",
+          "second": "胸挂",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/11070001001.png",
+          "length": "1",
+          "width": "2",
+          "combat_value": 1900,
+          "dept_value": null,
+          "value": {
+            "new": 1900,
+            "7zf": 1.58,
+            "7df": 0,
+            "7top": 1930,
+            "7down": 1900
+          }
+        },
+        {
+          "id": "11070001002",
+          "name": "快速侦察胸挂",
+          "grade": "1",
+          "primary": "装备",
+          "second": "胸挂",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/11070001002.png",
+          "length": "1",
+          "width": "2",
+          "combat_value": 1900,
+          "dept_value": null,
+          "value": {
+            "new": 1900,
+            "7zf": 1.58,
+            "7df": 0,
+            "7top": 1930,
+            "7down": 1900
+          }
+        },
+        {
+          "id": "11070001003",
+          "name": "轻型战术胸挂",
+          "grade": "1",
+          "primary": "装备",
+          "second": "胸挂",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/11070001003.png",
+          "length": "1",
+          "width": "2",
+          "combat_value": 1900,
+          "dept_value": null,
+          "value": {
+            "new": 1900,
+            "7zf": 3.68,
+            "7df": 0,
+            "7top": 1970,
+            "7down": 1900
+          }
+        },
+        {
+          "id": "11070001004",
+          "name": "简易挂载包",
+          "grade": "1",
+          "primary": "装备",
+          "second": "胸挂",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/11070001004.png",
+          "length": "1",
+          "width": "2",
+          "combat_value": 1900,
+          "dept_value": null,
+          "value": {
+            "new": 1900,
+            "7zf": 3.68,
+            "7df": 0,
+            "7top": 1970,
+            "7down": 1900
+          }
+        },
+        {
+          "id": "11070002001",
+          "name": "尼龙挎包",
+          "grade": "2",
+          "primary": "装备",
+          "second": "胸挂",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/11070002001.png",
+          "length": "1",
+          "width": "2",
+          "combat_value": 3300,
+          "dept_value": null,
+          "value": {
+            "new": 3400,
+            "7zf": 0,
+            "7df": -3.03,
+            "7top": 3400,
+            "7down": 3300
+          }
+        },
+        {
+          "id": "11070002002",
+          "name": "HK3便携胸挂",
+          "grade": "2",
+          "primary": "装备",
+          "second": "胸挂",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/11070002002.png",
+          "length": "1",
+          "width": "2",
+          "combat_value": 3600,
+          "dept_value": null,
+          "value": {
+            "new": 3600,
+            "7zf": 2.78,
+            "7df": -5.88,
+            "7top": 3700,
+            "7down": 3400
+          }
+        },
+        {
+          "id": "11070002003",
+          "name": "D01轻型胸挂",
+          "grade": "2",
+          "primary": "装备",
+          "second": "胸挂",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/11070002003.png",
+          "length": "1",
+          "width": "2",
+          "combat_value": 3700,
+          "dept_value": null,
+          "value": {
+            "new": 3700,
+            "7zf": 5.41,
+            "7df": -2.78,
+            "7top": 3900,
+            "7down": 3600
+          }
+        },
+        {
+          "id": "11070002004",
+          "name": "通用战术胸挂",
+          "grade": "2",
+          "primary": "装备",
+          "second": "胸挂",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/11070002004.png",
+          "length": "1",
+          "width": "2",
+          "combat_value": 4600,
+          "dept_value": null,
+          "value": {
+            "new": 4700,
+            "7zf": 2.13,
+            "7df": -4.44,
+            "7top": 4800,
+            "7down": 4500
+          }
+        },
+        {
+          "id": "11070003001",
+          "name": "简易携行弹挂",
+          "grade": "3",
+          "primary": "装备",
+          "second": "胸挂",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/11070003001.png",
+          "length": "2",
+          "width": "2",
+          "combat_value": 4000,
+          "dept_value": null,
+          "value": {
+            "new": 3900,
+            "7zf": 32.69,
+            "7df": 0,
+            "7top": 5175,
+            "7down": 3900
+          }
+        },
+        {
+          "id": "11070003002",
+          "name": "HD3战术胸挂",
+          "grade": "3",
+          "primary": "装备",
+          "second": "胸挂",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/11070003002.png",
+          "length": "2",
+          "width": "2",
+          "combat_value": 4500,
+          "dept_value": null,
+          "value": {
+            "new": 4300,
+            "7zf": 18.58,
+            "7df": 0,
+            "7top": 5099,
+            "7down": 4300
+          }
+        },
+        {
+          "id": "11070003003",
+          "name": "DSA战术胸挂",
+          "grade": "3",
+          "primary": "装备",
+          "second": "胸挂",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/11070003003.png",
+          "length": "2",
+          "width": "2",
+          "combat_value": 5400,
+          "dept_value": null,
+          "value": {
+            "new": 4700,
+            "7zf": 51.06,
+            "7df": 0,
+            "7top": 7100,
+            "7down": 4700
+          }
+        },
+        {
+          "id": "11070003004",
+          "name": "G01战术弹挂",
+          "grade": "3",
+          "primary": "装备",
+          "second": "胸挂",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/11070003004.png",
+          "length": "2",
+          "width": "2",
+          "combat_value": 9500,
+          "dept_value": null,
+          "value": {
+            "new": 9800,
+            "7zf": 3.06,
+            "7df": -4.26,
+            "7top": 10100,
+            "7down": 9400
+          }
+        },
+        {
+          "id": "11070004001",
+          "name": "强袭战术背心",
+          "grade": "4",
+          "primary": "装备",
+          "second": "胸挂",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/11070004001.png",
+          "length": "2",
+          "width": "2",
+          "combat_value": 24600,
+          "dept_value": null,
+          "value": {
+            "new": 23200,
+            "7zf": 12.93,
+            "7df": -10.48,
+            "7top": 26200,
+            "7down": 21000
+          }
+        },
+        {
+          "id": "11070004002",
+          "name": "突击者战术背心",
+          "grade": "4",
+          "primary": "装备",
+          "second": "胸挂",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/11070004002.png",
+          "length": "2",
+          "width": "2",
+          "combat_value": 57000,
+          "dept_value": null,
+          "value": {
+            "new": 54200,
+            "7zf": 15.13,
+            "7df": -10.39,
+            "7top": 62400,
+            "7down": 49100
+          }
+        },
+        {
+          "id": "11070004003",
+          "name": "DRC先进侦察胸挂",
+          "grade": "4",
+          "primary": "装备",
+          "second": "胸挂",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/11070004003.png",
+          "length": "2",
+          "width": "2",
+          "combat_value": 87700,
+          "dept_value": null,
+          "value": {
+            "new": 85500,
+            "7zf": 11.35,
+            "7df": -8.09,
+            "7top": 95200,
+            "7down": 79100
+          }
+        },
+        {
+          "id": "11070004004",
+          "name": "GIR野战胸挂",
+          "grade": "4",
+          "primary": "装备",
+          "second": "胸挂",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/11070004004.png",
+          "length": "2",
+          "width": "2",
+          "combat_value": 119800,
+          "dept_value": null,
+          "value": {
+            "new": 121600,
+            "7zf": 2.18,
+            "7df": -4.47,
+            "7top": 124253,
+            "7down": 116400
+          }
+        }
+      ]
+    },
+    "backpacks": {
+      "request": {
+        "type": [
+          "背包"
+        ]
+      },
+      "code": 0,
+      "updateTime": "2026-12-25 16:12:52",
+      "msg": "获取成功",
+      "data": [
+        {
+          "id": "11080001001",
+          "name": "斜挎包",
+          "grade": "1",
+          "primary": "装备",
+          "second": "背包",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/11080001001.png",
+          "length": "1",
+          "width": "2",
+          "combat_value": 2700,
+          "dept_value": null,
+          "value": {
+            "new": 2700,
+            "7zf": 1.85,
+            "7df": 0,
+            "7top": 2750,
+            "7down": 2700
+          }
+        },
+        {
+          "id": "11080001002",
+          "name": "运动背包",
+          "grade": "1",
+          "primary": "装备",
+          "second": "背包",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/11080001002.png",
+          "length": "2",
+          "width": "2",
+          "combat_value": 3800,
+          "dept_value": null,
+          "value": {
+            "new": 3700,
+            "7zf": 2.59,
+            "7df": 0,
+            "7top": 3796,
+            "7down": 3700
+          }
+        },
+        {
+          "id": "11080001003",
+          "name": "旅行背包",
+          "grade": "1",
+          "primary": "装备",
+          "second": "背包",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/11080001003.png",
+          "length": "2",
+          "width": "2",
+          "combat_value": 4900,
+          "dept_value": null,
+          "value": {
+            "new": 4900,
+            "7zf": 1.27,
+            "7df": 0,
+            "7top": 4962,
+            "7down": 4900
+          }
+        },
+        {
+          "id": "11080001004",
+          "name": "DG运动背包",
+          "grade": "1",
+          "primary": "装备",
+          "second": "背包",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/11080001004.png",
+          "length": "2",
+          "width": "2",
+          "combat_value": 6100,
+          "dept_value": null,
+          "value": {
+            "new": 9000,
+            "7zf": 0,
+            "7df": -46.87,
+            "7top": 9000,
+            "7down": 6128
+          }
+        },
+        {
+          "id": "11080001005",
+          "name": "帆布背囊",
+          "grade": "1",
+          "primary": "装备",
+          "second": "背包",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/11080001005.png",
+          "length": "2",
+          "width": "2",
+          "combat_value": 4900,
+          "dept_value": null,
+          "value": {
+            "new": 8600,
+            "7zf": 0,
+            "7df": -73.32,
+            "7top": 8600,
+            "7down": 4962
+          }
+        },
+        {
+          "id": "11080002001",
+          "name": "轻型户外背包",
+          "grade": "2",
+          "primary": "装备",
+          "second": "背包",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/11080002001.png",
+          "length": "2",
+          "width": "2",
+          "combat_value": 6900,
+          "dept_value": null,
+          "value": {
+            "new": 8600,
+            "7zf": 0,
+            "7df": -28.01,
+            "7top": 8600,
+            "7down": 6718
+          }
+        },
+        {
+          "id": "11080002002",
+          "name": "战术快拆背包",
+          "grade": "2",
+          "primary": "装备",
+          "second": "背包",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/11080002002.png",
+          "length": "2",
+          "width": "2",
+          "combat_value": 9300,
+          "dept_value": null,
+          "value": {
+            "new": 15300,
+            "7zf": 0,
+            "7df": -70,
+            "7top": 15300,
+            "7down": 9000
+          }
+        },
+        {
+          "id": "11080002003",
+          "name": "突袭战术背包",
+          "grade": "2",
+          "primary": "装备",
+          "second": "背包",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/11080002003.png",
+          "length": "2",
+          "width": "2",
+          "combat_value": 8200,
+          "dept_value": null,
+          "value": {
+            "new": 15100,
+            "7zf": 0,
+            "7df": -75.07,
+            "7top": 15100,
+            "7down": 8625
+          }
+        },
+        {
+          "id": "11080002004",
+          "name": "露营背包",
+          "grade": "2",
+          "primary": "装备",
+          "second": "背包",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/11080002004.png",
+          "length": "2",
+          "width": "2",
+          "combat_value": 8200,
+          "dept_value": null,
+          "value": {
+            "new": 8800,
+            "7zf": 0,
+            "7df": -2.03,
+            "7top": 8800,
+            "7down": 8625
+          }
+        },
+        {
+          "id": "11080003001",
+          "name": "大型登山包",
+          "grade": "3",
+          "primary": "装备",
+          "second": "背包",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/11080003001.png",
+          "length": "2",
+          "width": "2",
+          "combat_value": 8800,
+          "dept_value": null,
+          "value": {
+            "new": 8800,
+            "7zf": 1.02,
+            "7df": 0,
+            "7top": 8890,
+            "7down": 8800
+          }
+        },
+        {
+          "id": "11080003002",
+          "name": "3H战术背包",
+          "grade": "3",
+          "primary": "装备",
+          "second": "背包",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/11080003002.png",
+          "length": "2",
+          "width": "2",
+          "combat_value": 15100,
+          "dept_value": null,
+          "value": {
+            "new": 15300,
+            "7zf": 0.59,
+            "7df": -3.24,
+            "7top": 15390,
+            "7down": 14820
+          }
+        },
+        {
+          "id": "11080003003",
+          "name": "DASH战术背包",
+          "grade": "3",
+          "primary": "装备",
+          "second": "背包",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/11080003003.png",
+          "length": "2",
+          "width": "2",
+          "combat_value": 15400,
+          "dept_value": null,
+          "value": {
+            "new": 15100,
+            "7zf": 0.37,
+            "7df": 0,
+            "7top": 15156,
+            "7down": 15100
+          }
+        },
+        {
+          "id": "11080003004",
+          "name": "GA野战背包",
+          "grade": "3",
+          "primary": "装备",
+          "second": "背包",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/11080003004.png",
+          "length": "2",
+          "width": "2",
+          "combat_value": 22800,
+          "dept_value": null,
+          "value": {
+            "new": 21700,
+            "7zf": 0.23,
+            "7df": 0,
+            "7top": 21750,
+            "7down": 21700
+          }
+        },
+        {
+          "id": "11080003005",
+          "name": "雨林猎手背包",
+          "grade": "3",
+          "primary": "装备",
+          "second": "背包",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/11080003005.png",
+          "length": "2",
+          "width": "2",
+          "combat_value": 20300,
+          "dept_value": null,
+          "value": {
+            "new": 19600,
+            "7zf": 0.33,
+            "7df": 0,
+            "7top": 19665,
+            "7down": 19600
+          }
+        },
+        {
+          "id": "11080004001",
+          "name": "MAP侦察背包",
+          "grade": "4",
+          "primary": "装备",
+          "second": "背包",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/11080004001.png",
+          "length": "2",
+          "width": "2",
+          "combat_value": 31700,
+          "dept_value": null,
+          "value": {
+            "new": 28600,
+            "7zf": 0.13,
+            "7df": 0,
+            "7top": 28638,
+            "7down": 28600
+          }
+        },
+        {
+          "id": "11080004002",
+          "name": "野战徒步背包",
+          "grade": "4",
+          "primary": "装备",
+          "second": "背包",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/11080004002.png",
+          "length": "2",
+          "width": "2",
+          "combat_value": 31800,
+          "dept_value": null,
+          "value": {
+            "new": 29100,
+            "7zf": 0.31,
+            "7df": 0,
+            "7top": 29190,
+            "7down": 29100
+          }
+        },
+        {
+          "id": "11080004003",
+          "name": "D2战术登山包",
+          "grade": "4",
+          "primary": "装备",
+          "second": "背包",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/11080004003.png",
+          "length": "2",
+          "width": "2",
+          "combat_value": 53800,
+          "dept_value": null,
+          "value": {
+            "new": 50400,
+            "7zf": 0.06,
+            "7df": -2.44,
+            "7top": 50430,
+            "7down": 49200
+          }
+        },
+        {
+          "id": "11080004004",
+          "name": "GT1户外登山包",
+          "grade": "4",
+          "primary": "装备",
+          "second": "背包",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/11080004004.png",
+          "length": "2",
+          "width": "2",
+          "combat_value": 53300,
+          "dept_value": null,
+          "value": {
+            "new": 53600,
+            "7zf": 0.05,
+            "7df": -2.58,
+            "7top": 53625,
+            "7down": 52250
+          }
+        },
+        {
+          "id": "11080004005",
+          "name": "穿山甲通用战术包",
+          "grade": "4",
+          "primary": "装备",
+          "second": "背包",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/11080004005.png",
+          "length": "2",
+          "width": "2",
+          "combat_value": 53900,
+          "dept_value": null,
+          "value": {
+            "new": 47500,
+            "7zf": 9.83,
+            "7df": 0,
+            "7top": 52170,
+            "7down": 47500
+          }
+        },
+        {
+          "id": "11080005001",
+          "name": "ALS背负系统",
+          "grade": "5",
+          "primary": "装备",
+          "second": "背包",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/11080005001.png",
+          "length": "3",
+          "width": "3",
+          "combat_value": 48200,
+          "dept_value": null,
+          "value": {
+            "new": 46100,
+            "7zf": 0.02,
+            "7df": 0,
+            "7top": 46110,
+            "7down": 46100
+          }
+        },
+        {
+          "id": "11080005002",
+          "name": "HLS-2重型背包",
+          "grade": "5",
+          "primary": "装备",
+          "second": "背包",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/11080005002.png",
+          "length": "3",
+          "width": "3",
+          "combat_value": 73800,
+          "dept_value": null,
+          "value": {
+            "new": 72400,
+            "7zf": 0,
+            "7df": -12.51,
+            "7top": 72400,
+            "7down": 64350
+          }
+        },
+        {
+          "id": "11080005003",
+          "name": "D3战术登山包",
+          "grade": "5",
+          "primary": "装备",
+          "second": "背包",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/11080005003.png",
+          "length": "3",
+          "width": "3",
+          "combat_value": 97400,
+          "dept_value": null,
+          "value": {
+            "new": 95300,
+            "7zf": 0.07,
+            "7df": -4.01,
+            "7top": 95370,
+            "7down": 91630
+          }
+        },
+        {
+          "id": "11080005004",
+          "name": "GT5野战背包",
+          "grade": "5",
+          "primary": "装备",
+          "second": "背包",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/11080005004.png",
+          "length": "3",
+          "width": "3",
+          "combat_value": 165800,
+          "dept_value": null,
+          "value": {
+            "new": 168700,
+            "7zf": 0,
+            "7df": -17.15,
+            "7top": 168700,
+            "7down": 144000
+          }
+        },
+        {
+          "id": "11080006002",
+          "name": "重型登山包",
+          "grade": "6",
+          "primary": "装备",
+          "second": "背包",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/11080006002.png",
+          "length": "3",
+          "width": "3",
+          "combat_value": 640600,
+          "dept_value": null,
+          "value": {
+            "new": 687100,
+            "7zf": 0,
+            "7df": -1.26,
+            "7top": 687100,
+            "7down": 678527
+          }
+        }
+      ]
+    },
+    "attachments": {
+      "request": {
+        "type": [
+          "配件"
+        ]
+      },
+      "code": 0,
+      "updateTime": "2026-12-25 16:12:52",
+      "msg": "获取成功",
+      "data": [
+        {
+          "id": "13140000021",
+          "name": "实用垂直握把",
+          "grade": "2",
+          "primary": "配件",
+          "second": "前握把",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/13140000021.png",
+          "length": "1",
+          "width": "1",
+          "combat_value": 3400,
+          "dept_value": null,
+          "value": {
+            "new": 3500,
+            "7zf": 1.54,
+            "7df": 0,
+            "7top": 3554,
+            "7down": 3500
+          }
+        },
+        {
+          "id": "13140000022",
+          "name": "相位战斗前握把",
+          "grade": "4",
+          "primary": "配件",
+          "second": "前握把",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/13140000022.png",
+          "length": "1",
+          "width": "1",
+          "combat_value": 46700,
+          "dept_value": null,
+          "value": {
+            "new": 44500,
+            "7zf": 16.18,
+            "7df": -18.89,
+            "7top": 51700,
+            "7down": 37431
+          }
+        },
+        {
+          "id": "13140000023",
+          "name": "迷你阻手器",
+          "grade": "2",
+          "primary": "配件",
+          "second": "前握把",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/13140000023.png",
+          "length": "1",
+          "width": "1",
+          "combat_value": 3400,
+          "dept_value": null,
+          "value": {
+            "new": 3500,
+            "7zf": 665.71,
+            "7df": 0,
+            "7top": 26800,
+            "7down": 3500
+          }
+        },
+        {
+          "id": "13140000024",
+          "name": "竞赛阻手器",
+          "grade": "4",
+          "primary": "配件",
+          "second": "前握把",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/13140000024.png",
+          "length": "1",
+          "width": "1",
+          "combat_value": 24000,
+          "dept_value": null,
+          "value": {
+            "new": 25000,
+            "7zf": 0.31,
+            "7df": -3.73,
+            "7top": 25077,
+            "7down": 24100
+          }
+        },
+        {
+          "id": "13140000025",
+          "name": "VFG骑士前握把",
+          "grade": "3",
+          "primary": "配件",
+          "second": "前握把",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/13140000025.png",
+          "length": "1",
+          "width": "1",
+          "combat_value": 11900,
+          "dept_value": null,
+          "value": {
+            "new": 10800,
+            "7zf": 23.15,
+            "7df": 0,
+            "7top": 13300,
+            "7down": 10800
+          }
+        },
+        {
+          "id": "13140000026",
+          "name": "斜角阻手器",
+          "grade": "4",
+          "primary": "配件",
+          "second": "前握把",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/13140000026.png",
+          "length": "1",
+          "width": "1",
+          "combat_value": 24000,
+          "dept_value": null,
+          "value": {
+            "new": 24800,
+            "7zf": 8.47,
+            "7df": 0,
+            "7top": 26900,
+            "7down": 24800
+          }
+        },
+        {
+          "id": "13140000027",
+          "name": "战术三角握把",
+          "grade": "4",
+          "primary": "配件",
+          "second": "前握把",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/13140000027.png",
+          "length": "1",
+          "width": "1",
+          "combat_value": 23900,
+          "dept_value": null,
+          "value": {
+            "new": 25000,
+            "7zf": 23.2,
+            "7df": -8.22,
+            "7top": 30800,
+            "7down": 23101
+          }
+        },
+        {
+          "id": "13140000028",
+          "name": "ZFSG战术握把",
+          "grade": "2",
+          "primary": "配件",
+          "second": "前握把",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/13140000028.png",
+          "length": "1",
+          "width": "1",
+          "combat_value": 3500,
+          "dept_value": null,
+          "value": {
+            "new": 3500,
+            "7zf": 1.54,
+            "7df": 0,
+            "7top": 3554,
+            "7down": 3500
+          }
+        },
+        {
+          "id": "13140000029",
+          "name": "RK-0前握把",
+          "grade": "4",
+          "primary": "配件",
+          "second": "前握把",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/13140000029.png",
+          "length": "1",
+          "width": "1",
+          "combat_value": 29000,
+          "dept_value": null,
+          "value": {
+            "new": 39200,
+            "7zf": 0,
+            "7df": -57.43,
+            "7top": 39200,
+            "7down": 24900
+          }
+        },
+        {
+          "id": "13140000030",
+          "name": "密令斜角握把",
+          "grade": "4",
+          "primary": "配件",
+          "second": "前握把",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/13140000030.png",
+          "length": "1",
+          "width": "1",
+          "combat_value": 46600,
+          "dept_value": null,
+          "value": {
+            "new": 50000,
+            "7zf": 0.18,
+            "7df": -3.52,
+            "7top": 50091,
+            "7down": 48301
+          }
+        },
+        {
+          "id": "13140000032",
+          "name": "战术垂直握把",
+          "grade": "4",
+          "primary": "配件",
+          "second": "前握把",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/13140000032.png",
+          "length": "1",
+          "width": "1",
+          "combat_value": 23900,
+          "dept_value": null,
+          "value": {
+            "new": 24900,
+            "7zf": 0.08,
+            "7df": -61.69,
+            "7top": 24921,
+            "7down": 15400
+          }
+        },
+        {
+          "id": "13140000033",
+          "name": "幻影垂直握把",
+          "grade": "4",
+          "primary": "配件",
+          "second": "前握把",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/13140000033.png",
+          "length": "1",
+          "width": "1",
+          "combat_value": 49200,
+          "dept_value": null,
+          "value": {
+            "new": 51500,
+            "7zf": 0.04,
+            "7df": 0,
+            "7top": 51523,
+            "7down": 51500
+          }
+        },
+        {
+          "id": "13140000034",
+          "name": "共振人体工程握把",
+          "grade": "4",
+          "primary": "配件",
+          "second": "前握把",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/13140000034.png",
+          "length": "1",
+          "width": "1",
+          "combat_value": 51400,
+          "dept_value": null,
+          "value": {
+            "new": 55300,
+            "7zf": 0,
+            "7df": -6.76,
+            "7top": 55300,
+            "7down": 51800
+          }
+        },
+        {
+          "id": "13140000035",
+          "name": "X25U斜侧战斗握把",
+          "grade": "4",
+          "primary": "配件",
+          "second": "前握把",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/13140000035.png",
+          "length": "1",
+          "width": "1",
+          "combat_value": 33600,
+          "dept_value": null,
+          "value": {
+            "new": 30800,
+            "7zf": 25,
+            "7df": -10.08,
+            "7top": 38500,
+            "7down": 27979
+          }
+        },
+        {
+          "id": "13140000036",
+          "name": "K1精英斜角握把",
+          "grade": "4",
+          "primary": "配件",
+          "second": "前握把",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/13140000036.png",
+          "length": "1",
+          "width": "1",
+          "combat_value": 27400,
+          "dept_value": null,
+          "value": {
+            "new": 25000,
+            "7zf": 11.6,
+            "7df": -8.24,
+            "7top": 27900,
+            "7down": 23097
+          }
+        },
+        {
+          "id": "13140000037",
+          "name": "折叠握把",
+          "grade": "3",
+          "primary": "配件",
+          "second": "前握把",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/13140000037.png",
+          "length": "1",
+          "width": "1",
+          "combat_value": 10400,
+          "dept_value": null,
+          "value": {
+            "new": 10800,
+            "7zf": 129.63,
+            "7df": 0,
+            "7top": 24800,
+            "7down": 10800
+          }
+        },
+        {
+          "id": "13140000038",
+          "name": "伸缩脚架握把",
+          "grade": "4",
+          "primary": "配件",
+          "second": "前握把",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/13140000038.png",
+          "length": "1",
+          "width": "1",
+          "combat_value": 18000,
+          "dept_value": null,
+          "value": {
+            "new": 16300,
+            "7zf": 35.58,
+            "7df": -13.19,
+            "7top": 22100,
+            "7down": 14400
+          }
+        },
+        {
+          "id": "13140000039",
+          "name": "共振二代前握把",
+          "grade": "4",
+          "primary": "配件",
+          "second": "前握把",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/13140000039.png",
+          "length": "1",
+          "width": "1",
+          "combat_value": 49800,
+          "dept_value": null,
+          "value": {
+            "new": 51800,
+            "7zf": 0.19,
+            "7df": 0,
+            "7top": 51899,
+            "7down": 51800
+          }
+        },
+        {
+          "id": "13140000040",
+          "name": "CR棱镜阻手器",
+          "grade": "4",
+          "primary": "配件",
+          "second": "前握把",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/13140000040.png",
+          "length": "1",
+          "width": "1",
+          "combat_value": 24200,
+          "dept_value": null,
+          "value": {
+            "new": 25100,
+            "7zf": 0.1,
+            "7df": -3.91,
+            "7top": 25125,
+            "7down": 24155
+          }
+        },
+        {
+          "id": "13140000041",
+          "name": "破晓垂直手电握把",
+          "grade": "4",
+          "primary": "配件",
+          "second": "前握把",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/13140000041.png",
+          "length": "1",
+          "width": "1",
+          "combat_value": 13900,
+          "dept_value": null,
+          "value": {
+            "new": 13300,
+            "7zf": 87.97,
+            "7df": -15.87,
+            "7top": 25000,
+            "7down": 11478
+          }
+        },
+        {
+          "id": "13140000042",
+          "name": "黎明三角手电握把",
+          "grade": "4",
+          "primary": "配件",
+          "second": "前握把",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/13140000042.png",
+          "length": "1",
+          "width": "1",
+          "combat_value": 29500,
+          "dept_value": null,
+          "value": {
+            "new": 26600,
+            "7zf": 26.69,
+            "7df": -7.26,
+            "7top": 33700,
+            "7down": 24800
+          }
+        },
+        {
+          "id": "13140000043",
+          "name": "EC通用前阻手",
+          "grade": "4",
+          "primary": "配件",
+          "second": "前握把",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/13140000043.png",
+          "length": "1",
+          "width": "1",
+          "combat_value": 49200,
+          "dept_value": null,
+          "value": {
+            "new": 51400,
+            "7zf": 0.07,
+            "7df": 0,
+            "7top": 51434,
+            "7down": 51400
+          }
+        },
+        {
+          "id": "13140000044",
+          "name": "共振三代握把",
+          "grade": "4",
+          "primary": "配件",
+          "second": "前握把",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/13140000044.png",
+          "length": "1",
+          "width": "1",
+          "combat_value": 49300,
+          "dept_value": null,
+          "value": {
+            "new": 51400,
+            "7zf": 0.07,
+            "7df": 0,
+            "7top": 51434,
+            "7down": 51400
+          }
+        },
+        {
+          "id": "13160000005",
+          "name": "PEQ-2红色激光镭指",
+          "grade": "4",
+          "primary": "配件",
+          "second": "功能性配件",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/13160000005.png",
+          "length": "1",
+          "width": "1",
+          "combat_value": 25900,
+          "dept_value": null,
+          "value": {
+            "new": 27700,
+            "7zf": 3.97,
+            "7df": -3.36,
+            "7top": 28800,
+            "7down": 26800
+          }
+        },
+        {
+          "id": "13160000006",
+          "name": "LA-3C绿色激光镭指",
+          "grade": "4",
+          "primary": "配件",
+          "second": "功能性配件",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/13160000006.png",
+          "length": "1",
+          "width": "1",
+          "combat_value": 26800,
+          "dept_value": null,
+          "value": {
+            "new": 25500,
+            "7zf": 13.49,
+            "7df": 0,
+            "7top": 28940,
+            "7down": 25500
+          }
+        },
+        {
+          "id": "13160000007",
+          "name": "耀斑战术手电",
+          "grade": "4",
+          "primary": "配件",
+          "second": "功能性配件",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/13160000007.png",
+          "length": "1",
+          "width": "1",
+          "combat_value": 31700,
+          "dept_value": null,
+          "value": {
+            "new": 33300,
+            "7zf": 0.08,
+            "7df": -6.73,
+            "7top": 33327,
+            "7down": 31200
+          }
+        },
+        {
+          "id": "13160000008",
+          "name": "实用枪灯",
+          "grade": "3",
+          "primary": "配件",
+          "second": "功能性配件",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/13160000008.png",
+          "length": "1",
+          "width": "1",
+          "combat_value": 7900,
+          "dept_value": null,
+          "value": {
+            "new": 7400,
+            "7zf": 6.08,
+            "7df": 0,
+            "7top": 7850,
+            "7down": 7400
+          }
+        },
+        {
+          "id": "13160000009",
+          "name": "PERST-7蓝色激光镭指",
+          "grade": "4",
+          "primary": "配件",
+          "second": "功能性配件",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/13160000009.png",
+          "length": "1",
+          "width": "1",
+          "combat_value": 27300,
+          "dept_value": null,
+          "value": {
+            "new": 17200,
+            "7zf": 67.8,
+            "7df": 0,
+            "7top": 28862,
+            "7down": 17200
+          }
+        },
+        {
+          "id": "13160000010",
+          "name": "DBAL-X2紫色激光镭指",
+          "grade": "4",
+          "primary": "配件",
+          "second": "功能性配件",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/13160000010.png",
+          "length": "1",
+          "width": "1",
+          "combat_value": 28100,
+          "dept_value": null,
+          "value": {
+            "new": 28700,
+            "7zf": 30.66,
+            "7df": -6.93,
+            "7top": 37500,
+            "7down": 26840
+          }
+        },
+        {
+          "id": "13160000013",
+          "name": "CAR15绑手电",
+          "grade": "2",
+          "primary": "配件",
+          "second": "功能性配件",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/13160000013.png",
+          "length": "1",
+          "width": "1",
+          "combat_value": 2600,
+          "dept_value": null,
+          "value": {
+            "new": 2600,
+            "7zf": 1.5,
+            "7df": 0,
+            "7top": 2639,
+            "7down": 2600
+          }
+        },
+        {
+          "id": "13160000014",
+          "name": "OLIGHT Baldr Pro R多功能手电",
+          "grade": "4",
+          "primary": "配件",
+          "second": "功能性配件",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/13160000014.png",
+          "length": "1",
+          "width": "1",
+          "combat_value": 31300,
+          "dept_value": null,
+          "value": {
+            "new": 66700,
+            "7zf": 57.87,
+            "7df": -161.57,
+            "7top": 105300,
+            "7down": 25500
+          }
+        },
+        {
+          "id": "13160000015",
+          "name": "下挂手枪灯",
+          "grade": "3",
+          "primary": "配件",
+          "second": "功能性配件",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/13160000015.png",
+          "length": "1",
+          "width": "1",
+          "combat_value": 10100,
+          "dept_value": null,
+          "value": {
+            "new": 9800,
+            "7zf": 9.18,
+            "7df": -5.38,
+            "7top": 10700,
+            "7down": 9300
+          }
+        },
+        {
+          "id": "13160000016",
+          "name": "OLIGHT Odin S战术手电",
+          "grade": "4",
+          "primary": "配件",
+          "second": "功能性配件",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/13160000016.png",
+          "length": "1",
+          "width": "1",
+          "combat_value": 39100,
+          "dept_value": null,
+          "value": {
+            "new": 39500,
+            "7zf": 5.49,
+            "7df": -5.61,
+            "7top": 41667,
+            "7down": 37400
+          }
+        },
+        {
+          "id": "13160000018",
+          "name": "OLIGHT WARRIOR 3S战术手电",
+          "grade": "4",
+          "primary": "配件",
+          "second": "功能性配件",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/13160000018.png",
+          "length": "1",
+          "width": "1",
+          "combat_value": 92100,
+          "dept_value": null,
+          "value": {
+            "new": 92900,
+            "7zf": 20.57,
+            "7df": -2.65,
+            "7top": 112014,
+            "7down": 90500
+          }
+        },
+        {
+          "id": "13160000020",
+          "name": "JAD下挂激光",
+          "grade": "3",
+          "primary": "配件",
+          "second": "功能性配件",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/13160000020.png",
+          "length": "1",
+          "width": "1",
+          "combat_value": 29000,
+          "dept_value": null,
+          "value": {
+            "new": 28900,
+            "7zf": 6.57,
+            "7df": -43.64,
+            "7top": 30800,
+            "7down": 20120
+          }
+        },
+        {
+          "id": "13170000001",
+          "name": "AWM两脚架",
+          "grade": "3",
+          "primary": "配件",
+          "second": "功能性配件",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/13170000001.png",
+          "length": "2",
+          "width": "1",
+          "combat_value": 22900,
+          "dept_value": null,
+          "value": {
+            "new": 23300,
+            "7zf": 0.36,
+            "7df": -9.16,
+            "7top": 23384,
+            "7down": 21344
+          }
+        },
+        {
+          "id": "13170000002",
+          "name": "PKM两脚架",
+          "grade": "3",
+          "primary": "配件",
+          "second": "功能性配件",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/13170000002.png",
+          "length": "1",
+          "width": "1",
+          "combat_value": 9600,
+          "dept_value": null,
+          "value": {
+            "new": 9800,
+            "7zf": 6.12,
+            "7df": 0,
+            "7top": 10400,
+            "7down": 9800
+          }
+        },
+        {
+          "id": "13170000003",
+          "name": "SV98两脚架",
+          "grade": "2",
+          "primary": "配件",
+          "second": "功能性配件",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/13170000003.png",
+          "length": "1",
+          "width": "2",
+          "combat_value": 5500,
+          "dept_value": null,
+          "value": {
+            "new": 5600,
+            "7zf": 0.5,
+            "7df": -4.03,
+            "7top": 5628,
+            "7down": 5383
+          }
+        },
+        {
+          "id": "13170000004",
+          "name": "实用两脚架",
+          "grade": "3",
+          "primary": "配件",
+          "second": "功能性配件",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/13170000004.png",
+          "length": "2",
+          "width": "1",
+          "combat_value": 15400,
+          "dept_value": null,
+          "value": {
+            "new": 15900,
+            "7zf": 0.26,
+            "7df": 0,
+            "7top": 15942,
+            "7down": 15900
+          }
+        },
+        {
+          "id": "13170000005",
+          "name": "AUG脚架",
+          "grade": "3",
+          "primary": "配件",
+          "second": "功能性配件",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/13170000005.png",
+          "length": "1",
+          "width": "1",
+          "combat_value": 10200,
+          "dept_value": null,
+          "value": {
+            "new": 10400,
+            "7zf": 0.37,
+            "7df": 0,
+            "7top": 10438,
+            "7down": 10400
+          }
+        },
+        {
+          "id": "13170000008",
+          "name": "AK12脚架",
+          "grade": "3",
+          "primary": "配件",
+          "second": "功能性配件",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/13170000008.png",
+          "length": "1",
+          "width": "1",
+          "combat_value": 9900,
+          "dept_value": null,
+          "value": {
+            "new": 10100,
+            "7zf": 0.12,
+            "7df": 0,
+            "7top": 10112,
+            "7down": 10100
+          }
+        },
+        {
+          "id": "13170000011",
+          "name": "QJB201脚架",
+          "grade": "4",
+          "primary": "配件",
+          "second": "功能性配件",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/13170000011.png",
+          "length": "2",
+          "width": "1",
+          "combat_value": 16700,
+          "dept_value": null,
+          "value": {
+            "new": 26800,
+            "7zf": 0,
+            "7df": -55.81,
+            "7top": 26800,
+            "7down": 17200
+          }
+        },
+        {
+          "id": "13170000013",
+          "name": "巨像稳定器",
+          "grade": "4",
+          "primary": "配件",
+          "second": "功能性配件",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/13170000013.png",
+          "length": "2",
+          "width": "1",
+          "combat_value": 53300,
+          "dept_value": null,
+          "value": {
+            "new": 46800,
+            "7zf": 32.05,
+            "7df": -69.57,
+            "7top": 61800,
+            "7down": 27600
+          }
+        },
+        {
+          "id": "13250000005",
+          "name": "PSG-1精确扳机",
+          "grade": "4",
+          "primary": "配件",
+          "second": "功能性配件",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/13250000005.png",
+          "length": "1",
+          "width": "1",
+          "combat_value": 114900,
+          "dept_value": null,
+          "value": {
+            "new": 96300,
+            "7zf": 19.11,
+            "7df": -27.21,
+            "7top": 114700,
+            "7down": 75700
+          }
+        },
+        {
+          "id": "13250000006",
+          "name": "M1911夜鹰战术扳机",
+          "grade": "3",
+          "primary": "配件",
+          "second": "功能性配件",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/13250000006.png",
+          "length": "1",
+          "width": "1",
+          "combat_value": 8800,
+          "dept_value": null,
+          "value": {
+            "new": 8900,
+            "7zf": 0.66,
+            "7df": -20.27,
+            "7top": 8959,
+            "7down": 7400
+          }
+        },
+        {
+          "id": "13340000001",
+          "name": "蜜獾小口径快拔套(黑)",
+          "grade": "2",
+          "primary": "配件",
+          "second": "功能性配件",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/13340000001.png",
+          "length": "1",
+          "width": "1",
+          "combat_value": 5400,
+          "dept_value": null,
+          "value": {
+            "new": 5600,
+            "7zf": 0.7,
+            "7df": 0,
+            "7top": 5639,
+            "7down": 5600
+          }
+        },
+        {
+          "id": "13340000002",
+          "name": "野蜂冲锋枪快拔套(黑)",
+          "grade": "2",
+          "primary": "配件",
+          "second": "功能性配件",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/13340000002.png",
+          "length": "1",
+          "width": "1",
+          "combat_value": 5500,
+          "dept_value": null,
+          "value": {
+            "new": 5600,
+            "7zf": 0.7,
+            "7df": 0,
+            "7top": 5639,
+            "7down": 5600
+          }
+        },
+        {
+          "id": "13340000003",
+          "name": "郊狼中间威力口径快拔套(黑)",
+          "grade": "2",
+          "primary": "配件",
+          "second": "功能性配件",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/13340000003.png",
+          "length": "1",
+          "width": "1",
+          "combat_value": 5400,
+          "dept_value": null,
+          "value": {
+            "new": 5600,
+            "7zf": 0.7,
+            "7df": 0,
+            "7top": 5639,
+            "7down": 5600
+          }
+        },
+        {
+          "id": "13340000004",
+          "name": "灰熊全威力口径快拔套(黑)",
+          "grade": "2",
+          "primary": "配件",
+          "second": "功能性配件",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/13340000004.png",
+          "length": "1",
+          "width": "1",
+          "combat_value": 5400,
+          "dept_value": null,
+          "value": {
+            "new": 5600,
+            "7zf": 0.7,
+            "7df": 0,
+            "7top": 5639,
+            "7down": 5600
+          }
+        },
+        {
+          "id": "13340000005",
+          "name": "蜜獾小口径快拔套(绿)",
+          "grade": "2",
+          "primary": "配件",
+          "second": "功能性配件",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/13340000005.png",
+          "length": "1",
+          "width": "1",
+          "combat_value": 5400,
+          "dept_value": null,
+          "value": {
+            "new": 5600,
+            "7zf": 0.7,
+            "7df": 0,
+            "7top": 5639,
+            "7down": 5600
+          }
+        },
+        {
+          "id": "13340000006",
+          "name": "野蜂冲锋枪快拔套(绿)",
+          "grade": "2",
+          "primary": "配件",
+          "second": "功能性配件",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/13340000006.png",
+          "length": "1",
+          "width": "1",
+          "combat_value": 5500,
+          "dept_value": null,
+          "value": {
+            "new": 5600,
+            "7zf": 0.7,
+            "7df": 0,
+            "7top": 5639,
+            "7down": 5600
+          }
+        },
+        {
+          "id": "13340000007",
+          "name": "郊狼中间威力快拔套(绿)",
+          "grade": "2",
+          "primary": "配件",
+          "second": "功能性配件",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/13340000007.png",
+          "length": "1",
+          "width": "1",
+          "combat_value": 5500,
+          "dept_value": null,
+          "value": {
+            "new": 5600,
+            "7zf": 0.7,
+            "7df": 0,
+            "7top": 5639,
+            "7down": 5600
+          }
+        },
+        {
+          "id": "13340000008",
+          "name": "灰熊全威力快拔套(绿)",
+          "grade": "2",
+          "primary": "配件",
+          "second": "功能性配件",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/13340000008.png",
+          "length": "1",
+          "width": "1",
+          "combat_value": 5500,
+          "dept_value": null,
+          "value": {
+            "new": 5800,
+            "7zf": 0,
+            "7df": -3.57,
+            "7top": 5800,
+            "7down": 5600
+          }
+        },
+        {
+          "id": "13340000009",
+          "name": "蜜獾小口径快拔套(沙)",
+          "grade": "2",
+          "primary": "配件",
+          "second": "功能性配件",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/13340000009.png",
+          "length": "1",
+          "width": "1",
+          "combat_value": 5500,
+          "dept_value": null,
+          "value": {
+            "new": 19000,
+            "7zf": 0,
+            "7df": -239.29,
+            "7top": 19000,
+            "7down": 5600
+          }
+        },
+        {
+          "id": "13340000010",
+          "name": "野蜂冲锋枪快拔套(沙)",
+          "grade": "2",
+          "primary": "配件",
+          "second": "功能性配件",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/13340000010.png",
+          "length": "1",
+          "width": "1",
+          "combat_value": 5500,
+          "dept_value": null,
+          "value": {
+            "new": 5600,
+            "7zf": 0.7,
+            "7df": 0,
+            "7top": 5639,
+            "7down": 5600
+          }
+        },
+        {
+          "id": "13340000011",
+          "name": "郊狼中间威力快拔套(沙)",
+          "grade": "2",
+          "primary": "配件",
+          "second": "功能性配件",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/13340000011.png",
+          "length": "1",
+          "width": "1",
+          "combat_value": 5500,
+          "dept_value": null,
+          "value": {
+            "new": 5600,
+            "7zf": 0.7,
+            "7df": 0,
+            "7top": 5639,
+            "7down": 5600
+          }
+        },
+        {
+          "id": "13340000012",
+          "name": "灰熊全威力快拔套(沙)",
+          "grade": "2",
+          "primary": "配件",
+          "second": "功能性配件",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/13340000012.png",
+          "length": "1",
+          "width": "1",
+          "combat_value": 5500,
+          "dept_value": null,
+          "value": {
+            "new": 5600,
+            "7zf": 0.7,
+            "7df": 0,
+            "7top": 5639,
+            "7down": 5600
+          }
+        },
+        {
+          "id": "13370000001",
+          "name": "蜂网遮光罩",
+          "grade": "4",
+          "primary": "配件",
+          "second": "功能性配件",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/13370000001.png",
+          "length": "1",
+          "width": "1",
+          "combat_value": 16600,
+          "dept_value": null,
+          "value": {
+            "new": 17800,
+            "7zf": 55.62,
+            "7df": -25.35,
+            "7top": 27700,
+            "7down": 14200
+          }
+        },
+        {
+          "id": "13380000002",
+          "name": "M1911夜鹰战术击锤",
+          "grade": "3",
+          "primary": "配件",
+          "second": "功能性配件",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/13380000002.png",
+          "length": "1",
+          "width": "1",
+          "combat_value": 8800,
+          "dept_value": null,
+          "value": {
+            "new": 8600,
+            "7zf": 17.44,
+            "7df": -4.88,
+            "7top": 10100,
+            "7down": 8200
+          }
+        },
+        {
+          "id": "13390000002",
+          "name": "新式腾龙高速导气箍",
+          "grade": "4",
+          "primary": "配件",
+          "second": "功能性配件",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/13390000002.png",
+          "length": "1",
+          "width": "1",
+          "combat_value": 43700,
+          "dept_value": null,
+          "value": {
+            "new": 42300,
+            "7zf": 0,
+            "7df": -22.09,
+            "7top": 42300,
+            "7down": 34646
+          }
+        },
+        {
+          "id": "13390000003",
+          "name": "新式腾龙稳固导气箍",
+          "grade": "4",
+          "primary": "配件",
+          "second": "功能性配件",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/13390000003.png",
+          "length": "1",
+          "width": "1",
+          "combat_value": 37500,
+          "dept_value": null,
+          "value": {
+            "new": 89200,
+            "7zf": 22.09,
+            "7df": -143.56,
+            "7top": 108900,
+            "7down": 36623
+          }
+        },
+        {
+          "id": "13390000006",
+          "name": "QJB201新式高速导气箍",
+          "grade": "3",
+          "primary": "配件",
+          "second": "功能性配件",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/13390000006.png",
+          "length": "1",
+          "width": "1",
+          "combat_value": 54400,
+          "dept_value": null,
+          "value": {
+            "new": 57800,
+            "7zf": 20.07,
+            "7df": -39.61,
+            "7top": 69400,
+            "7down": 41400
+          }
+        },
+        {
+          "id": "13390000007",
+          "name": "QJB201新式稳固导气箍",
+          "grade": "3",
+          "primary": "配件",
+          "second": "功能性配件",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/13390000007.png",
+          "length": "1",
+          "width": "1",
+          "combat_value": 21400,
+          "dept_value": null,
+          "value": {
+            "new": 9800,
+            "7zf": 143.88,
+            "7df": 0,
+            "7top": 23900,
+            "7down": 9800
+          }
+        },
+        {
+          "id": "13410000001",
+          "name": "R93枪管隔热网",
+          "grade": "2",
+          "primary": "配件",
+          "second": "功能性配件",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/13410000001.png",
+          "length": "1",
+          "width": "1",
+          "combat_value": 5400,
+          "dept_value": null,
+          "value": {
+            "new": 5600,
+            "7zf": 0.64,
+            "7df": 0,
+            "7top": 5636,
+            "7down": 5600
+          }
+        },
+        {
+          "id": "13410000002",
+          "name": "SUR隔热外罩",
+          "grade": "4",
+          "primary": "配件",
+          "second": "功能性配件",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/13410000002.png",
+          "length": "1",
+          "width": "1",
+          "combat_value": 22600,
+          "dept_value": null,
+          "value": {
+            "new": 68000,
+            "7zf": 5.74,
+            "7df": -233.33,
+            "7top": 71900,
+            "7down": 20400
+          }
+        },
+        {
+          "id": "13420000002",
+          "name": "QCQ171新式高射速化枪机",
+          "grade": "2",
+          "primary": "配件",
+          "second": "功能性配件",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/13420000002.png",
+          "length": "1",
+          "width": "1",
+          "combat_value": 44900,
+          "dept_value": null,
+          "value": {
+            "new": 27900,
+            "7zf": 52.02,
+            "7df": 0,
+            "7top": 42413,
+            "7down": 27900
+          }
+        },
+        {
+          "id": "13420000003",
+          "name": "QCQ171新式稳固枪机",
+          "grade": "2",
+          "primary": "配件",
+          "second": "功能性配件",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/13420000003.png",
+          "length": "1",
+          "width": "1",
+          "combat_value": 39300,
+          "dept_value": null,
+          "value": {
+            "new": 38500,
+            "7zf": 20,
+            "7df": -54,
+            "7top": 46200,
+            "7down": 25000
+          }
+        },
+        {
+          "id": "13430000001",
+          "name": "泽宁特拉机柄帽",
+          "grade": "2",
+          "primary": "配件",
+          "second": "功能性配件",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/13430000001.png",
+          "length": "1",
+          "width": "1",
+          "combat_value": 1700,
+          "dept_value": null,
+          "value": {
+            "new": 1700,
+            "7zf": 4.47,
+            "7df": 0,
+            "7top": 1776,
+            "7down": 1700
+          }
+        },
+        {
+          "id": "13440000002",
+          "name": "复合弓轻型弓臂",
+          "grade": "4",
+          "primary": "配件",
+          "second": "功能性配件",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/13440000002.png",
+          "length": "1",
+          "width": "1",
+          "combat_value": 63200,
+          "dept_value": null,
+          "value": {
+            "new": 53900,
+            "7zf": 57.14,
+            "7df": -50.14,
+            "7top": 84700,
+            "7down": 35900
+          }
+        },
+        {
+          "id": "13440000003",
+          "name": "复合弓重型弓臂",
+          "grade": "4",
+          "primary": "配件",
+          "second": "功能性配件",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/13440000003.png",
+          "length": "1",
+          "width": "1",
+          "combat_value": 78300,
+          "dept_value": null,
+          "value": {
+            "new": 70600,
+            "7zf": 47.31,
+            "7df": -44.67,
+            "7top": 104000,
+            "7down": 48800
+          }
+        },
+        {
+          "id": "13450000002",
+          "name": "复合弓均衡握把片",
+          "grade": "4",
+          "primary": "配件",
+          "second": "功能性配件",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/13450000002.png",
+          "length": "1",
+          "width": "1",
+          "combat_value": 18500,
+          "dept_value": null,
+          "value": {
+            "new": 18500,
+            "7zf": 8.65,
+            "7df": -20.13,
+            "7top": 20100,
+            "7down": 15400
+          }
+        },
+        {
+          "id": "13450000003",
+          "name": "复合弓增强握把片",
+          "grade": "4",
+          "primary": "配件",
+          "second": "功能性配件",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/13450000003.png",
+          "length": "1",
+          "width": "1",
+          "combat_value": 19500,
+          "dept_value": null,
+          "value": {
+            "new": 19900,
+            "7zf": 49.25,
+            "7df": -3.61,
+            "7top": 29700,
+            "7down": 19206
+          }
+        },
+        {
+          "id": "13470000002",
+          "name": "复合弓增强弓弦",
+          "grade": "4",
+          "primary": "配件",
+          "second": "功能性配件",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/13470000002.png",
+          "length": "4",
+          "width": "2",
+          "combat_value": 145800,
+          "dept_value": null,
+          "value": {
+            "new": 158500,
+            "7zf": 7.76,
+            "7df": -63.52,
+            "7top": 170800,
+            "7down": 96932
+          }
+        },
+        {
+          "id": "13500000002",
+          "name": "复合弓竞赛箭台",
+          "grade": "4",
+          "primary": "配件",
+          "second": "功能性配件",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/13500000002.png",
+          "length": "4",
+          "width": "2",
+          "combat_value": 103900,
+          "dept_value": null,
+          "value": {
+            "new": 57700,
+            "7zf": 140.38,
+            "7df": -36.41,
+            "7top": 138700,
+            "7down": 42300
+          }
+        },
+        {
+          "id": "13510000001",
+          "name": "复合弓竞赛平衡杆",
+          "grade": "4",
+          "primary": "配件",
+          "second": "功能性配件",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/13510000001.png",
+          "length": "2",
+          "width": "1",
+          "combat_value": 13700,
+          "dept_value": null,
+          "value": {
+            "new": 13500,
+            "7zf": 48.15,
+            "7df": 0,
+            "7top": 20000,
+            "7down": 13500
+          }
+        },
+        {
+          "id": "13510000002",
+          "name": "复合弓稳定平衡杆",
+          "grade": "4",
+          "primary": "配件",
+          "second": "功能性配件",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/13510000002.png",
+          "length": "2",
+          "width": "1",
+          "combat_value": 13200,
+          "dept_value": null,
+          "value": {
+            "new": 19900,
+            "7zf": 0,
+            "7df": -48.51,
+            "7top": 19900,
+            "7down": 13400
+          }
+        },
+        {
+          "id": "13520000002",
+          "name": "杠杆式步枪蜂鸟杠杆",
+          "grade": "4",
+          "primary": "配件",
+          "second": "功能性配件",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/13520000002.png",
+          "length": "1",
+          "width": "1",
+          "combat_value": 16000,
+          "dept_value": null,
+          "value": {
+            "new": 13500,
+            "7zf": 25.19,
+            "7df": -18.42,
+            "7top": 16900,
+            "7down": 11400
+          }
+        },
+        {
+          "id": "13520000003",
+          "name": "杠杆式步枪犀牛杠杆",
+          "grade": "4",
+          "primary": "配件",
+          "second": "功能性配件",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/13520000003.png",
+          "length": "1",
+          "width": "1",
+          "combat_value": 21400,
+          "dept_value": null,
+          "value": {
+            "new": 17800,
+            "7zf": 34.27,
+            "7df": -15.43,
+            "7top": 23900,
+            "7down": 15421
+          }
+        },
+        {
+          "id": "13530000001",
+          "name": "杠杆式步枪子弹袋",
+          "grade": "2",
+          "primary": "配件",
+          "second": "功能性配件",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/13530000001.png",
+          "length": "1",
+          "width": "1",
+          "combat_value": 6000,
+          "dept_value": null,
+          "value": {
+            "new": 8900,
+            "7zf": 0,
+            "7df": -53.45,
+            "7top": 8900,
+            "7down": 5800
+          }
+        },
+        {
+          "id": "13540000002",
+          "name": "AR重型握把片",
+          "grade": "4",
+          "primary": "配件",
+          "second": "功能性配件",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/13540000002.png",
+          "length": "1",
+          "width": "1",
+          "combat_value": 38700,
+          "dept_value": null,
+          "value": {
+            "new": 33300,
+            "7zf": 35.14,
+            "7df": -25.04,
+            "7top": 45000,
+            "7down": 26631
+          }
+        },
+        {
+          "id": "13540000003",
+          "name": "AR轻薄握把片",
+          "grade": "4",
+          "primary": "配件",
+          "second": "功能性配件",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/13540000003.png",
+          "length": "1",
+          "width": "1",
+          "combat_value": 62700,
+          "dept_value": null,
+          "value": {
+            "new": 48200,
+            "7zf": 17.22,
+            "7df": 0,
+            "7top": 56500,
+            "7down": 48200
+          }
+        },
+        {
+          "id": "13560000002",
+          "name": "HVK旋风强化导气",
+          "grade": "4",
+          "primary": "配件",
+          "second": "功能性配件",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/13560000002.png",
+          "length": "2",
+          "width": "1",
+          "combat_value": 71904,
+          "dept_value": null,
+          "value": {
+            "new": 66791,
+            "7zf": 57.72,
+            "7df": -20.94,
+            "7top": 105341,
+            "7down": 55226
+          }
+        },
+        {
+          "id": "13030000060",
+          "name": "左轮狙击后握",
+          "grade": "2",
+          "primary": "配件",
+          "second": "后握把",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/13030000060.png",
+          "length": "1",
+          "width": "1",
+          "combat_value": 5000,
+          "dept_value": null,
+          "value": {
+            "new": 3400,
+            "7zf": 108.82,
+            "7df": -2.38,
+            "7top": 7100,
+            "7down": 3321
+          }
+        },
+        {
+          "id": "13030000106",
+          "name": "G3后握把",
+          "grade": "4",
+          "primary": "配件",
+          "second": "后握把",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/13030000106.png",
+          "length": "1",
+          "width": "1",
+          "combat_value": 21800,
+          "dept_value": null,
+          "value": {
+            "new": 22400,
+            "7zf": 0.4,
+            "7df": -57.75,
+            "7top": 22490,
+            "7down": 14200
+          }
+        },
+        {
+          "id": "13030000109",
+          "name": "416实用后握把",
+          "grade": "2",
+          "primary": "配件",
+          "second": "后握把",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/13030000109.png",
+          "length": "1",
+          "width": "1",
+          "combat_value": 3400,
+          "dept_value": null,
+          "value": {
+            "new": 3500,
+            "7zf": 45.71,
+            "7df": 0,
+            "7top": 5100,
+            "7down": 3500
+          }
+        },
+        {
+          "id": "13030000110",
+          "name": "M7稳定后握把",
+          "grade": "2",
+          "primary": "配件",
+          "second": "后握把",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/13030000110.png",
+          "length": "1",
+          "width": "1",
+          "combat_value": 3400,
+          "dept_value": null,
+          "value": {
+            "new": 3500,
+            "7zf": 65.71,
+            "7df": 0,
+            "7top": 5800,
+            "7down": 3500
+          }
+        },
+        {
+          "id": "13030000111",
+          "name": "幻影后握把",
+          "grade": "4",
+          "primary": "配件",
+          "second": "后握把",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/13030000111.png",
+          "length": "1",
+          "width": "1",
+          "combat_value": 110200,
+          "dept_value": null,
+          "value": {
+            "new": 119100,
+            "7zf": 0,
+            "7df": -19.56,
+            "7top": 119100,
+            "7down": 99615
+          }
+        },
+        {
+          "id": "13030000112",
+          "name": "侵袭后握把",
+          "grade": "4",
+          "primary": "配件",
+          "second": "后握把",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/13030000112.png",
+          "length": "1",
+          "width": "1",
+          "combat_value": 24200,
+          "dept_value": null,
+          "value": {
+            "new": 31800,
+            "7zf": 19.81,
+            "7df": -31.95,
+            "7top": 38100,
+            "7down": 24100
+          }
+        },
+        {
+          "id": "13030000113",
+          "name": "飓风D-1后握把",
+          "grade": "3",
+          "primary": "配件",
+          "second": "后握把",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/13030000113.png",
+          "length": "1",
+          "width": "1",
+          "combat_value": 13400,
+          "dept_value": null,
+          "value": {
+            "new": 13700,
+            "7zf": 3.65,
+            "7df": -21.24,
+            "7top": 14200,
+            "7down": 11300
+          }
+        },
+        {
+          "id": "13030000114",
+          "name": "射手D-2后握把",
+          "grade": "3",
+          "primary": "配件",
+          "second": "后握把",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/13030000114.png",
+          "length": "1",
+          "width": "1",
+          "combat_value": 11600,
+          "dept_value": null,
+          "value": {
+            "new": 58500,
+            "7zf": 0,
+            "7df": -441.67,
+            "7top": 58500,
+            "7down": 10800
+          }
+        },
+        {
+          "id": "13030000117",
+          "name": "实用AK后握把",
+          "grade": "3",
+          "primary": "配件",
+          "second": "后握把",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/13030000117.png",
+          "length": "1",
+          "width": "1",
+          "combat_value": 15800,
+          "dept_value": null,
+          "value": {
+            "new": 14600,
+            "7zf": 19.18,
+            "7df": -6.63,
+            "7top": 17400,
+            "7down": 13692
+          }
+        },
+        {
+          "id": "13030000121",
+          "name": "射手AK后握把",
+          "grade": "3",
+          "primary": "配件",
+          "second": "后握把",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/13030000121.png",
+          "length": "1",
+          "width": "1",
+          "combat_value": 16600,
+          "dept_value": null,
+          "value": {
+            "new": 25000,
+            "7zf": 0,
+            "7df": -82.48,
+            "7top": 25000,
+            "7down": 13700
+          }
+        },
+        {
+          "id": "13030000122",
+          "name": "稳定AK后握把",
+          "grade": "3",
+          "primary": "配件",
+          "second": "后握把",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/13030000122.png",
+          "length": "1",
+          "width": "1",
+          "combat_value": 16900,
+          "dept_value": null,
+          "value": {
+            "new": 16000,
+            "7zf": 23.75,
+            "7df": -17.65,
+            "7top": 19800,
+            "7down": 13600
+          }
+        },
+        {
+          "id": "13030000127",
+          "name": "XK防滑纹后握",
+          "grade": "2",
+          "primary": "配件",
+          "second": "后握把",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/13030000127.png",
+          "length": "1",
+          "width": "1",
+          "combat_value": 11700,
+          "dept_value": null,
+          "value": {
+            "new": 27300,
+            "7zf": 2.56,
+            "7df": -149.38,
+            "7top": 28000,
+            "7down": 10947
+          }
+        },
+        {
+          "id": "13030000128",
+          "name": "XK橡胶套后握",
+          "grade": "2",
+          "primary": "配件",
+          "second": "后握把",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/13030000128.png",
+          "length": "1",
+          "width": "1",
+          "combat_value": 11400,
+          "dept_value": null,
+          "value": {
+            "new": 12800,
+            "7zf": 54.69,
+            "7df": -56.1,
+            "7top": 19800,
+            "7down": 8200
+          }
+        },
+        {
+          "id": "13030000129",
+          "name": "XK竞技后握",
+          "grade": "3",
+          "primary": "配件",
+          "second": "后握把",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/13030000129.png",
+          "length": "1",
+          "width": "1",
+          "combat_value": 25000,
+          "dept_value": null,
+          "value": {
+            "new": 27300,
+            "7zf": 0,
+            "7df": -92.25,
+            "7top": 27300,
+            "7down": 14200
+          }
+        },
+        {
+          "id": "13030000130",
+          "name": "沙鹰竞技后握",
+          "grade": "2",
+          "primary": "配件",
+          "second": "后握把",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/13030000130.png",
+          "length": "1",
+          "width": "1",
+          "combat_value": 7700,
+          "dept_value": null,
+          "value": {
+            "new": 7400,
+            "7zf": 20.27,
+            "7df": -7.25,
+            "7top": 8900,
+            "7down": 6900
+          }
+        },
+        {
+          "id": "13030000131",
+          "name": "M9黑色均衡后握",
+          "grade": "2",
+          "primary": "配件",
+          "second": "后握把",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/13030000131.png",
+          "length": "1",
+          "width": "1",
+          "combat_value": 5800,
+          "dept_value": null,
+          "value": {
+            "new": 5100,
+            "7zf": 0.76,
+            "7df": 0,
+            "7top": 5139,
+            "7down": 5100
+          }
+        },
+        {
+          "id": "13030000132",
+          "name": "M9木色稳定后握",
+          "grade": "2",
+          "primary": "配件",
+          "second": "后握把",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/13030000132.png",
+          "length": "1",
+          "width": "1",
+          "combat_value": 6200,
+          "dept_value": null,
+          "value": {
+            "new": 6000,
+            "7zf": 0,
+            "7df": -17.65,
+            "7top": 6000,
+            "7down": 5100
+          }
+        },
+        {
+          "id": "13030000133",
+          "name": "M9肉色操控后握",
+          "grade": "2",
+          "primary": "配件",
+          "second": "后握把",
+          "pic": "https://playerhub.df.qq.com/playerhub/60004/object/13030000133.png",
+          "length": "1",
+          "width": "1",
+          "combat_value": 5800,
+          "dept_value": null,
+          "value": {
+            "new": 5100,
+            "7zf": 74.51,
+            "7df": 0,
+            "7top": 8900,
+            "7down": 5100
+          }
+        }
+      ]
+    }
+  }
+}

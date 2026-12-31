@@ -1,0 +1,61 @@
+{
+  "name": "dsh-delta-loadout-guide",
+  "version": "1.0.2",
+  "description": "A persistent Delta Force loadout purchase guide in the sidebar, with a manual button that refreshes DerGame prices and recalculates the plans.",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/roninhong/dsh-delta-loadout-guide.git"
+  },
+  "homepage": "https://github.com/roninhong/dsh-delta-loadout-guide#readme",
+  "bugs": {
+    "url": "https://github.com/roninhong/dsh-delta-loadout-guide/issues"
+  },
+  "type": "module",
+  "keywords": [
+    "dsh-plugin",
+    "deepseek-harness",
+    "delta-force",
+    "loadout",
+    "gaming"
+  ],
+  "engines": {
+    "dsh": "^0.3.0-rc.5"
+  },
+  "scripts": {
+    "build": "node tools/build.mjs"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "lib",
+    "data",
+    "tools",
+    "docs",
+    "assets",
+    "screenshots.json",
+    "locale/*.json",
+    "icon.svg",
+    "README.md"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-locale",
+        "@deepseek-ai/dsh-client-ui-layout",
+        "@deepseek-ai/dsh-client-ui-sidebar"
+      ]
+    }
+  }
+}

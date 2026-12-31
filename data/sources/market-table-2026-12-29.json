@@ -1,0 +1,7400 @@
+{
+  "source": "DerGame 小Der数据报 · POST https://dergame.cn/api/Items/search (公开表格式响应)",
+  "sourceUrl": "https://dergame.cn/",
+  "dateTag": "2026-12-29",
+  "retrievedAtStart": "2026-12-29T11:43:00.798Z",
+  "retrievedAtEnd": "2026-12-29T11:44:02.871Z",
+  "assembledAt": "2026-12-29T11:44:05.595Z",
+  "sourceUpdatedAt": "2026-12-29 19:36:32",
+  "counts": {
+    "gun": 69,
+    "helmet": 69,
+    "armor": 66,
+    "chestRig": 16,
+    "backpack": 24,
+    "attachment": 579
+  },
+  "pricedAndValued": 820,
+  "rows": [
+    {
+      "id": "18020000001",
+      "name": "MP5冲锋枪",
+      "group": "gun",
+      "grade": 0,
+      "price": 38400,
+      "cv": 39500,
+      "category": null
+    },
+    {
+      "id": "18020000002",
+      "name": "P90冲锋枪",
+      "group": "gun",
+      "grade": 0,
+      "price": 54800,
+      "cv": 64000,
+      "category": null
+    },
+    {
+      "id": "18020000003",
+      "name": "Vector冲锋枪",
+      "group": "gun",
+      "grade": 0,
+      "price": 151200,
+      "cv": 164800,
+      "category": null
+    },
+    {
+      "id": "18020000004",
+      "name": "UZI冲锋枪",
+      "group": "gun",
+      "grade": 0,
+      "price": 12000,
+      "cv": 11700,
+      "category": null
+    },
+    {
+      "id": "18020000005",
+      "name": "野牛冲锋枪",
+      "group": "gun",
+      "grade": 0,
+      "price": 12100,
+      "cv": 11700,
+      "category": null
+    },
+    {
+      "id": "18020000006",
+      "name": "SMG-45冲锋枪",
+      "group": "gun",
+      "grade": 0,
+      "price": 50200,
+      "cv": 49100,
+      "category": null
+    },
+    {
+      "id": "18020000008",
+      "name": "SR-3M紧凑突击步枪",
+      "group": "gun",
+      "grade": 0,
+      "price": 78700,
+      "cv": 90200,
+      "category": null
+    },
+    {
+      "id": "18020000009",
+      "name": "勇士冲锋枪",
+      "group": "gun",
+      "grade": 0,
+      "price": 44100,
+      "cv": 42800,
+      "category": null
+    },
+    {
+      "id": "18020000010",
+      "name": "MP7冲锋枪",
+      "group": "gun",
+      "grade": 0,
+      "price": 172000,
+      "cv": 174300,
+      "category": null
+    },
+    {
+      "id": "18020000011",
+      "name": "QCQ171冲锋枪",
+      "group": "gun",
+      "grade": 0,
+      "price": 99900,
+      "cv": 99200,
+      "category": null
+    },
+    {
+      "id": "18020000012",
+      "name": "MK4冲锋枪",
+      "group": "gun",
+      "grade": 0,
+      "price": 171700,
+      "cv": 153900,
+      "category": null
+    },
+    {
+      "id": "18020000046",
+      "name": "汤姆逊冲锋枪",
+      "group": "gun",
+      "grade": 0,
+      "price": 50135,
+      "cv": 46627,
+      "category": null
+    },
+    {
+      "id": "18070000002",
+      "name": "QSZ92G",
+      "group": "gun",
+      "grade": 0,
+      "price": 4800,
+      "cv": 4700,
+      "category": null
+    },
+    {
+      "id": "18070000003",
+      "name": ".357左轮",
+      "group": "gun",
+      "grade": 0,
+      "price": 13900,
+      "cv": 13300,
+      "category": null
+    },
+    {
+      "id": "18070000004",
+      "name": "沙漠之鹰",
+      "group": "gun",
+      "grade": 0,
+      "price": 10300,
+      "cv": 13900,
+      "category": null
+    },
+    {
+      "id": "18070000005",
+      "name": "G18",
+      "group": "gun",
+      "grade": 0,
+      "price": 19100,
+      "cv": 18400,
+      "category": null
+    },
+    {
+      "id": "18070000006",
+      "name": "93R",
+      "group": "gun",
+      "grade": 0,
+      "price": 15800,
+      "cv": 14900,
+      "category": null
+    },
+    {
+      "id": "18070000010",
+      "name": "G17",
+      "group": "gun",
+      "grade": 0,
+      "price": 5000,
+      "cv": 4700,
+      "category": null
+    },
+    {
+      "id": "18070000033",
+      "name": "M1911",
+      "group": "gun",
+      "grade": 0,
+      "price": 9700,
+      "cv": 12700,
+      "category": null
+    },
+    {
+      "id": "18010000001",
+      "name": "M4A1突击步枪",
+      "group": "gun",
+      "grade": 0,
+      "price": 193800,
+      "cv": 103200,
+      "category": null
+    },
+    {
+      "id": "18010000006",
+      "name": "AKM突击步枪",
+      "group": "gun",
+      "grade": 0,
+      "price": 117500,
+      "cv": 81800,
+      "category": null
+    },
+    {
+      "id": "18010000008",
+      "name": "QBZ95-1突击步枪",
+      "group": "gun",
+      "grade": 0,
+      "price": 38800,
+      "cv": 42400,
+      "category": null
+    },
+    {
+      "id": "18010000010",
+      "name": "AKS-74U突击步枪",
+      "group": "gun",
+      "grade": 0,
+      "price": 12000,
+      "cv": 11700,
+      "category": null
+    },
+    {
+      "id": "18010000012",
+      "name": "ASh-12战斗步枪",
+      "group": "gun",
+      "grade": 0,
+      "price": 272000,
+      "cv": 251600,
+      "category": null
+    },
+    {
+      "id": "18010000013",
+      "name": "K416突击步枪",
+      "group": "gun",
+      "grade": 0,
+      "price": 201600,
+      "cv": 183700,
+      "category": null
+    },
+    {
+      "id": "18010000014",
+      "name": "M16A4突击步枪",
+      "group": "gun",
+      "grade": 0,
+      "price": 12200,
+      "cv": 11700,
+      "category": null
+    },
+    {
+      "id": "18010000015",
+      "name": "AUG突击步枪",
+      "group": "gun",
+      "grade": 0,
+      "price": 150900,
+      "cv": 107600,
+      "category": null
+    },
+    {
+      "id": "18010000016",
+      "name": "M7战斗步枪",
+      "group": "gun",
+      "grade": 0,
+      "price": 251100,
+      "cv": 243200,
+      "category": null
+    },
+    {
+      "id": "18010000017",
+      "name": "SG552突击步枪",
+      "group": "gun",
+      "grade": 0,
+      "price": 39000,
+      "cv": 41500,
+      "category": null
+    },
+    {
+      "id": "18010000018",
+      "name": "AK-12突击步枪",
+      "group": "gun",
+      "grade": 0,
+      "price": 107000,
+      "cv": 78200,
+      "category": null
+    },
+    {
+      "id": "18010000021",
+      "name": "SCARH战斗步枪",
+      "group": "gun",
+      "grade": 0,
+      "price": 108800,
+      "cv": 106200,
+      "category": null
+    },
+    {
+      "id": "18010000023",
+      "name": "G3战斗步枪",
+      "group": "gun",
+      "grade": 0,
+      "price": 53100,
+      "cv": 49800,
+      "category": null
+    },
+    {
+      "id": "18010000024",
+      "name": "PTR-32突击步枪",
+      "group": "gun",
+      "grade": 0,
+      "price": 41200,
+      "cv": 42600,
+      "category": null
+    },
+    {
+      "id": "18010000031",
+      "name": "CAR-15突击步枪",
+      "group": "gun",
+      "grade": 0,
+      "price": 12300,
+      "cv": 11700,
+      "category": null
+    },
+    {
+      "id": "18010000037",
+      "name": "AS Val突击步枪",
+      "group": "gun",
+      "grade": 0,
+      "price": 193800,
+      "cv": 196100,
+      "category": null
+    },
+    {
+      "id": "18010000038",
+      "name": "腾龙突击步枪",
+      "group": "gun",
+      "grade": 0,
+      "price": 72300,
+      "cv": 106500,
+      "category": null
+    },
+    {
+      "id": "18010000040",
+      "name": "K437突击步枪",
+      "group": "gun",
+      "grade": 0,
+      "price": 224300,
+      "cv": 219600,
+      "category": null
+    },
+    {
+      "id": "18010000042",
+      "name": "KC17突击步枪",
+      "group": "gun",
+      "grade": 0,
+      "price": 261900,
+      "cv": 236200,
+      "category": null
+    },
+    {
+      "id": "18010000043",
+      "name": "MK47突击步枪",
+      "group": "gun",
+      "grade": 0,
+      "price": 159900,
+      "cv": 157800,
+      "category": null
+    },
+    {
+      "id": "18010000044",
+      "name": "MCX LT突击步枪",
+      "group": "gun",
+      "grade": 0,
+      "price": 261900,
+      "cv": 91900,
+      "category": null
+    },
+    {
+      "id": "18010000045",
+      "name": "AR57突击步枪",
+      "group": "gun",
+      "grade": 0,
+      "price": 202600,
+      "cv": 201400,
+      "category": null
+    },
+    {
+      "id": "18010000049",
+      "name": "RM277突击步枪",
+      "group": "gun",
+      "grade": 0,
+      "price": 102000,
+      "cv": 108700,
+      "category": null
+    },
+    {
+      "id": "18010000051",
+      "name": "MDR战斗步枪",
+      "group": "gun",
+      "grade": 0,
+      "price": 150908,
+      "cv": 148788,
+      "category": null
+    },
+    {
+      "id": "18010000052",
+      "name": "AN94突击步枪",
+      "group": "gun",
+      "grade": 0,
+      "price": 117537,
+      "cv": 100490,
+      "category": null
+    },
+    {
+      "id": "18150000001",
+      "name": "复合弓",
+      "group": "gun",
+      "grade": 0,
+      "price": 120000,
+      "cv": 118500,
+      "category": null
+    },
+    {
+      "id": "18060000007",
+      "name": "SV-98狙击步枪",
+      "group": "gun",
+      "grade": 0,
+      "price": 129000,
+      "cv": 99400,
+      "category": null
+    },
+    {
+      "id": "18060000008",
+      "name": "R93狙击步枪",
+      "group": "gun",
+      "grade": 0,
+      "price": 123000,
+      "cv": 94200,
+      "category": null
+    },
+    {
+      "id": "18060000009",
+      "name": "M700狙击步枪",
+      "group": "gun",
+      "grade": 0,
+      "price": 120000,
+      "cv": 112900,
+      "category": null
+    },
+    {
+      "id": "18060000011",
+      "name": "AWM狙击步枪",
+      "group": "gun",
+      "grade": 0,
+      "price": 838400,
+      "cv": 738300,
+      "category": null
+    },
+    {
+      "id": "18060000033",
+      "name": "M82狙击步枪",
+      "group": "gun",
+      "grade": 0,
+      "price": 267000,
+      "cv": 268700,
+      "category": null
+    },
+    {
+      "id": "18050000002",
+      "name": "Mini-14射手步枪",
+      "group": "gun",
+      "grade": 0,
+      "price": 39000,
+      "cv": 38100,
+      "category": null
+    },
+    {
+      "id": "18050000003",
+      "name": "VSS射手步枪",
+      "group": "gun",
+      "grade": 0,
+      "price": 43400,
+      "cv": 46900,
+      "category": null
+    },
+    {
+      "id": "18050000004",
+      "name": "SVD狙击步枪",
+      "group": "gun",
+      "grade": 0,
+      "price": 108000,
+      "cv": 106100,
+      "category": null
+    },
+    {
+      "id": "18050000005",
+      "name": "M14射手步枪",
+      "group": "gun",
+      "grade": 0,
+      "price": 142400,
+      "cv": 151300,
+      "category": null
+    },
+    {
+      "id": "18050000006",
+      "name": "SKS射手步枪",
+      "group": "gun",
+      "grade": 0,
+      "price": 40500,
+      "cv": 39600,
+      "category": null
+    },
+    {
+      "id": "18050000007",
+      "name": "SR-25射手步枪",
+      "group": "gun",
+      "grade": 0,
+      "price": 286200,
+      "cv": 269900,
+      "category": null
+    },
+    {
+      "id": "18050000008",
+      "name": "SR9射手步枪",
+      "group": "gun",
+      "grade": 0,
+      "price": 11200,
+      "cv": 10500,
+      "category": null
+    },
+    {
+      "id": "18050000031",
+      "name": "PSG-1射手步枪",
+      "group": "gun",
+      "grade": 0,
+      "price": 105300,
+      "cv": 98200,
+      "category": null
+    },
+    {
+      "id": "18050000032",
+      "name": "杠杆式步枪",
+      "group": "gun",
+      "grade": 0,
+      "price": 44000,
+      "cv": 20800,
+      "category": null
+    },
+    {
+      "id": "18050000033",
+      "name": "SVCH精确射手步枪",
+      "group": "gun",
+      "grade": 0,
+      "price": 72800,
+      "cv": 76900,
+      "category": null
+    },
+    {
+      "id": "18040000001",
+      "name": "PKM通用机枪",
+      "group": "gun",
+      "grade": 0,
+      "price": 79000,
+      "cv": 86000,
+      "category": null
+    },
+    {
+      "id": "18040000002",
+      "name": "M249轻机枪",
+      "group": "gun",
+      "grade": 0,
+      "price": 48700,
+      "cv": 49800,
+      "category": null
+    },
+    {
+      "id": "18040000003",
+      "name": "M250通用机枪",
+      "group": "gun",
+      "grade": 0,
+      "price": 245700,
+      "cv": 253200,
+      "category": null
+    },
+    {
+      "id": "18040000004",
+      "name": "QJB201轻机枪",
+      "group": "gun",
+      "grade": 0,
+      "price": 88100,
+      "cv": 96300,
+      "category": null
+    },
+    {
+      "id": "18030000001",
+      "name": "M1014霰弹枪",
+      "group": "gun",
+      "grade": 0,
+      "price": 26500,
+      "cv": 25800,
+      "category": null
+    },
+    {
+      "id": "18030000002",
+      "name": "S12K霰弹枪",
+      "group": "gun",
+      "grade": 0,
+      "price": 40800,
+      "cv": 39900,
+      "category": null
+    },
+    {
+      "id": "18030000004",
+      "name": "M870霰弹枪",
+      "group": "gun",
+      "grade": 0,
+      "price": 5000,
+      "cv": 4700,
+      "category": null
+    },
+    {
+      "id": "18030000005",
+      "name": "725双管霰弹枪",
+      "group": "gun",
+      "grade": 0,
+      "price": 28000,
+      "cv": 30500,
+      "category": null
+    },
+    {
+      "id": "18030000006",
+      "name": "FS-12霰弹枪",
+      "group": "gun",
+      "grade": 0,
+      "price": 54800,
+      "cv": 64900,
+      "category": null
+    },
+    {
+      "id": "11010001001",
+      "name": "老式钢盔",
+      "group": "helmet",
+      "grade": 1,
+      "price": 1600,
+      "cv": 1500,
+      "category": null
+    },
+    {
+      "id": "11010001002",
+      "name": "安保头盔",
+      "group": "helmet",
+      "grade": 1,
+      "price": 1900,
+      "cv": 1800,
+      "category": null
+    },
+    {
+      "id": "11010001003",
+      "name": "奔尼帽",
+      "group": "helmet",
+      "grade": 1,
+      "price": 2100,
+      "cv": 2100,
+      "category": null
+    },
+    {
+      "id": "11010001004",
+      "name": "户外棒球帽",
+      "group": "helmet",
+      "grade": 1,
+      "price": 10100,
+      "cv": 9600,
+      "category": null
+    },
+    {
+      "id": "11010002001",
+      "name": "复古摩托头盔",
+      "group": "helmet",
+      "grade": 2,
+      "price": 9100,
+      "cv": 8700,
+      "category": null
+    },
+    {
+      "id": "11010002002",
+      "name": "H01 战术头盔",
+      "group": "helmet",
+      "grade": 2,
+      "price": 7600,
+      "cv": 7100,
+      "category": null
+    },
+    {
+      "id": "11010002003",
+      "name": "DRO 战术头盔",
+      "group": "helmet",
+      "grade": 2,
+      "price": 8300,
+      "cv": 8300,
+      "category": null
+    },
+    {
+      "id": "11010002004",
+      "name": "MC防弹头盔",
+      "group": "helmet",
+      "grade": 2,
+      "price": 11400,
+      "cv": 10900,
+      "category": null
+    },
+    {
+      "id": "11010003001",
+      "name": "防暴头盔",
+      "group": "helmet",
+      "grade": 3,
+      "price": 22500,
+      "cv": 21900,
+      "category": null
+    },
+    {
+      "id": "11010003002",
+      "name": "H07 战术头盔",
+      "group": "helmet",
+      "grade": 3,
+      "price": 25000,
+      "cv": 24700,
+      "category": null
+    },
+    {
+      "id": "11010003003",
+      "name": "DAS 防弹头盔",
+      "group": "helmet",
+      "grade": 3,
+      "price": 38100,
+      "cv": 37500,
+      "category": null
+    },
+    {
+      "id": "11010003004",
+      "name": "MC201 头盔",
+      "group": "helmet",
+      "grade": 3,
+      "price": 44600,
+      "cv": 44100,
+      "category": null
+    },
+    {
+      "id": "11010004001",
+      "name": "D6 战术头盔",
+      "group": "helmet",
+      "grade": 4,
+      "price": 48400,
+      "cv": 49300,
+      "category": null
+    },
+    {
+      "id": "11010004002",
+      "name": "MHS 战术头盔",
+      "group": "helmet",
+      "grade": 4,
+      "price": 115800,
+      "cv": 115500,
+      "category": null
+    },
+    {
+      "id": "11010004003",
+      "name": "DICH 训练头盔",
+      "group": "helmet",
+      "grade": 4,
+      "price": 162600,
+      "cv": 152200,
+      "category": null
+    },
+    {
+      "id": "11010004004",
+      "name": "GT1 战术头盔",
+      "group": "helmet",
+      "grade": 4,
+      "price": 131200,
+      "cv": 131000,
+      "category": null
+    },
+    {
+      "id": "11010005001",
+      "name": "Mask-1铁壁头盔",
+      "group": "helmet",
+      "grade": 5,
+      "price": 127400,
+      "cv": 127400,
+      "category": null
+    },
+    {
+      "id": "11010005002",
+      "name": "H09 防暴头盔",
+      "group": "helmet",
+      "grade": 5,
+      "price": 320900,
+      "cv": 296600,
+      "category": null
+    },
+    {
+      "id": "11010005003",
+      "name": "DICH-1战术头盔",
+      "group": "helmet",
+      "grade": 5,
+      "price": 329100,
+      "cv": 301000,
+      "category": null
+    },
+    {
+      "id": "11010005004",
+      "name": "GN 重型头盔",
+      "group": "helmet",
+      "grade": 5,
+      "price": 235200,
+      "cv": 240500,
+      "category": null
+    },
+    {
+      "id": "11010005009",
+      "name": "GN 重型夜视头盔",
+      "group": "helmet",
+      "grade": 5,
+      "price": 653400,
+      "cv": 670300,
+      "category": null
+    },
+    {
+      "id": "11010005010",
+      "name": "GN 久战重型夜视头盔",
+      "group": "helmet",
+      "grade": 5,
+      "price": 219500,
+      "cv": 225700,
+      "category": null
+    },
+    {
+      "id": "11010006002",
+      "name": "H70 精英头盔",
+      "group": "helmet",
+      "grade": 6,
+      "price": 3138700,
+      "cv": 1985500,
+      "category": null
+    },
+    {
+      "id": "1101000100101",
+      "name": "老式钢盔（几乎全新）",
+      "group": "helmet",
+      "grade": 1,
+      "price": 1300,
+      "cv": 1200,
+      "category": null
+    },
+    {
+      "id": "1101000100102",
+      "name": "老式钢盔（破损）",
+      "group": "helmet",
+      "grade": 1,
+      "price": 1100,
+      "cv": 1000,
+      "category": null
+    },
+    {
+      "id": "1101000100201",
+      "name": "安保头盔（几乎全新）",
+      "group": "helmet",
+      "grade": 1,
+      "price": 1500,
+      "cv": 1400,
+      "category": null
+    },
+    {
+      "id": "1101000100202",
+      "name": "安保头盔（破损）",
+      "group": "helmet",
+      "grade": 1,
+      "price": 1300,
+      "cv": 1200,
+      "category": null
+    },
+    {
+      "id": "1101000100301",
+      "name": "奔尼帽（几乎全新）",
+      "group": "helmet",
+      "grade": 1,
+      "price": 1800,
+      "cv": 1700,
+      "category": null
+    },
+    {
+      "id": "1101000100302",
+      "name": "奔尼帽（破损）",
+      "group": "helmet",
+      "grade": 1,
+      "price": 1500,
+      "cv": 1500,
+      "category": null
+    },
+    {
+      "id": "1101000100401",
+      "name": "户外棒球帽（几乎全新）",
+      "group": "helmet",
+      "grade": 1,
+      "price": 8600,
+      "cv": 8000,
+      "category": null
+    },
+    {
+      "id": "1101000100402",
+      "name": "户外棒球帽（破损）",
+      "group": "helmet",
+      "grade": 1,
+      "price": 7000,
+      "cv": 6400,
+      "category": null
+    },
+    {
+      "id": "1101000200101",
+      "name": "复古摩托头盔（几乎全新）",
+      "group": "helmet",
+      "grade": 2,
+      "price": 7000,
+      "cv": 7300,
+      "category": null
+    },
+    {
+      "id": "1101000200102",
+      "name": "复古摩托头盔（破损）",
+      "group": "helmet",
+      "grade": 2,
+      "price": 4600,
+      "cv": 5800,
+      "category": null
+    },
+    {
+      "id": "1101000200201",
+      "name": "H01 战术头盔（几乎全新）",
+      "group": "helmet",
+      "grade": 2,
+      "price": 6200,
+      "cv": 5900,
+      "category": null
+    },
+    {
+      "id": "1101000200202",
+      "name": "H01 战术头盔（破损）",
+      "group": "helmet",
+      "grade": 2,
+      "price": 4800,
+      "cv": 4700,
+      "category": null
+    },
+    {
+      "id": "1101000200301",
+      "name": "DRO 战术头盔（几乎全新）",
+      "group": "helmet",
+      "grade": 2,
+      "price": 7100,
+      "cv": 6600,
+      "category": null
+    },
+    {
+      "id": "1101000200302",
+      "name": "DRO 战术头盔（破损）",
+      "group": "helmet",
+      "grade": 2,
+      "price": 5800,
+      "cv": 5500,
+      "category": null
+    },
+    {
+      "id": "1101000200401",
+      "name": "MC防弹头盔（几乎全新）",
+      "group": "helmet",
+      "grade": 2,
+      "price": 9300,
+      "cv": 9300,
+      "category": null
+    },
+    {
+      "id": "1101000200402",
+      "name": "MC防弹头盔（破损）",
+      "group": "helmet",
+      "grade": 2,
+      "price": 7600,
+      "cv": 7600,
+      "category": null
+    },
+    {
+      "id": "1101000300101",
+      "name": "防暴头盔（几乎全新）",
+      "group": "helmet",
+      "grade": 3,
+      "price": 19200,
+      "cv": 16900,
+      "category": null
+    },
+    {
+      "id": "1101000300102",
+      "name": "防暴头盔（破损）",
+      "group": "helmet",
+      "grade": 3,
+      "price": 29100,
+      "cv": 13300,
+      "category": null
+    },
+    {
+      "id": "1101000300201",
+      "name": "H07 战术头盔（几乎全新）",
+      "group": "helmet",
+      "grade": 3,
+      "price": 19000,
+      "cv": 19900,
+      "category": null
+    },
+    {
+      "id": "1101000300202",
+      "name": "H07 战术头盔（破损）",
+      "group": "helmet",
+      "grade": 3,
+      "price": 48200,
+      "cv": 15600,
+      "category": null
+    },
+    {
+      "id": "1101000300301",
+      "name": "DAS 防弹头盔（几乎全新）",
+      "group": "helmet",
+      "grade": 3,
+      "price": 27500,
+      "cv": 30200,
+      "category": null
+    },
+    {
+      "id": "1101000300302",
+      "name": "DAS 防弹头盔（破损）",
+      "group": "helmet",
+      "grade": 3,
+      "price": 74000,
+      "cv": 23700,
+      "category": null
+    },
+    {
+      "id": "1101000300401",
+      "name": "MC201 头盔（几乎全新）",
+      "group": "helmet",
+      "grade": 3,
+      "price": 34100,
+      "cv": 34000,
+      "category": null
+    },
+    {
+      "id": "1101000300402",
+      "name": "MC201 头盔（破损）",
+      "group": "helmet",
+      "grade": 3,
+      "price": 29100,
+      "cv": 26500,
+      "category": null
+    },
+    {
+      "id": "1101000400101",
+      "name": "D6 战术头盔（几乎全新）",
+      "group": "helmet",
+      "grade": 4,
+      "price": 45900,
+      "cv": 36600,
+      "category": null
+    },
+    {
+      "id": "1101000400102",
+      "name": "D6 战术头盔（破损）",
+      "group": "helmet",
+      "grade": 4,
+      "price": 48200,
+      "cv": 27200,
+      "category": null
+    },
+    {
+      "id": "1101000400201",
+      "name": "MHS 战术头盔（几乎全新）",
+      "group": "helmet",
+      "grade": 4,
+      "price": 87700,
+      "cv": 85300,
+      "category": null
+    },
+    {
+      "id": "1101000400202",
+      "name": "MHS 战术头盔（破损）",
+      "group": "helmet",
+      "grade": 4,
+      "price": 74000,
+      "cv": 65200,
+      "category": null
+    },
+    {
+      "id": "1101000400301",
+      "name": "DICH 训练头盔（几乎全新）",
+      "group": "helmet",
+      "grade": 4,
+      "price": 132700,
+      "cv": 111300,
+      "category": null
+    },
+    {
+      "id": "1101000400302",
+      "name": "DICH 训练头盔（破损）",
+      "group": "helmet",
+      "grade": 4,
+      "price": 118300,
+      "cv": 83300,
+      "category": null
+    },
+    {
+      "id": "1101000400401",
+      "name": "GT1 战术头盔（几乎全新）",
+      "group": "helmet",
+      "grade": 4,
+      "price": 106100,
+      "cv": 96700,
+      "category": null
+    },
+    {
+      "id": "1101000400402",
+      "name": "GT1 战术头盔（破损）",
+      "group": "helmet",
+      "grade": 4,
+      "price": 87500,
+      "cv": 72300,
+      "category": null
+    },
+    {
+      "id": "1101000500101",
+      "name": "Mask-1铁壁头盔（几乎全新）",
+      "group": "helmet",
+      "grade": 5,
+      "price": 100300,
+      "cv": 81200,
+      "category": null
+    },
+    {
+      "id": "1101000500102",
+      "name": "Mask-1铁壁头盔（破损）",
+      "group": "helmet",
+      "grade": 5,
+      "price": 138700,
+      "cv": 52600,
+      "category": null
+    },
+    {
+      "id": "1101000500201",
+      "name": "H09 防暴头盔（几乎全新）",
+      "group": "helmet",
+      "grade": 5,
+      "price": 196900,
+      "cv": 191300,
+      "category": null
+    },
+    {
+      "id": "1101000500202",
+      "name": "H09 防暴头盔（破损）",
+      "group": "helmet",
+      "grade": 5,
+      "price": 124700,
+      "cv": 121200,
+      "category": null
+    },
+    {
+      "id": "1101000500301",
+      "name": "DICH-1战术头盔（几乎全新）",
+      "group": "helmet",
+      "grade": 5,
+      "price": 255900,
+      "cv": 197500,
+      "category": null
+    },
+    {
+      "id": "1101000500302",
+      "name": "DICH-1战术头盔（破损）",
+      "group": "helmet",
+      "grade": 5,
+      "price": 161700,
+      "cv": 129000,
+      "category": null
+    },
+    {
+      "id": "1101000500401",
+      "name": "GN 重型头盔（几乎全新）",
+      "group": "helmet",
+      "grade": 5,
+      "price": 161000,
+      "cv": 153300,
+      "category": null
+    },
+    {
+      "id": "1101000500402",
+      "name": "GN 重型头盔（破损）",
+      "group": "helmet",
+      "grade": 5,
+      "price": 132600,
+      "cv": 103300,
+      "category": null
+    },
+    {
+      "id": "1101000500901",
+      "name": "GN 重型夜视头盔（几乎全新）",
+      "group": "helmet",
+      "grade": 5,
+      "price": 466500,
+      "cv": 427300,
+      "category": null
+    },
+    {
+      "id": "1101000500902",
+      "name": "GN 重型夜视头盔（破损）",
+      "group": "helmet",
+      "grade": 5,
+      "price": 411600,
+      "cv": 279700,
+      "category": null
+    },
+    {
+      "id": "1101000501001",
+      "name": "GN 久战重型夜视头盔（几乎全新）",
+      "group": "helmet",
+      "grade": 5,
+      "price": 213300,
+      "cv": 172100,
+      "category": null
+    },
+    {
+      "id": "1101000501002",
+      "name": "GN 久战重型夜视头盔（破损）",
+      "group": "helmet",
+      "grade": 5,
+      "price": 223200,
+      "cv": 128600,
+      "category": null
+    },
+    {
+      "id": "1101000600201",
+      "name": "H70 精英头盔（几乎全新）",
+      "group": "helmet",
+      "grade": 6,
+      "price": 700800,
+      "cv": 1195600,
+      "category": null
+    },
+    {
+      "id": "1101000600202",
+      "name": "H70 精英头盔（破损）",
+      "group": "helmet",
+      "grade": 6,
+      "price": 623700,
+      "cv": 738000,
+      "category": null
+    },
+    {
+      "id": "11050001001",
+      "name": "摩托马甲",
+      "group": "armor",
+      "grade": 1,
+      "price": 2000,
+      "cv": 1900,
+      "category": null
+    },
+    {
+      "id": "11050001002",
+      "name": "安保防弹衣",
+      "group": "armor",
+      "grade": 1,
+      "price": 2300,
+      "cv": 2200,
+      "category": null
+    },
+    {
+      "id": "11050001003",
+      "name": "尼龙防弹衣",
+      "group": "armor",
+      "grade": 1,
+      "price": 3000,
+      "cv": 2900,
+      "category": null
+    },
+    {
+      "id": "11050001004",
+      "name": "轻型防弹衣",
+      "group": "armor",
+      "grade": 1,
+      "price": 3700,
+      "cv": 3600,
+      "category": null
+    },
+    {
+      "id": "11050002001",
+      "name": "简易防刺服",
+      "group": "armor",
+      "grade": 2,
+      "price": 6900,
+      "cv": 6300,
+      "category": null
+    },
+    {
+      "id": "11050002002",
+      "name": "HT战术背心",
+      "group": "armor",
+      "grade": 2,
+      "price": 8700,
+      "cv": 8000,
+      "category": null
+    },
+    {
+      "id": "11050002003",
+      "name": "TG战术防弹衣",
+      "group": "armor",
+      "grade": 2,
+      "price": 10900,
+      "cv": 10400,
+      "category": null
+    },
+    {
+      "id": "11050002004",
+      "name": "通用战术背心",
+      "group": "armor",
+      "grade": 2,
+      "price": 14500,
+      "cv": 13900,
+      "category": null
+    },
+    {
+      "id": "11050003001",
+      "name": "制式防弹背心",
+      "group": "armor",
+      "grade": 3,
+      "price": 33500,
+      "cv": 33000,
+      "category": null
+    },
+    {
+      "id": "11050003002",
+      "name": "Hvk快拆防弹衣",
+      "group": "armor",
+      "grade": 3,
+      "price": 35100,
+      "cv": 32800,
+      "category": null
+    },
+    {
+      "id": "11050003003",
+      "name": "TG-H防弹衣",
+      "group": "armor",
+      "grade": 3,
+      "price": 46700,
+      "cv": 46400,
+      "category": null
+    },
+    {
+      "id": "11050003004",
+      "name": "射手战术背心",
+      "group": "armor",
+      "grade": 3,
+      "price": 53500,
+      "cv": 53200,
+      "category": null
+    },
+    {
+      "id": "11050004001",
+      "name": "武士防弹背心",
+      "group": "armor",
+      "grade": 4,
+      "price": 108900,
+      "cv": 102900,
+      "category": null
+    },
+    {
+      "id": "11050004002",
+      "name": "突击手防弹背心",
+      "group": "armor",
+      "grade": 4,
+      "price": 141900,
+      "cv": 137000,
+      "category": null
+    },
+    {
+      "id": "11050004003",
+      "name": "DT-AVS防弹衣",
+      "group": "armor",
+      "grade": 4,
+      "price": 160700,
+      "cv": 156300,
+      "category": null
+    },
+    {
+      "id": "11050004004",
+      "name": "MK-2战术背心",
+      "group": "armor",
+      "grade": 4,
+      "price": 181600,
+      "cv": 178000,
+      "category": null
+    },
+    {
+      "id": "11050004007",
+      "name": "HMP特勤防弹衣",
+      "group": "armor",
+      "grade": 4,
+      "price": 125200,
+      "cv": 121200,
+      "category": null
+    },
+    {
+      "id": "11050005001",
+      "name": "精英防弹背心",
+      "group": "armor",
+      "grade": 5,
+      "price": 322100,
+      "cv": 309600,
+      "category": null
+    },
+    {
+      "id": "11050005002",
+      "name": "Hvk-2防弹衣",
+      "group": "armor",
+      "grade": 5,
+      "price": 314900,
+      "cv": 310800,
+      "category": null
+    },
+    {
+      "id": "11050005003",
+      "name": "FS复合防弹衣",
+      "group": "armor",
+      "grade": 5,
+      "price": 326100,
+      "cv": 329400,
+      "category": null
+    },
+    {
+      "id": "11050005004",
+      "name": "重型突击背心",
+      "group": "armor",
+      "grade": 5,
+      "price": 410700,
+      "cv": 389900,
+      "category": null
+    },
+    {
+      "id": "11050006002",
+      "name": "HA-2防弹装甲",
+      "group": "armor",
+      "grade": 6,
+      "price": 4698100,
+      "cv": 2522600,
+      "category": null
+    },
+    {
+      "id": "1105000100101",
+      "name": "摩托马甲（几乎全新）",
+      "group": "armor",
+      "grade": 1,
+      "price": 1700,
+      "cv": 1600,
+      "category": null
+    },
+    {
+      "id": "1105000100102",
+      "name": "摩托马甲（破损）",
+      "group": "armor",
+      "grade": 1,
+      "price": 1400,
+      "cv": 1300,
+      "category": null
+    },
+    {
+      "id": "1105000100201",
+      "name": "安保防弹衣（几乎全新）",
+      "group": "armor",
+      "grade": 1,
+      "price": 2000,
+      "cv": 1900,
+      "category": null
+    },
+    {
+      "id": "1105000100202",
+      "name": "安保防弹衣（破损）",
+      "group": "armor",
+      "grade": 1,
+      "price": 1600,
+      "cv": 1500,
+      "category": null
+    },
+    {
+      "id": "1105000100301",
+      "name": "尼龙防弹衣（几乎全新）",
+      "group": "armor",
+      "grade": 1,
+      "price": 2600,
+      "cv": 2400,
+      "category": null
+    },
+    {
+      "id": "1105000100302",
+      "name": "尼龙防弹衣（破损）",
+      "group": "armor",
+      "grade": 1,
+      "price": 2100,
+      "cv": 2000,
+      "category": null
+    },
+    {
+      "id": "1105000100401",
+      "name": "轻型防弹衣（几乎全新）",
+      "group": "armor",
+      "grade": 1,
+      "price": 3200,
+      "cv": 3000,
+      "category": null
+    },
+    {
+      "id": "1105000100402",
+      "name": "轻型防弹衣（破损）",
+      "group": "armor",
+      "grade": 1,
+      "price": 2700,
+      "cv": 2500,
+      "category": null
+    },
+    {
+      "id": "1105000200101",
+      "name": "简易防刺服（几乎全新）",
+      "group": "armor",
+      "grade": 2,
+      "price": 5600,
+      "cv": 5200,
+      "category": null
+    },
+    {
+      "id": "1105000200102",
+      "name": "简易防刺服（破损）",
+      "group": "armor",
+      "grade": 2,
+      "price": 4400,
+      "cv": 4400,
+      "category": null
+    },
+    {
+      "id": "1105000200201",
+      "name": "HT战术背心（几乎全新）",
+      "group": "armor",
+      "grade": 2,
+      "price": 7100,
+      "cv": 6600,
+      "category": null
+    },
+    {
+      "id": "1105000200202",
+      "name": "HT战术背心（破损）",
+      "group": "armor",
+      "grade": 2,
+      "price": 5800,
+      "cv": 5500,
+      "category": null
+    },
+    {
+      "id": "1105000200301",
+      "name": "TG战术防弹衣（几乎全新）",
+      "group": "armor",
+      "grade": 2,
+      "price": 9200,
+      "cv": 8800,
+      "category": null
+    },
+    {
+      "id": "1105000200302",
+      "name": "TG战术防弹衣（破损）",
+      "group": "armor",
+      "grade": 2,
+      "price": 7600,
+      "cv": 7300,
+      "category": null
+    },
+    {
+      "id": "1105000200401",
+      "name": "通用战术背心（几乎全新）",
+      "group": "armor",
+      "grade": 2,
+      "price": 36800,
+      "cv": 11700,
+      "category": null
+    },
+    {
+      "id": "1105000200402",
+      "name": "通用战术背心（破损）",
+      "group": "armor",
+      "grade": 2,
+      "price": 10200,
+      "cv": 9700,
+      "category": null
+    },
+    {
+      "id": "1105000300101",
+      "name": "制式防弹背心（几乎全新）",
+      "group": "armor",
+      "grade": 3,
+      "price": 40600,
+      "cv": 26100,
+      "category": null
+    },
+    {
+      "id": "1105000300102",
+      "name": "制式防弹背心（破损）",
+      "group": "armor",
+      "grade": 3,
+      "price": 21900,
+      "cv": 20700,
+      "category": null
+    },
+    {
+      "id": "1105000300201",
+      "name": "Hvk快拆防弹衣（几乎全新）",
+      "group": "armor",
+      "grade": 3,
+      "price": 90900,
+      "cv": 26400,
+      "category": null
+    },
+    {
+      "id": "1105000300202",
+      "name": "Hvk快拆防弹衣（破损）",
+      "group": "armor",
+      "grade": 3,
+      "price": 23700,
+      "cv": 20600,
+      "category": null
+    },
+    {
+      "id": "1105000300301",
+      "name": "TG-H防弹衣（几乎全新）",
+      "group": "armor",
+      "grade": 3,
+      "price": 36800,
+      "cv": 36700,
+      "category": null
+    },
+    {
+      "id": "1105000300302",
+      "name": "TG-H防弹衣（破损）",
+      "group": "armor",
+      "grade": 3,
+      "price": 31500,
+      "cv": 28700,
+      "category": null
+    },
+    {
+      "id": "1105000300401",
+      "name": "射手战术背心（几乎全新）",
+      "group": "armor",
+      "grade": 3,
+      "price": 40600,
+      "cv": 42500,
+      "category": null
+    },
+    {
+      "id": "1105000300402",
+      "name": "射手战术背心（破损）",
+      "group": "armor",
+      "grade": 3,
+      "price": 34800,
+      "cv": 33000,
+      "category": null
+    },
+    {
+      "id": "1105000400101",
+      "name": "武士防弹背心（几乎全新）",
+      "group": "armor",
+      "grade": 4,
+      "price": 85700,
+      "cv": 78400,
+      "category": null
+    },
+    {
+      "id": "1105000400102",
+      "name": "武士防弹背心（破损）",
+      "group": "armor",
+      "grade": 4,
+      "price": 74400,
+      "cv": 58000,
+      "category": null
+    },
+    {
+      "id": "1105000400201",
+      "name": "突击手防弹背心（几乎全新）",
+      "group": "armor",
+      "grade": 4,
+      "price": 117500,
+      "cv": 103300,
+      "category": null
+    },
+    {
+      "id": "1105000400202",
+      "name": "突击手防弹背心（破损）",
+      "group": "armor",
+      "grade": 4,
+      "price": 94300,
+      "cv": 77300,
+      "category": null
+    },
+    {
+      "id": "1105000400301",
+      "name": "DT-AVS防弹衣（几乎全新）",
+      "group": "armor",
+      "grade": 4,
+      "price": 129900,
+      "cv": 119200,
+      "category": null
+    },
+    {
+      "id": "1105000400302",
+      "name": "DT-AVS防弹衣（破损）",
+      "group": "armor",
+      "grade": 4,
+      "price": 107000,
+      "cv": 88200,
+      "category": null
+    },
+    {
+      "id": "1105000400401",
+      "name": "MK-2战术背心（几乎全新）",
+      "group": "armor",
+      "grade": 4,
+      "price": 140100,
+      "cv": 134400,
+      "category": null
+    },
+    {
+      "id": "1105000400402",
+      "name": "MK-2战术背心（破损）",
+      "group": "armor",
+      "grade": 4,
+      "price": 109400,
+      "cv": 100400,
+      "category": null
+    },
+    {
+      "id": "1105000400701",
+      "name": "HMP特勤防弹衣（几乎全新）",
+      "group": "armor",
+      "grade": 4,
+      "price": 90900,
+      "cv": 92400,
+      "category": null
+    },
+    {
+      "id": "1105000400702",
+      "name": "HMP特勤防弹衣（破损）",
+      "group": "armor",
+      "grade": 4,
+      "price": 74900,
+      "cv": 68300,
+      "category": null
+    },
+    {
+      "id": "1105000500101",
+      "name": "精英防弹背心（几乎全新）",
+      "group": "armor",
+      "grade": 5,
+      "price": 285900,
+      "cv": 198500,
+      "category": null
+    },
+    {
+      "id": "1105000500102",
+      "name": "精英防弹背心（破损）",
+      "group": "armor",
+      "grade": 5,
+      "price": 220500,
+      "cv": 127200,
+      "category": null
+    },
+    {
+      "id": "1105000500201",
+      "name": "Hvk-2防弹衣（几乎全新）",
+      "group": "armor",
+      "grade": 5,
+      "price": 244000,
+      "cv": 200000,
+      "category": null
+    },
+    {
+      "id": "1105000500202",
+      "name": "Hvk-2防弹衣（破损）",
+      "group": "armor",
+      "grade": 5,
+      "price": 194500,
+      "cv": 128100,
+      "category": null
+    },
+    {
+      "id": "1105000500301",
+      "name": "FS复合防弹衣（几乎全新）",
+      "group": "armor",
+      "grade": 5,
+      "price": 261300,
+      "cv": 214700,
+      "category": null
+    },
+    {
+      "id": "1105000500302",
+      "name": "FS复合防弹衣（破损）",
+      "group": "armor",
+      "grade": 5,
+      "price": 215200,
+      "cv": 135500,
+      "category": null
+    },
+    {
+      "id": "1105000500401",
+      "name": "重型突击背心（几乎全新）",
+      "group": "armor",
+      "grade": 5,
+      "price": 295400,
+      "cv": 254400,
+      "category": null
+    },
+    {
+      "id": "1105000500402",
+      "name": "重型突击背心（破损）",
+      "group": "armor",
+      "grade": 5,
+      "price": 213700,
+      "cv": 160900,
+      "category": null
+    },
+    {
+      "id": "1105000600201",
+      "name": "HA-2防弹装甲（几乎全新）",
+      "group": "armor",
+      "grade": 6,
+      "price": 1077300,
+      "cv": 1899000,
+      "category": null
+    },
+    {
+      "id": "1105000600202",
+      "name": "HA-2防弹装甲（破损）",
+      "group": "armor",
+      "grade": 6,
+      "price": 934500,
+      "cv": 1410100,
+      "category": null
+    },
+    {
+      "id": "11070001001",
+      "name": "便携胸包",
+      "group": "chestRig",
+      "grade": 1,
+      "price": 1900,
+      "cv": 1900,
+      "category": null
+    },
+    {
+      "id": "11070001002",
+      "name": "快速侦察胸挂",
+      "group": "chestRig",
+      "grade": 1,
+      "price": 1900,
+      "cv": 1900,
+      "category": null
+    },
+    {
+      "id": "11070001003",
+      "name": "轻型战术胸挂",
+      "group": "chestRig",
+      "grade": 1,
+      "price": 1900,
+      "cv": 1900,
+      "category": null
+    },
+    {
+      "id": "11070001004",
+      "name": "简易挂载包",
+      "group": "chestRig",
+      "grade": 1,
+      "price": 1900,
+      "cv": 1900,
+      "category": null
+    },
+    {
+      "id": "11070002001",
+      "name": "尼龙挎包",
+      "group": "chestRig",
+      "grade": 2,
+      "price": 3400,
+      "cv": 3300,
+      "category": null
+    },
+    {
+      "id": "11070002002",
+      "name": "HK3便携胸挂",
+      "group": "chestRig",
+      "grade": 2,
+      "price": 3600,
+      "cv": 3600,
+      "category": null
+    },
+    {
+      "id": "11070002003",
+      "name": "D01轻型胸挂",
+      "group": "chestRig",
+      "grade": 2,
+      "price": 3700,
+      "cv": 3700,
+      "category": null
+    },
+    {
+      "id": "11070002004",
+      "name": "通用战术胸挂",
+      "group": "chestRig",
+      "grade": 2,
+      "price": 4700,
+      "cv": 4600,
+      "category": null
+    },
+    {
+      "id": "11070003001",
+      "name": "简易携行弹挂",
+      "group": "chestRig",
+      "grade": 3,
+      "price": 3900,
+      "cv": 4000,
+      "category": null
+    },
+    {
+      "id": "11070003002",
+      "name": "HD3战术胸挂",
+      "group": "chestRig",
+      "grade": 3,
+      "price": 4300,
+      "cv": 4500,
+      "category": null
+    },
+    {
+      "id": "11070003003",
+      "name": "DSA战术胸挂",
+      "group": "chestRig",
+      "grade": 3,
+      "price": 4900,
+      "cv": 5400,
+      "category": null
+    },
+    {
+      "id": "11070003004",
+      "name": "G01战术弹挂",
+      "group": "chestRig",
+      "grade": 3,
+      "price": 10100,
+      "cv": 9500,
+      "category": null
+    },
+    {
+      "id": "11070004001",
+      "name": "强袭战术背心",
+      "group": "chestRig",
+      "grade": 4,
+      "price": 25300,
+      "cv": 24600,
+      "category": null
+    },
+    {
+      "id": "11070004002",
+      "name": "突击者战术背心",
+      "group": "chestRig",
+      "grade": 4,
+      "price": 57300,
+      "cv": 57000,
+      "category": null
+    },
+    {
+      "id": "11070004003",
+      "name": "DRC先进侦察胸挂",
+      "group": "chestRig",
+      "grade": 4,
+      "price": 92000,
+      "cv": 87700,
+      "category": null
+    },
+    {
+      "id": "11070004004",
+      "name": "GIR野战胸挂",
+      "group": "chestRig",
+      "grade": 4,
+      "price": 124200,
+      "cv": 119800,
+      "category": null
+    },
+    {
+      "id": "11080001001",
+      "name": "斜挎包",
+      "group": "backpack",
+      "grade": 1,
+      "price": 2700,
+      "cv": 2700,
+      "category": null
+    },
+    {
+      "id": "11080001002",
+      "name": "运动背包",
+      "group": "backpack",
+      "grade": 1,
+      "price": 3700,
+      "cv": 3800,
+      "category": null
+    },
+    {
+      "id": "11080001003",
+      "name": "旅行背包",
+      "group": "backpack",
+      "grade": 1,
+      "price": 4900,
+      "cv": 4900,
+      "category": null
+    },
+    {
+      "id": "11080001004",
+      "name": "DG运动背包",
+      "group": "backpack",
+      "grade": 1,
+      "price": 6100,
+      "cv": 6100,
+      "category": null
+    },
+    {
+      "id": "11080001005",
+      "name": "帆布背囊",
+      "group": "backpack",
+      "grade": 1,
+      "price": 4900,
+      "cv": 4900,
+      "category": null
+    },
+    {
+      "id": "11080002001",
+      "name": "轻型户外背包",
+      "group": "backpack",
+      "grade": 2,
+      "price": 7000,
+      "cv": 6900,
+      "category": null
+    },
+    {
+      "id": "11080002002",
+      "name": "战术快拆背包",
+      "group": "backpack",
+      "grade": 2,
+      "price": 9300,
+      "cv": 9300,
+      "category": null
+    },
+    {
+      "id": "11080002003",
+      "name": "突袭战术背包",
+      "group": "backpack",
+      "grade": 2,
+      "price": 8600,
+      "cv": 8200,
+      "category": null
+    },
+    {
+      "id": "11080002004",
+      "name": "露营背包",
+      "group": "backpack",
+      "grade": 2,
+      "price": 8600,
+      "cv": 8200,
+      "category": null
+    },
+    {
+      "id": "11080003001",
+      "name": "大型登山包",
+      "group": "backpack",
+      "grade": 3,
+      "price": 8800,
+      "cv": 8800,
+      "category": null
+    },
+    {
+      "id": "11080003002",
+      "name": "3H战术背包",
+      "group": "backpack",
+      "grade": 3,
+      "price": 15900,
+      "cv": 15100,
+      "category": null
+    },
+    {
+      "id": "11080003003",
+      "name": "DASH战术背包",
+      "group": "backpack",
+      "grade": 3,
+      "price": 15100,
+      "cv": 15400,
+      "category": null
+    },
+    {
+      "id": "11080003004",
+      "name": "GA野战背包",
+      "group": "backpack",
+      "grade": 3,
+      "price": 23200,
+      "cv": 22800,
+      "category": null
+    },
+    {
+      "id": "11080003005",
+      "name": "雨林猎手背包",
+      "group": "backpack",
+      "grade": 3,
+      "price": 19600,
+      "cv": 20300,
+      "category": null
+    },
+    {
+      "id": "11080004001",
+      "name": "MAP侦察背包",
+      "group": "backpack",
+      "grade": 4,
+      "price": 28600,
+      "cv": 31700,
+      "category": null
+    },
+    {
+      "id": "11080004002",
+      "name": "野战徒步背包",
+      "group": "backpack",
+      "grade": 4,
+      "price": 29100,
+      "cv": 31800,
+      "category": null
+    },
+    {
+      "id": "11080004003",
+      "name": "D2战术登山包",
+      "group": "backpack",
+      "grade": 4,
+      "price": 52800,
+      "cv": 53800,
+      "category": null
+    },
+    {
+      "id": "11080004004",
+      "name": "GT1户外登山包",
+      "group": "backpack",
+      "grade": 4,
+      "price": 55000,
+      "cv": 53300,
+      "category": null
+    },
+    {
+      "id": "11080004005",
+      "name": "穿山甲通用战术包",
+      "group": "backpack",
+      "grade": 4,
+      "price": 50600,
+      "cv": 53900,
+      "category": null
+    },
+    {
+      "id": "11080005001",
+      "name": "ALS背负系统",
+      "group": "backpack",
+      "grade": 5,
+      "price": 46100,
+      "cv": 48200,
+      "category": null
+    },
+    {
+      "id": "11080005002",
+      "name": "HLS-2重型背包",
+      "group": "backpack",
+      "grade": 5,
+      "price": 69100,
+      "cv": 73800,
+      "category": null
+    },
+    {
+      "id": "11080005003",
+      "name": "D3战术登山包",
+      "group": "backpack",
+      "grade": 5,
+      "price": 99100,
+      "cv": 97400,
+      "category": null
+    },
+    {
+      "id": "11080005004",
+      "name": "GT5野战背包",
+      "group": "backpack",
+      "grade": 5,
+      "price": 175500,
+      "cv": 165800,
+      "category": null
+    },
+    {
+      "id": "11080006002",
+      "name": "重型登山包",
+      "group": "backpack",
+      "grade": 6,
+      "price": 691400,
+      "cv": 640600,
+      "category": null
+    },
+    {
+      "id": "13130000155",
+      "name": "实用消焰器",
+      "group": "attachment",
+      "grade": 2,
+      "price": 3500,
+      "cv": 3400,
+      "category": "muzzle"
+    },
+    {
+      "id": "13130000157",
+      "name": "实用消音器",
+      "group": "attachment",
+      "grade": 3,
+      "price": 18000,
+      "cv": 18100,
+      "category": "muzzle"
+    },
+    {
+      "id": "13130000158",
+      "name": "钢制膛口制退器",
+      "group": "attachment",
+      "grade": 3,
+      "price": 13200,
+      "cv": 12700,
+      "category": "muzzle"
+    },
+    {
+      "id": "13130000159",
+      "name": "炽火抑制器",
+      "group": "attachment",
+      "grade": 4,
+      "price": 38500,
+      "cv": 20900,
+      "category": "muzzle"
+    },
+    {
+      "id": "13130000160",
+      "name": "钛金竞赛制退器",
+      "group": "attachment",
+      "grade": 4,
+      "price": 35600,
+      "cv": 37000,
+      "category": "muzzle"
+    },
+    {
+      "id": "13130000164",
+      "name": "轻语战术消音器",
+      "group": "attachment",
+      "grade": 4,
+      "price": 73100,
+      "cv": 65300,
+      "category": "muzzle"
+    },
+    {
+      "id": "13130000165",
+      "name": "海神消焰器",
+      "group": "attachment",
+      "grade": 4,
+      "price": 31300,
+      "cv": 32700,
+      "category": "muzzle"
+    },
+    {
+      "id": "13130000166",
+      "name": "泰坦补偿器",
+      "group": "attachment",
+      "grade": 4,
+      "price": 30200,
+      "cv": 32000,
+      "category": "muzzle"
+    },
+    {
+      "id": "13130000167",
+      "name": "堡垒水平补偿器",
+      "group": "attachment",
+      "grade": 4,
+      "price": 46400,
+      "cv": 44700,
+      "category": "muzzle"
+    },
+    {
+      "id": "13130000168",
+      "name": "沙暴垂直补偿器",
+      "group": "attachment",
+      "grade": 4,
+      "price": 46400,
+      "cv": 45100,
+      "category": "muzzle"
+    },
+    {
+      "id": "13130000169",
+      "name": "死寂消音器",
+      "group": "attachment",
+      "grade": 4,
+      "price": 47900,
+      "cv": 45700,
+      "category": "muzzle"
+    },
+    {
+      "id": "13130000172",
+      "name": "冲锋枪回声消音器",
+      "group": "attachment",
+      "grade": 4,
+      "price": 51400,
+      "cv": 49600,
+      "category": "muzzle"
+    },
+    {
+      "id": "13130000173",
+      "name": "PBS俄式消音器",
+      "group": "attachment",
+      "grade": 4,
+      "price": 45600,
+      "cv": 42200,
+      "category": "muzzle"
+    },
+    {
+      "id": "13130000174",
+      "name": "喇叭口消焰器",
+      "group": "attachment",
+      "grade": 2,
+      "price": 5300,
+      "cv": 5100,
+      "category": "muzzle"
+    },
+    {
+      "id": "13130000175",
+      "name": "AK实用补偿器",
+      "group": "attachment",
+      "grade": 3,
+      "price": 10800,
+      "cv": 10700,
+      "category": "muzzle"
+    },
+    {
+      "id": "13130000176",
+      "name": "AK勇火消音器",
+      "group": "attachment",
+      "grade": 4,
+      "price": 30700,
+      "cv": 29500,
+      "category": "muzzle"
+    },
+    {
+      "id": "13130000177",
+      "name": "俄系冲锋枪精密消音器",
+      "group": "attachment",
+      "grade": 4,
+      "price": 40900,
+      "cv": 57200,
+      "category": "muzzle"
+    },
+    {
+      "id": "13130000178",
+      "name": "鸟笼消焰器",
+      "group": "attachment",
+      "grade": 2,
+      "price": 5200,
+      "cv": 5200,
+      "category": "muzzle"
+    },
+    {
+      "id": "13130000180",
+      "name": "漩涡消焰器",
+      "group": "attachment",
+      "grade": 4,
+      "price": 42400,
+      "cv": 12900,
+      "category": "muzzle"
+    },
+    {
+      "id": "13130000181",
+      "name": "共鸣狙击枪消音器",
+      "group": "attachment",
+      "grade": 4,
+      "price": 114500,
+      "cv": 116800,
+      "category": "muzzle"
+    },
+    {
+      "id": "13130000182",
+      "name": "余烬消音器",
+      "group": "attachment",
+      "grade": 4,
+      "price": 35600,
+      "cv": 36000,
+      "category": "muzzle"
+    },
+    {
+      "id": "13130000183",
+      "name": "泰坦消音器",
+      "group": "attachment",
+      "grade": 4,
+      "price": 51700,
+      "cv": 49200,
+      "category": "muzzle"
+    },
+    {
+      "id": "13130000184",
+      "name": "实用霰弹收束器",
+      "group": "attachment",
+      "grade": 2,
+      "price": 1400,
+      "cv": 1300,
+      "category": "muzzle"
+    },
+    {
+      "id": "13130000186",
+      "name": "霰弹枪精密消音器",
+      "group": "attachment",
+      "grade": 4,
+      "price": 57800,
+      "cv": 14600,
+      "category": "muzzle"
+    },
+    {
+      "id": "13130000187",
+      "name": "霰弹枪囚笼补偿器",
+      "group": "attachment",
+      "grade": 4,
+      "price": 15200,
+      "cv": 14700,
+      "category": "muzzle"
+    },
+    {
+      "id": "13130000188",
+      "name": "霰弹枪巨炮制退器",
+      "group": "attachment",
+      "grade": 4,
+      "price": 23600,
+      "cv": 25200,
+      "category": "muzzle"
+    },
+    {
+      "id": "13130000189",
+      "name": "霰弹枪涡流收束器",
+      "group": "attachment",
+      "grade": 4,
+      "price": 55700,
+      "cv": 54100,
+      "category": "muzzle"
+    },
+    {
+      "id": "13130000190",
+      "name": "霰弹枪回声消音器",
+      "group": "attachment",
+      "grade": 4,
+      "price": 22200,
+      "cv": 23100,
+      "category": "muzzle"
+    },
+    {
+      "id": "13130000192",
+      "name": "实用手枪消焰器",
+      "group": "attachment",
+      "grade": 2,
+      "price": 3200,
+      "cv": 3500,
+      "category": "muzzle"
+    },
+    {
+      "id": "13130000193",
+      "name": "精英手枪制退器",
+      "group": "attachment",
+      "grade": 2,
+      "price": 13800,
+      "cv": 12400,
+      "category": "muzzle"
+    },
+    {
+      "id": "13130000195",
+      "name": "净化手枪消音器",
+      "group": "attachment",
+      "grade": 2,
+      "price": 13200,
+      "cv": 11900,
+      "category": "muzzle"
+    },
+    {
+      "id": "13130000196",
+      "name": "M7实用消音器",
+      "group": "attachment",
+      "grade": 4,
+      "price": 23800,
+      "cv": 36300,
+      "category": "muzzle"
+    },
+    {
+      "id": "13130000201",
+      "name": "OPS消音器",
+      "group": "attachment",
+      "grade": 3,
+      "price": 23000,
+      "cv": 14900,
+      "category": "muzzle"
+    },
+    {
+      "id": "13130000202",
+      "name": "DTK制退器",
+      "group": "attachment",
+      "grade": 4,
+      "price": 30700,
+      "cv": 28500,
+      "category": "muzzle"
+    },
+    {
+      "id": "13130000208",
+      "name": "先进多口径消音器",
+      "group": "attachment",
+      "grade": 4,
+      "price": 51400,
+      "cv": 57300,
+      "category": "muzzle"
+    },
+    {
+      "id": "13130000209",
+      "name": "薪火螺旋消焰器",
+      "group": "attachment",
+      "grade": 4,
+      "price": 37100,
+      "cv": 22100,
+      "category": "muzzle"
+    },
+    {
+      "id": "13130000211",
+      "name": "SR-3M隐击消音器",
+      "group": "attachment",
+      "grade": 4,
+      "price": 35900,
+      "cv": 35500,
+      "category": "muzzle"
+    },
+    {
+      "id": "13130000216",
+      "name": "725双管霰弹枪牛仔消音器",
+      "group": "attachment",
+      "grade": 4,
+      "price": 29400,
+      "cv": 31100,
+      "category": "muzzle"
+    },
+    {
+      "id": "13130000224",
+      "name": "FFC双流制退器",
+      "group": "attachment",
+      "grade": 4,
+      "price": 61700,
+      "cv": 57900,
+      "category": "muzzle"
+    },
+    {
+      "id": "13130000227",
+      "name": "杠杆式步枪守望者钢制制退器",
+      "group": "attachment",
+      "grade": 4,
+      "price": 30700,
+      "cv": 38300,
+      "category": "muzzle"
+    },
+    {
+      "id": "13130000229",
+      "name": "蛛网钛制制退器",
+      "group": "attachment",
+      "grade": 4,
+      "price": 67200,
+      "cv": 46100,
+      "category": "muzzle"
+    },
+    {
+      "id": "13130000235",
+      "name": "RM277断流消音器",
+      "group": "attachment",
+      "grade": 4,
+      "price": 22200,
+      "cv": 52000,
+      "category": "muzzle"
+    },
+    {
+      "id": "13020000167",
+      "name": ".357口径左轮长枪管",
+      "group": "attachment",
+      "grade": 2,
+      "price": 2500,
+      "cv": 3400,
+      "category": "barrel"
+    },
+    {
+      "id": "13020000173",
+      "name": "AR特勤一体消音组合",
+      "group": "attachment",
+      "grade": 4,
+      "price": 74000,
+      "cv": 70800,
+      "category": "barrel"
+    },
+    {
+      "id": "13020000230",
+      "name": "SV98升华超长枪管",
+      "group": "attachment",
+      "grade": 3,
+      "price": 37500,
+      "cv": 46000,
+      "category": "barrel"
+    },
+    {
+      "id": "13020000231",
+      "name": "SV98龙萤轻枪管",
+      "group": "attachment",
+      "grade": 3,
+      "price": 36500,
+      "cv": 28800,
+      "category": "barrel"
+    },
+    {
+      "id": "13020000239",
+      "name": "M249犀牛长枪管",
+      "group": "attachment",
+      "grade": 3,
+      "price": 51500,
+      "cv": 41300,
+      "category": "barrel"
+    },
+    {
+      "id": "13020000291",
+      "name": "SV98灵巧短枪管",
+      "group": "attachment",
+      "grade": 3,
+      "price": 30500,
+      "cv": 32100,
+      "category": "barrel"
+    },
+    {
+      "id": "13020000311",
+      "name": "M249海湾短枪管",
+      "group": "attachment",
+      "grade": 3,
+      "price": 37100,
+      "cv": 36400,
+      "category": "barrel"
+    },
+    {
+      "id": "13020000320",
+      "name": "SG552骑士重枪管",
+      "group": "attachment",
+      "grade": 3,
+      "price": 29300,
+      "cv": 31700,
+      "category": "barrel"
+    },
+    {
+      "id": "13020000347",
+      "name": "AR碳纤维枪管组合",
+      "group": "attachment",
+      "grade": 2,
+      "price": 16300,
+      "cv": 15000,
+      "category": "barrel"
+    },
+    {
+      "id": "13020000348",
+      "name": "AR标准枪管组合",
+      "group": "attachment",
+      "grade": 2,
+      "price": 8000,
+      "cv": 5100,
+      "category": "barrel"
+    },
+    {
+      "id": "13020000349",
+      "name": "AR加百列长枪管组合",
+      "group": "attachment",
+      "grade": 3,
+      "price": 19500,
+      "cv": 38100,
+      "category": "barrel"
+    },
+    {
+      "id": "13020000350",
+      "name": "AR战壕标准枪管组合",
+      "group": "attachment",
+      "grade": 3,
+      "price": 37100,
+      "cv": 35800,
+      "category": "barrel"
+    },
+    {
+      "id": "13020000351",
+      "name": "AR特攻短枪管组合",
+      "group": "attachment",
+      "grade": 3,
+      "price": 37000,
+      "cv": 35600,
+      "category": "barrel"
+    },
+    {
+      "id": "13020000355",
+      "name": "AKM性能枪管组合",
+      "group": "attachment",
+      "grade": 4,
+      "price": 67300,
+      "cv": 62300,
+      "category": "barrel"
+    },
+    {
+      "id": "13020000356",
+      "name": "AKM实用标准枪管组合",
+      "group": "attachment",
+      "grade": 3,
+      "price": 16700,
+      "cv": 15700,
+      "category": "barrel"
+    },
+    {
+      "id": "13020000357",
+      "name": "AKM实用长枪管组合",
+      "group": "attachment",
+      "grade": 3,
+      "price": 14500,
+      "cv": 13600,
+      "category": "barrel"
+    },
+    {
+      "id": "13020000358",
+      "name": "AKM超然长枪管组合",
+      "group": "attachment",
+      "grade": 3,
+      "price": 34400,
+      "cv": 35000,
+      "category": "barrel"
+    },
+    {
+      "id": "13020000360",
+      "name": "K416精英重枪管组合",
+      "group": "attachment",
+      "grade": 3,
+      "price": 38400,
+      "cv": 30000,
+      "category": "barrel"
+    },
+    {
+      "id": "13020000362",
+      "name": "K416特勤短枪管组合",
+      "group": "attachment",
+      "grade": 4,
+      "price": 26700,
+      "cv": 23000,
+      "category": "barrel"
+    },
+    {
+      "id": "13020000364",
+      "name": "AUG实用集成三倍镜枪管",
+      "group": "attachment",
+      "grade": 3,
+      "price": 38400,
+      "cv": 36900,
+      "category": "barrel"
+    },
+    {
+      "id": "13020000365",
+      "name": "AUG尖兵标准枪管",
+      "group": "attachment",
+      "grade": 3,
+      "price": 52800,
+      "cv": 37400,
+      "category": "barrel"
+    },
+    {
+      "id": "13020000366",
+      "name": "AUG晨零一体消音管",
+      "group": "attachment",
+      "grade": 4,
+      "price": 102500,
+      "cv": 96000,
+      "category": "barrel"
+    },
+    {
+      "id": "13020000367",
+      "name": "AUG精英脚架长枪管",
+      "group": "attachment",
+      "grade": 3,
+      "price": 42500,
+      "cv": 97400,
+      "category": "barrel"
+    },
+    {
+      "id": "13020000369",
+      "name": "AK12前线长枪管",
+      "group": "attachment",
+      "grade": 3,
+      "price": 37000,
+      "cv": 36000,
+      "category": "barrel"
+    },
+    {
+      "id": "13020000370",
+      "name": "AK12精英脚架长枪管",
+      "group": "attachment",
+      "grade": 3,
+      "price": 66500,
+      "cv": 56200,
+      "category": "barrel"
+    },
+    {
+      "id": "13020000372",
+      "name": "QBZ95-1实用短枪管",
+      "group": "attachment",
+      "grade": 2,
+      "price": 14200,
+      "cv": 14000,
+      "category": "barrel"
+    },
+    {
+      "id": "13020000373",
+      "name": "QBZ95-1长弓枪管组合",
+      "group": "attachment",
+      "grade": 3,
+      "price": 21700,
+      "cv": 19200,
+      "category": "barrel"
+    },
+    {
+      "id": "13020000378",
+      "name": "ASh-12 歼灭高精长枪管",
+      "group": "attachment",
+      "grade": 4,
+      "price": 51700,
+      "cv": 42900,
+      "category": "barrel"
+    },
+    {
+      "id": "13020000379",
+      "name": "ASh-12 CQB短枪管",
+      "group": "attachment",
+      "grade": 4,
+      "price": 51600,
+      "cv": 36500,
+      "category": "barrel"
+    },
+    {
+      "id": "13020000381",
+      "name": "M7实用长枪管组合",
+      "group": "attachment",
+      "grade": 3,
+      "price": 28400,
+      "cv": 56900,
+      "category": "barrel"
+    },
+    {
+      "id": "13020000383",
+      "name": "M7堤风超长枪管组合",
+      "group": "attachment",
+      "grade": 4,
+      "price": 108600,
+      "cv": 122200,
+      "category": "barrel"
+    },
+    {
+      "id": "13020000386",
+      "name": "M14漫游标准枪管",
+      "group": "attachment",
+      "grade": 3,
+      "price": 84000,
+      "cv": 92000,
+      "category": "barrel"
+    },
+    {
+      "id": "13020000387",
+      "name": "M14轻语短枪管",
+      "group": "attachment",
+      "grade": 3,
+      "price": 51700,
+      "cv": 56300,
+      "category": "barrel"
+    },
+    {
+      "id": "13020000388",
+      "name": "M14洞察超长枪管",
+      "group": "attachment",
+      "grade": 3,
+      "price": 184300,
+      "cv": 165700,
+      "category": "barrel"
+    },
+    {
+      "id": "13020000390",
+      "name": "SCARH海狸长枪管",
+      "group": "attachment",
+      "grade": 3,
+      "price": 58800,
+      "cv": 31100,
+      "category": "barrel"
+    },
+    {
+      "id": "13020000391",
+      "name": "SCARH实用标准枪管",
+      "group": "attachment",
+      "grade": 3,
+      "price": 21900,
+      "cv": 20500,
+      "category": "barrel"
+    },
+    {
+      "id": "13020000392",
+      "name": "SCARH零式短枪管",
+      "group": "attachment",
+      "grade": 3,
+      "price": 37000,
+      "cv": 34900,
+      "category": "barrel"
+    },
+    {
+      "id": "13020000394",
+      "name": "G3守卫标准枪管组合",
+      "group": "attachment",
+      "grade": 3,
+      "price": 35400,
+      "cv": 32900,
+      "category": "barrel"
+    },
+    {
+      "id": "13020000396",
+      "name": "SR25新星超长枪管",
+      "group": "attachment",
+      "grade": 4,
+      "price": 24300,
+      "cv": 72100,
+      "category": "barrel"
+    },
+    {
+      "id": "13020000397",
+      "name": "SR25追风长枪管",
+      "group": "attachment",
+      "grade": 4,
+      "price": 73100,
+      "cv": 49900,
+      "category": "barrel"
+    },
+    {
+      "id": "13020000398",
+      "name": "SR25瞬息短枪管",
+      "group": "attachment",
+      "grade": 4,
+      "price": 51600,
+      "cv": 49200,
+      "category": "barrel"
+    },
+    {
+      "id": "13020000402",
+      "name": "svd实用长枪管",
+      "group": "attachment",
+      "grade": 3,
+      "price": 20500,
+      "cv": 20300,
+      "category": "barrel"
+    },
+    {
+      "id": "13020000403",
+      "name": "SVD黑刺超长枪管",
+      "group": "attachment",
+      "grade": 3,
+      "price": 42600,
+      "cv": 51800,
+      "category": "barrel"
+    },
+    {
+      "id": "13020000406",
+      "name": "SKS截断标准枪管",
+      "group": "attachment",
+      "grade": 4,
+      "price": 26100,
+      "cv": 34900,
+      "category": "barrel"
+    },
+    {
+      "id": "13020000407",
+      "name": "SKS瞬息超长枪管",
+      "group": "attachment",
+      "grade": 4,
+      "price": 99500,
+      "cv": 89800,
+      "category": "barrel"
+    },
+    {
+      "id": "13020000410",
+      "name": "VSS海啸长枪管组合",
+      "group": "attachment",
+      "grade": 4,
+      "price": 103700,
+      "cv": 99400,
+      "category": "barrel"
+    },
+    {
+      "id": "13020000414",
+      "name": "PKM壕战短枪管",
+      "group": "attachment",
+      "grade": 3,
+      "price": 37200,
+      "cv": 36000,
+      "category": "barrel"
+    },
+    {
+      "id": "13020000416",
+      "name": "PKM地平线重枪管",
+      "group": "attachment",
+      "grade": 3,
+      "price": 37300,
+      "cv": 36000,
+      "category": "barrel"
+    },
+    {
+      "id": "13020000419",
+      "name": "Vector导轨枪管组合",
+      "group": "attachment",
+      "grade": 3,
+      "price": 56600,
+      "cv": 36000,
+      "category": "barrel"
+    },
+    {
+      "id": "13020000420",
+      "name": "Vector堡垒重枪管组合",
+      "group": "attachment",
+      "grade": 4,
+      "price": 46400,
+      "cv": 47600,
+      "category": "barrel"
+    },
+    {
+      "id": "13020000421",
+      "name": "Vector长剑超长枪管组合",
+      "group": "attachment",
+      "grade": 4,
+      "price": 30200,
+      "cv": 47100,
+      "category": "barrel"
+    },
+    {
+      "id": "13020000423",
+      "name": "smg45实用重枪管",
+      "group": "attachment",
+      "grade": 2,
+      "price": 16700,
+      "cv": 17900,
+      "category": "barrel"
+    },
+    {
+      "id": "13020000424",
+      "name": "SMG长弩超长枪管",
+      "group": "attachment",
+      "grade": 3,
+      "price": 49900,
+      "cv": 54600,
+      "category": "barrel"
+    },
+    {
+      "id": "13020000425",
+      "name": "SMG45竹鼠短枪管",
+      "group": "attachment",
+      "grade": 3,
+      "price": 28400,
+      "cv": 65100,
+      "category": "barrel"
+    },
+    {
+      "id": "13020000427",
+      "name": "MP5性能枪管组合",
+      "group": "attachment",
+      "grade": 3,
+      "price": 27800,
+      "cv": 21600,
+      "category": "barrel"
+    },
+    {
+      "id": "13020000428",
+      "name": "MP5战术枪管组合",
+      "group": "attachment",
+      "grade": 3,
+      "price": 25000,
+      "cv": 29800,
+      "category": "barrel"
+    },
+    {
+      "id": "13020000429",
+      "name": "MP5隐蔽短枪管组合",
+      "group": "attachment",
+      "grade": 3,
+      "price": 21500,
+      "cv": 37000,
+      "category": "barrel"
+    },
+    {
+      "id": "13020000430",
+      "name": "MP5斥候长枪管组合",
+      "group": "attachment",
+      "grade": 3,
+      "price": 64300,
+      "cv": 23400,
+      "category": "barrel"
+    },
+    {
+      "id": "13020000432",
+      "name": "UZI竞赛性能长枪管",
+      "group": "attachment",
+      "grade": 2,
+      "price": 16500,
+      "cv": 19300,
+      "category": "barrel"
+    },
+    {
+      "id": "13020000433",
+      "name": "UZI突击标准枪管",
+      "group": "attachment",
+      "grade": 2,
+      "price": 30300,
+      "cv": 27900,
+      "category": "barrel"
+    },
+    {
+      "id": "13020000434",
+      "name": "UZI军需长枪管",
+      "group": "attachment",
+      "grade": 2,
+      "price": 11200,
+      "cv": 16900,
+      "category": "barrel"
+    },
+    {
+      "id": "13020000437",
+      "name": "野牛伞兵短枪管",
+      "group": "attachment",
+      "grade": 3,
+      "price": 23300,
+      "cv": 22800,
+      "category": "barrel"
+    },
+    {
+      "id": "13020000438",
+      "name": "野牛打击者标准枪管",
+      "group": "attachment",
+      "grade": 3,
+      "price": 15300,
+      "cv": 14500,
+      "category": "barrel"
+    },
+    {
+      "id": "13020000439",
+      "name": "野牛刀锋超长枪管",
+      "group": "attachment",
+      "grade": 3,
+      "price": 18300,
+      "cv": 19700,
+      "category": "barrel"
+    },
+    {
+      "id": "13020000441",
+      "name": "AWM天际线长枪管",
+      "group": "attachment",
+      "grade": 4,
+      "price": 51600,
+      "cv": 170300,
+      "category": "barrel"
+    },
+    {
+      "id": "13020000443",
+      "name": "M700一体消音管",
+      "group": "attachment",
+      "grade": 4,
+      "price": 114800,
+      "cv": 125100,
+      "category": "barrel"
+    },
+    {
+      "id": "13020000444",
+      "name": "M700平流层长枪管",
+      "group": "attachment",
+      "grade": 3,
+      "price": 74400,
+      "cv": 63500,
+      "category": "barrel"
+    },
+    {
+      "id": "13020000448",
+      "name": "S12K实用短枪管组合",
+      "group": "attachment",
+      "grade": 2,
+      "price": 17100,
+      "cv": 20300,
+      "category": "barrel"
+    },
+    {
+      "id": "13020000449",
+      "name": "S12K防御者短枪管组合",
+      "group": "attachment",
+      "grade": 4,
+      "price": 27700,
+      "cv": 33200,
+      "category": "barrel"
+    },
+    {
+      "id": "13020000450",
+      "name": "S12K实用长枪管组合",
+      "group": "attachment",
+      "grade": 2,
+      "price": 18300,
+      "cv": 20900,
+      "category": "barrel"
+    },
+    {
+      "id": "13020000451",
+      "name": "S12K破阵长枪管组合",
+      "group": "attachment",
+      "grade": 4,
+      "price": 19300,
+      "cv": 22700,
+      "category": "barrel"
+    },
+    {
+      "id": "13020000453",
+      "name": "M1014断点枪管",
+      "group": "attachment",
+      "grade": 3,
+      "price": 24100,
+      "cv": 27400,
+      "category": "barrel"
+    },
+    {
+      "id": "13020000456",
+      "name": "G18冲击长枪管",
+      "group": "attachment",
+      "grade": 2,
+      "price": 27600,
+      "cv": 25000,
+      "category": "barrel"
+    },
+    {
+      "id": "13020000458",
+      "name": "左轮实用短管",
+      "group": "attachment",
+      "grade": 2,
+      "price": 2500,
+      "cv": 2600,
+      "category": "barrel"
+    },
+    {
+      "id": "13020000459",
+      "name": "左轮实用长管",
+      "group": "attachment",
+      "grade": 2,
+      "price": 3000,
+      "cv": 3600,
+      "category": "barrel"
+    },
+    {
+      "id": "13020000461",
+      "name": "沙鹰膛线长枪管",
+      "group": "attachment",
+      "grade": 2,
+      "price": 13800,
+      "cv": 16200,
+      "category": "barrel"
+    },
+    {
+      "id": "13020000462",
+      "name": "沙鹰竞技枪管",
+      "group": "attachment",
+      "grade": 2,
+      "price": 8500,
+      "cv": 8400,
+      "category": "barrel"
+    },
+    {
+      "id": "13020000464",
+      "name": "93R实用长枪管",
+      "group": "attachment",
+      "grade": 2,
+      "price": 19500,
+      "cv": 2700,
+      "category": "barrel"
+    },
+    {
+      "id": "13020000465",
+      "name": "93R实用重枪管",
+      "group": "attachment",
+      "grade": 2,
+      "price": 20600,
+      "cv": 3700,
+      "category": "barrel"
+    },
+    {
+      "id": "13020000466",
+      "name": "93R实用轻枪管",
+      "group": "attachment",
+      "grade": 2,
+      "price": 2800,
+      "cv": 2700,
+      "category": "barrel"
+    },
+    {
+      "id": "13020000467",
+      "name": "93R远射超长枪管",
+      "group": "attachment",
+      "grade": 2,
+      "price": 14600,
+      "cv": 10900,
+      "category": "barrel"
+    },
+    {
+      "id": "13020000472",
+      "name": "P90重攻长枪管",
+      "group": "attachment",
+      "grade": 3,
+      "price": 51400,
+      "cv": 58600,
+      "category": "barrel"
+    },
+    {
+      "id": "13020000473",
+      "name": "P90猎豹重枪管",
+      "group": "attachment",
+      "grade": 3,
+      "price": 48700,
+      "cv": 56200,
+      "category": "barrel"
+    },
+    {
+      "id": "13020000474",
+      "name": "MP5SD特勤一体消音枪管",
+      "group": "attachment",
+      "grade": 4,
+      "price": 31300,
+      "cv": 32400,
+      "category": "barrel"
+    },
+    {
+      "id": "13020000476",
+      "name": "G17轻量化枪管",
+      "group": "attachment",
+      "grade": 2,
+      "price": 6500,
+      "cv": 6400,
+      "category": "barrel"
+    },
+    {
+      "id": "13020000477",
+      "name": "G17战术重枪管",
+      "group": "attachment",
+      "grade": 2,
+      "price": 7900,
+      "cv": 7700,
+      "category": "barrel"
+    },
+    {
+      "id": "13020000483",
+      "name": "G3飓风短枪管组合",
+      "group": "attachment",
+      "grade": 3,
+      "price": 21300,
+      "cv": 20900,
+      "category": "barrel"
+    },
+    {
+      "id": "13020000484",
+      "name": ".357左轮逐风者枪管",
+      "group": "attachment",
+      "grade": 2,
+      "price": 8500,
+      "cv": 18200,
+      "category": "barrel"
+    },
+    {
+      "id": "13020000485",
+      "name": ".357左轮逐风者长枪管",
+      "group": "attachment",
+      "grade": 2,
+      "price": 14300,
+      "cv": 18200,
+      "category": "barrel"
+    },
+    {
+      "id": "13020000486",
+      "name": "G3加强长枪管组合",
+      "group": "attachment",
+      "grade": 3,
+      "price": 32900,
+      "cv": 30600,
+      "category": "barrel"
+    },
+    {
+      "id": "13020000487",
+      "name": "R93轻盈短枪管",
+      "group": "attachment",
+      "grade": 3,
+      "price": 33100,
+      "cv": 32200,
+      "category": "barrel"
+    },
+    {
+      "id": "13020000488",
+      "name": "R93裂变长枪管",
+      "group": "attachment",
+      "grade": 3,
+      "price": 33100,
+      "cv": 34200,
+      "category": "barrel"
+    },
+    {
+      "id": "13020000489",
+      "name": "Mini-14增强枪管",
+      "group": "attachment",
+      "grade": 3,
+      "price": 31000,
+      "cv": 30100,
+      "category": "barrel"
+    },
+    {
+      "id": "13020000490",
+      "name": "AKM海狸枪管组合",
+      "group": "attachment",
+      "grade": 3,
+      "price": 37000,
+      "cv": 35900,
+      "category": "barrel"
+    },
+    {
+      "id": "13020000491",
+      "name": "AKM海狸长枪管组合",
+      "group": "attachment",
+      "grade": 3,
+      "price": 20300,
+      "cv": 18000,
+      "category": "barrel"
+    },
+    {
+      "id": "13020000492",
+      "name": "K416A8枪管组合",
+      "group": "attachment",
+      "grade": 4,
+      "price": 51700,
+      "cv": 47700,
+      "category": "barrel"
+    },
+    {
+      "id": "13020000493",
+      "name": "K416A8长枪管组合",
+      "group": "attachment",
+      "grade": 4,
+      "price": 123100,
+      "cv": 101300,
+      "category": "barrel"
+    },
+    {
+      "id": "13020000494",
+      "name": "M870扩容枪管",
+      "group": "attachment",
+      "grade": 2,
+      "price": 3600,
+      "cv": 4000,
+      "category": "barrel"
+    },
+    {
+      "id": "13020000498",
+      "name": "MP7蜂刺长枪管组合",
+      "group": "attachment",
+      "grade": 4,
+      "price": 97600,
+      "cv": 38500,
+      "category": "barrel"
+    },
+    {
+      "id": "13020000499",
+      "name": "MP7增强枪管组合",
+      "group": "attachment",
+      "grade": 3,
+      "price": 26000,
+      "cv": 37500,
+      "category": "barrel"
+    },
+    {
+      "id": "13030000115",
+      "name": "禁区一体枪托",
+      "group": "attachment",
+      "grade": 4,
+      "price": 36000,
+      "cv": 41200,
+      "category": "stock"
+    },
+    {
+      "id": "13030000124",
+      "name": "svd聚合物一体枪托",
+      "group": "attachment",
+      "grade": 4,
+      "price": 36800,
+      "cv": 37900,
+      "category": "stock"
+    },
+    {
+      "id": "13030000125",
+      "name": "VSS精英一体枪托",
+      "group": "attachment",
+      "grade": 4,
+      "price": 88800,
+      "cv": 87600,
+      "category": "stock"
+    },
+    {
+      "id": "13030000178",
+      "name": "共振二代一体枪托",
+      "group": "attachment",
+      "grade": 4,
+      "price": 71600,
+      "cv": 69900,
+      "category": "stock"
+    },
+    {
+      "id": "13040000006",
+      "name": "闪电导轨枪托",
+      "group": "attachment",
+      "grade": 3,
+      "price": 37500,
+      "cv": 35700,
+      "category": "stock"
+    },
+    {
+      "id": "13040000007",
+      "name": "影袭导轨枪托",
+      "group": "attachment",
+      "grade": 4,
+      "price": 98400,
+      "cv": 49200,
+      "category": "stock"
+    },
+    {
+      "id": "13040000009",
+      "name": "核心导轨枪托",
+      "group": "attachment",
+      "grade": 2,
+      "price": 14100,
+      "cv": 14300,
+      "category": "stock"
+    },
+    {
+      "id": "13040000091",
+      "name": "SG552枪托尾盖",
+      "group": "attachment",
+      "grade": 2,
+      "price": 3600,
+      "cv": 3600,
+      "category": "stock"
+    },
+    {
+      "id": "13040000092",
+      "name": "SMG45枪托尾盖",
+      "group": "attachment",
+      "grade": 2,
+      "price": 3700,
+      "cv": 3500,
+      "category": "stock"
+    },
+    {
+      "id": "13040000100",
+      "name": "G3枪托",
+      "group": "attachment",
+      "grade": 3,
+      "price": 15100,
+      "cv": 15500,
+      "category": "stock"
+    },
+    {
+      "id": "13040000104",
+      "name": "实用稳定枪托",
+      "group": "attachment",
+      "grade": 2,
+      "price": 3500,
+      "cv": 3400,
+      "category": "stock"
+    },
+    {
+      "id": "13040000105",
+      "name": "实用战术枪托",
+      "group": "attachment",
+      "grade": 2,
+      "price": 10500,
+      "cv": 10600,
+      "category": "stock"
+    },
+    {
+      "id": "13040000106",
+      "name": "实用轻型枪托",
+      "group": "attachment",
+      "grade": 2,
+      "price": 3500,
+      "cv": 3300,
+      "category": "stock"
+    },
+    {
+      "id": "13040000107",
+      "name": "枢机稳固枪托",
+      "group": "attachment",
+      "grade": 3,
+      "price": 24900,
+      "cv": 24000,
+      "category": "stock"
+    },
+    {
+      "id": "13040000108",
+      "name": "侵掠核心枪托",
+      "group": "attachment",
+      "grade": 3,
+      "price": 22400,
+      "cv": 21600,
+      "category": "stock"
+    },
+    {
+      "id": "13040000109",
+      "name": "精英轻型枪托",
+      "group": "attachment",
+      "grade": 3,
+      "price": 16200,
+      "cv": 16000,
+      "category": "stock"
+    },
+    {
+      "id": "13040000110",
+      "name": "UR特种战术枪托",
+      "group": "attachment",
+      "grade": 4,
+      "price": 51800,
+      "cv": 47900,
+      "category": "stock"
+    },
+    {
+      "id": "13040000111",
+      "name": "416-C伸缩枪托",
+      "group": "attachment",
+      "grade": 4,
+      "price": 50000,
+      "cv": 21800,
+      "category": "stock"
+    },
+    {
+      "id": "13040000112",
+      "name": "416轻型枪托",
+      "group": "attachment",
+      "grade": 3,
+      "price": 25000,
+      "cv": 24100,
+      "category": "stock"
+    },
+    {
+      "id": "13040000113",
+      "name": "416稳固枪托",
+      "group": "attachment",
+      "grade": 3,
+      "price": 24900,
+      "cv": 24100,
+      "category": "stock"
+    },
+    {
+      "id": "13040000114",
+      "name": "M16A4稳定枪托",
+      "group": "attachment",
+      "grade": 2,
+      "price": 21400,
+      "cv": 20000,
+      "category": "stock"
+    },
+    {
+      "id": "13040000116",
+      "name": "AK聚合物枪托",
+      "group": "attachment",
+      "grade": 2,
+      "price": 3500,
+      "cv": 3400,
+      "category": "stock"
+    },
+    {
+      "id": "13040000117",
+      "name": "AK折叠枪托",
+      "group": "attachment",
+      "grade": 2,
+      "price": 17000,
+      "cv": 16100,
+      "category": "stock"
+    },
+    {
+      "id": "13040000118",
+      "name": "PT1特种枪托",
+      "group": "attachment",
+      "grade": 4,
+      "price": 59000,
+      "cv": 48300,
+      "category": "stock"
+    },
+    {
+      "id": "13040000119",
+      "name": "AK骨架枪托",
+      "group": "attachment",
+      "grade": 2,
+      "price": 3500,
+      "cv": 3300,
+      "category": "stock"
+    },
+    {
+      "id": "13040000121",
+      "name": "ASh-12骨架枪托",
+      "group": "attachment",
+      "grade": 4,
+      "price": 100100,
+      "cv": 98200,
+      "category": "stock"
+    },
+    {
+      "id": "13040000122",
+      "name": "ASh-12狙击枪托",
+      "group": "attachment",
+      "grade": 4,
+      "price": 60700,
+      "cv": 72300,
+      "category": "stock"
+    },
+    {
+      "id": "13040000123",
+      "name": "Vector共振一体式枪托",
+      "group": "attachment",
+      "grade": 4,
+      "price": 67500,
+      "cv": 63400,
+      "category": "stock"
+    },
+    {
+      "id": "13040000127",
+      "name": "MP5尾盖",
+      "group": "attachment",
+      "grade": 2,
+      "price": 3700,
+      "cv": 3500,
+      "category": "stock"
+    },
+    {
+      "id": "13040000128",
+      "name": "G3伸缩枪托",
+      "group": "attachment",
+      "grade": 2,
+      "price": 3500,
+      "cv": 3400,
+      "category": "stock"
+    },
+    {
+      "id": "13040000129",
+      "name": "MP5K折叠枪托",
+      "group": "attachment",
+      "grade": 2,
+      "price": 20000,
+      "cv": 20300,
+      "category": "stock"
+    },
+    {
+      "id": "13040000130",
+      "name": "UZI枪托",
+      "group": "attachment",
+      "grade": 2,
+      "price": 4100,
+      "cv": 4400,
+      "category": "stock"
+    },
+    {
+      "id": "13040000132",
+      "name": "1014伸缩托（展开）",
+      "group": "attachment",
+      "grade": 3,
+      "price": 53400,
+      "cv": 51500,
+      "category": "stock"
+    },
+    {
+      "id": "13040000133",
+      "name": "1014伸缩托（折叠）",
+      "group": "attachment",
+      "grade": 3,
+      "price": 31800,
+      "cv": 32700,
+      "category": "stock"
+    },
+    {
+      "id": "13040000134",
+      "name": "1014固定枪托",
+      "group": "attachment",
+      "grade": 3,
+      "price": 19900,
+      "cv": 19700,
+      "category": "stock"
+    },
+    {
+      "id": "13040000135",
+      "name": "S12K撞火枪托",
+      "group": "attachment",
+      "grade": 3,
+      "price": 53500,
+      "cv": 48000,
+      "category": "stock"
+    },
+    {
+      "id": "13040000137",
+      "name": "M249精英骨架枪托",
+      "group": "attachment",
+      "grade": 4,
+      "price": 48000,
+      "cv": 15900,
+      "category": "stock"
+    },
+    {
+      "id": "13040000138",
+      "name": "M249尾盖",
+      "group": "attachment",
+      "grade": 2,
+      "price": 5900,
+      "cv": 5600,
+      "category": "stock"
+    },
+    {
+      "id": "13040000139",
+      "name": "PKM泽宁特枪托",
+      "group": "attachment",
+      "grade": 3,
+      "price": 37000,
+      "cv": 36000,
+      "category": "stock"
+    },
+    {
+      "id": "13040000167",
+      "name": "枢机先进战斗枪托",
+      "group": "attachment",
+      "grade": 3,
+      "price": 37000,
+      "cv": 36000,
+      "category": "stock"
+    },
+    {
+      "id": "13040000172",
+      "name": "AK枪托尾盖",
+      "group": "attachment",
+      "grade": 2,
+      "price": 1700,
+      "cv": 1700,
+      "category": "stock"
+    },
+    {
+      "id": "13040000173",
+      "name": "Vector枪托尾盖",
+      "group": "attachment",
+      "grade": 3,
+      "price": 7800,
+      "cv": 7700,
+      "category": "stock"
+    },
+    {
+      "id": "13040000176",
+      "name": "M14EBR枪托",
+      "group": "attachment",
+      "grade": 3,
+      "price": 44400,
+      "cv": 49000,
+      "category": "stock"
+    },
+    {
+      "id": "13040000178",
+      "name": ".357左轮逐风者枪托",
+      "group": "attachment",
+      "grade": 2,
+      "price": 10500,
+      "cv": 9900,
+      "category": "stock"
+    },
+    {
+      "id": "13040000179",
+      "name": "M4缓冲托芯",
+      "group": "attachment",
+      "grade": 2,
+      "price": 5600,
+      "cv": 5500,
+      "category": "stock"
+    },
+    {
+      "id": "13040000181",
+      "name": "PT3死士枪托",
+      "group": "attachment",
+      "grade": 4,
+      "price": 51800,
+      "cv": 42200,
+      "category": "stock"
+    },
+    {
+      "id": "13040000182",
+      "name": "AK19枪托",
+      "group": "attachment",
+      "grade": 3,
+      "price": 25800,
+      "cv": 16900,
+      "category": "stock"
+    },
+    {
+      "id": "13040000183",
+      "name": "MRGS镂空枪托",
+      "group": "attachment",
+      "grade": 4,
+      "price": 49900,
+      "cv": 42800,
+      "category": "stock"
+    },
+    {
+      "id": "13040000184",
+      "name": "影袭托芯枪托",
+      "group": "attachment",
+      "grade": 4,
+      "price": 51700,
+      "cv": 48700,
+      "category": "stock"
+    },
+    {
+      "id": "13040000185",
+      "name": "骨架狙击枪托",
+      "group": "attachment",
+      "grade": 3,
+      "price": 46800,
+      "cv": 42900,
+      "category": "stock"
+    },
+    {
+      "id": "13040000189",
+      "name": "G3稳定枪托",
+      "group": "attachment",
+      "grade": 2,
+      "price": 16400,
+      "cv": 16300,
+      "category": "stock"
+    },
+    {
+      "id": "13040000190",
+      "name": "MP5伸缩枪托",
+      "group": "attachment",
+      "grade": 2,
+      "price": 14100,
+      "cv": 13600,
+      "category": "stock"
+    },
+    {
+      "id": "13040000193",
+      "name": "SCAR-H枪托尾盖",
+      "group": "attachment",
+      "grade": 2,
+      "price": 5600,
+      "cv": 5500,
+      "category": "stock"
+    },
+    {
+      "id": "13040000194",
+      "name": "AS Val枪托尾盖",
+      "group": "attachment",
+      "grade": 3,
+      "price": 7800,
+      "cv": 7100,
+      "category": "stock"
+    },
+    {
+      "id": "13040000195",
+      "name": "SR-3M枪托尾盖",
+      "group": "attachment",
+      "grade": 2,
+      "price": 5600,
+      "cv": 5500,
+      "category": "stock"
+    },
+    {
+      "id": "13040000196",
+      "name": "MP7枪托尾盖",
+      "group": "attachment",
+      "grade": 3,
+      "price": 7800,
+      "cv": 7600,
+      "category": "stock"
+    },
+    {
+      "id": "13040000197",
+      "name": "UZI枪托尾盖",
+      "group": "attachment",
+      "grade": 2,
+      "price": 1700,
+      "cv": 1700,
+      "category": "stock"
+    },
+    {
+      "id": "13040000198",
+      "name": "PKM枪托尾盖",
+      "group": "attachment",
+      "grade": 2,
+      "price": 5600,
+      "cv": 5500,
+      "category": "stock"
+    },
+    {
+      "id": "13040000201",
+      "name": "725双管霰弹枪州长短枪托",
+      "group": "attachment",
+      "grade": 4,
+      "price": 34800,
+      "cv": 17600,
+      "category": "stock"
+    },
+    {
+      "id": "13040000202",
+      "name": "725双管霰弹枪守望者枪托",
+      "group": "attachment",
+      "grade": 4,
+      "price": 34700,
+      "cv": 17000,
+      "category": "stock"
+    },
+    {
+      "id": "13040000205",
+      "name": "杠杆式步枪骨架枪托",
+      "group": "attachment",
+      "grade": 4,
+      "price": 30000,
+      "cv": 24000,
+      "category": "stock"
+    },
+    {
+      "id": "13040000206",
+      "name": "杠杆式步枪稳固狙击枪托",
+      "group": "attachment",
+      "grade": 2,
+      "price": 18600,
+      "cv": 18600,
+      "category": "stock"
+    },
+    {
+      "id": "13040000207",
+      "name": "杠杆式步枪无托后握把",
+      "group": "attachment",
+      "grade": 2,
+      "price": 21800,
+      "cv": 20000,
+      "category": "stock"
+    },
+    {
+      "id": "13040000208",
+      "name": "杠杆式步枪运动枪托",
+      "group": "attachment",
+      "grade": 3,
+      "price": 21500,
+      "cv": 21200,
+      "category": "stock"
+    },
+    {
+      "id": "13040000209",
+      "name": "杠杆式步枪战锤战术枪托",
+      "group": "attachment",
+      "grade": 3,
+      "price": 20700,
+      "cv": 21000,
+      "category": "stock"
+    },
+    {
+      "id": "13040000219",
+      "name": "KC17先进战斗枪托",
+      "group": "attachment",
+      "grade": 4,
+      "price": 18000,
+      "cv": 29900,
+      "category": "stock"
+    },
+    {
+      "id": "13040000221",
+      "name": "MK47主宰者后托",
+      "group": "attachment",
+      "grade": 4,
+      "price": 94800,
+      "cv": 97900,
+      "category": "stock"
+    },
+    {
+      "id": "13040000224",
+      "name": "CT增强型后托",
+      "group": "attachment",
+      "grade": 4,
+      "price": 46500,
+      "cv": 47900,
+      "category": "stock"
+    },
+    {
+      "id": "13040000225",
+      "name": "QR高性能后托",
+      "group": "attachment",
+      "grade": 2,
+      "price": 60800,
+      "cv": 63800,
+      "category": "stock"
+    },
+    {
+      "id": "13040000233",
+      "name": "AMR-HT镂空枪托",
+      "group": "attachment",
+      "grade": 4,
+      "price": 27900,
+      "cv": 30800,
+      "category": "stock"
+    },
+    {
+      "id": "13040000234",
+      "name": "锚点导轨后托",
+      "group": "attachment",
+      "grade": 4,
+      "price": 17200,
+      "cv": 35900,
+      "category": "stock"
+    },
+    {
+      "id": "13040000235",
+      "name": "SVCH专用后托",
+      "group": "attachment",
+      "grade": 4,
+      "price": 21300,
+      "cv": 47100,
+      "category": "stock"
+    },
+    {
+      "id": "13040000247",
+      "name": "汤姆逊弧光轻质枪托",
+      "group": "attachment",
+      "grade": 4,
+      "price": 56511,
+      "cv": 55118,
+      "category": "secondaryStock"
+    },
+    {
+      "id": "13240000002",
+      "name": "P90枪托垫",
+      "group": "attachment",
+      "grade": 4,
+      "price": 50200,
+      "cv": 48000,
+      "category": "stock"
+    },
+    {
+      "id": "13240000005",
+      "name": "AUG枪托垫",
+      "group": "attachment",
+      "grade": 3,
+      "price": 87600,
+      "cv": 83200,
+      "category": "stock"
+    },
+    {
+      "id": "13240000006",
+      "name": "AK枪托缓冲垫",
+      "group": "attachment",
+      "grade": 2,
+      "price": 2200,
+      "cv": 2200,
+      "category": "stock"
+    },
+    {
+      "id": "13240000009",
+      "name": "RM277托垫",
+      "group": "attachment",
+      "grade": 4,
+      "price": 18000,
+      "cv": 29300,
+      "category": "stock"
+    },
+    {
+      "id": "13240000017",
+      "name": "MDR.308缓冲枪托",
+      "group": "attachment",
+      "grade": 4,
+      "price": 33553,
+      "cv": 32234,
+      "category": "stockPad"
+    },
+    {
+      "id": "13290000001",
+      "name": "通用托腮板",
+      "group": "attachment",
+      "grade": 3,
+      "price": 16100,
+      "cv": 16200,
+      "category": "stock"
+    },
+    {
+      "id": "13290000002",
+      "name": "M700托腮板",
+      "group": "attachment",
+      "grade": 4,
+      "price": 37300,
+      "cv": 12500,
+      "category": "stock"
+    },
+    {
+      "id": "13290000003",
+      "name": "QBZ托腮板",
+      "group": "attachment",
+      "grade": 3,
+      "price": 24100,
+      "cv": 23300,
+      "category": "stock"
+    },
+    {
+      "id": "13290000006",
+      "name": "RM277托腮板",
+      "group": "attachment",
+      "grade": 4,
+      "price": 13100,
+      "cv": 39400,
+      "category": "stock"
+    },
+    {
+      "id": "13290000014",
+      "name": "MDR.308托腮板",
+      "group": "attachment",
+      "grade": 4,
+      "price": 33366,
+      "cv": 32117,
+      "category": "cheekRest"
+    },
+    {
+      "id": "13120000030",
+      "name": "5.56*45 30发聚合物弹匣",
+      "group": "attachment",
+      "grade": 2,
+      "price": 6900,
+      "cv": 6300,
+      "category": "magazine"
+    },
+    {
+      "id": "13120000035",
+      "name": "Mini-14 20发弹匣",
+      "group": "attachment",
+      "grade": 2,
+      "price": 6500,
+      "cv": 6400,
+      "category": "magazine"
+    },
+    {
+      "id": "13120000036",
+      "name": "5.56*45 30发铝匣",
+      "group": "attachment",
+      "grade": 2,
+      "price": 3500,
+      "cv": 3100,
+      "category": "magazine"
+    },
+    {
+      "id": "13120000049",
+      "name": "M14 30发弹匣",
+      "group": "attachment",
+      "grade": 4,
+      "price": 34700,
+      "cv": 42400,
+      "category": "magazine"
+    },
+    {
+      "id": "13120000053",
+      "name": "M14 50发弹鼓",
+      "group": "attachment",
+      "grade": 3,
+      "price": 51500,
+      "cv": 175200,
+      "category": "magazine"
+    },
+    {
+      "id": "13120000054",
+      "name": "G3 50发弹鼓",
+      "group": "attachment",
+      "grade": 2,
+      "price": 21500,
+      "cv": 21100,
+      "category": "magazine"
+    },
+    {
+      "id": "13120000150",
+      "name": "SR25 20发弹匣",
+      "group": "attachment",
+      "grade": 4,
+      "price": 25000,
+      "cv": 27000,
+      "category": "magazine"
+    },
+    {
+      "id": "13120000173",
+      "name": "G3 30发弹匣",
+      "group": "attachment",
+      "grade": 3,
+      "price": 18500,
+      "cv": 18000,
+      "category": "magazine"
+    },
+    {
+      "id": "13120000174",
+      "name": "SCARH 50发弹鼓",
+      "group": "attachment",
+      "grade": 3,
+      "price": 37000,
+      "cv": 36000,
+      "category": "magazine"
+    },
+    {
+      "id": "13120000234",
+      "name": "M4扩容45发弹匣",
+      "group": "attachment",
+      "grade": 3,
+      "price": 24900,
+      "cv": 23800,
+      "category": "magazine"
+    },
+    {
+      "id": "13120000235",
+      "name": "M4弹鼓60发",
+      "group": "attachment",
+      "grade": 3,
+      "price": 37000,
+      "cv": 35700,
+      "category": "magazine"
+    },
+    {
+      "id": "13120000239",
+      "name": "AKM延长匣40发",
+      "group": "attachment",
+      "grade": 3,
+      "price": 31600,
+      "cv": 29600,
+      "category": "magazine"
+    },
+    {
+      "id": "13120000240",
+      "name": "AK762弹匣30发（木色）",
+      "group": "attachment",
+      "grade": 2,
+      "price": 7200,
+      "cv": 7100,
+      "category": "magazine"
+    },
+    {
+      "id": "13120000241",
+      "name": "AKM大弹鼓70发",
+      "group": "attachment",
+      "grade": 3,
+      "price": 37000,
+      "cv": 36200,
+      "category": "magazine"
+    },
+    {
+      "id": "13120000243",
+      "name": "AK545口径30发弹匣",
+      "group": "attachment",
+      "grade": 2,
+      "price": 3500,
+      "cv": 3400,
+      "category": "magazine"
+    },
+    {
+      "id": "13120000245",
+      "name": "AKS-74U延长弹匣45发",
+      "group": "attachment",
+      "grade": 3,
+      "price": 24900,
+      "cv": 24000,
+      "category": "magazine"
+    },
+    {
+      "id": "13120000246",
+      "name": "AK12聚合物30发弹匣",
+      "group": "attachment",
+      "grade": 2,
+      "price": 3500,
+      "cv": 3400,
+      "category": "magazine"
+    },
+    {
+      "id": "13120000247",
+      "name": "AKS-74U聚合物弹鼓75发",
+      "group": "attachment",
+      "grade": 3,
+      "price": 57300,
+      "cv": 34400,
+      "category": "magazine"
+    },
+    {
+      "id": "13120000249",
+      "name": "M14 20发弹匣",
+      "group": "attachment",
+      "grade": 3,
+      "price": 23300,
+      "cv": 22800,
+      "category": "magazine"
+    },
+    {
+      "id": "13120000250",
+      "name": "SCARH 30发弹匣",
+      "group": "attachment",
+      "grade": 3,
+      "price": 23000,
+      "cv": 48500,
+      "category": "magazine"
+    },
+    {
+      "id": "13120000253",
+      "name": "VSS30发弹匣",
+      "group": "attachment",
+      "grade": 3,
+      "price": 20400,
+      "cv": 20100,
+      "category": "magazine"
+    },
+    {
+      "id": "13120000254",
+      "name": "VSS 45发弹匣",
+      "group": "attachment",
+      "grade": 4,
+      "price": 83500,
+      "cv": 82500,
+      "category": "magazine"
+    },
+    {
+      "id": "13120000256",
+      "name": "aug60发",
+      "group": "attachment",
+      "grade": 3,
+      "price": 21600,
+      "cv": 30000,
+      "category": "magazine"
+    },
+    {
+      "id": "13120000258",
+      "name": "5.8新式60发弹鼓",
+      "group": "attachment",
+      "grade": 2,
+      "price": 44500,
+      "cv": 46800,
+      "category": "magazine"
+    },
+    {
+      "id": "13120000260",
+      "name": "ASh-12扩容30发弹匣",
+      "group": "attachment",
+      "grade": 4,
+      "price": 51700,
+      "cv": 49400,
+      "category": "magazine"
+    },
+    {
+      "id": "13120000262",
+      "name": "M7 30发6.8弹匣",
+      "group": "attachment",
+      "grade": 3,
+      "price": 23400,
+      "cv": 23500,
+      "category": "magazine"
+    },
+    {
+      "id": "13120000263",
+      "name": "M7 45发6.8弹鼓",
+      "group": "attachment",
+      "grade": 4,
+      "price": 51600,
+      "cv": 49300,
+      "category": "magazine"
+    },
+    {
+      "id": "13120000267",
+      "name": "Mini-14 30发弹匣",
+      "group": "attachment",
+      "grade": 3,
+      "price": 29900,
+      "cv": 39800,
+      "category": "magazine"
+    },
+    {
+      "id": "13120000271",
+      "name": "Vector扩容30发弹匣",
+      "group": "attachment",
+      "grade": 3,
+      "price": 15700,
+      "cv": 15400,
+      "category": "magazine"
+    },
+    {
+      "id": "13120000272",
+      "name": "Vector扩容40发弹匣",
+      "group": "attachment",
+      "grade": 4,
+      "price": 32100,
+      "cv": 30600,
+      "category": "magazine"
+    },
+    {
+      "id": "13120000273",
+      "name": "Vector扩容CMAG70发",
+      "group": "attachment",
+      "grade": 3,
+      "price": 21500,
+      "cv": 50400,
+      "category": "magazine"
+    },
+    {
+      "id": "13120000277",
+      "name": "MP5 50发弹鼓",
+      "group": "attachment",
+      "grade": 4,
+      "price": 44300,
+      "cv": 44000,
+      "category": "magazine"
+    },
+    {
+      "id": "13120000279",
+      "name": "UZI 35发弹匣",
+      "group": "attachment",
+      "grade": 2,
+      "price": 5200,
+      "cv": 5100,
+      "category": "magazine"
+    },
+    {
+      "id": "13120000280",
+      "name": "UZI 45发弹匣",
+      "group": "attachment",
+      "grade": 2,
+      "price": 14200,
+      "cv": 12900,
+      "category": "magazine"
+    },
+    {
+      "id": "13120000282",
+      "name": "野牛 64发弹筒",
+      "group": "attachment",
+      "grade": 2,
+      "price": 10200,
+      "cv": 9100,
+      "category": "magazine"
+    },
+    {
+      "id": "13120000286",
+      "name": "M700 10发弹匣",
+      "group": "attachment",
+      "grade": 3,
+      "price": 63700,
+      "cv": 14000,
+      "category": "magazine"
+    },
+    {
+      "id": "13120000289",
+      "name": "S12K扩容10发弹匣",
+      "group": "attachment",
+      "grade": 2,
+      "price": 5000,
+      "cv": 5400,
+      "category": "magazine"
+    },
+    {
+      "id": "13120000291",
+      "name": "S12K扩容24发弹鼓",
+      "group": "attachment",
+      "grade": 3,
+      "price": 54100,
+      "cv": 47800,
+      "category": "magazine"
+    },
+    {
+      "id": "13120000293",
+      "name": "G系手枪25发弹匣",
+      "group": "attachment",
+      "grade": 2,
+      "price": 5200,
+      "cv": 3500,
+      "category": "magazine"
+    },
+    {
+      "id": "13120000294",
+      "name": "G系手枪33发弹匣",
+      "group": "attachment",
+      "grade": 2,
+      "price": 13100,
+      "cv": 11700,
+      "category": "magazine"
+    },
+    {
+      "id": "13120000296",
+      "name": "沙鹰13发弹匣",
+      "group": "attachment",
+      "grade": 2,
+      "price": 4900,
+      "cv": 5100,
+      "category": "magazine"
+    },
+    {
+      "id": "13120000298",
+      "name": "93R 18发弹匣",
+      "group": "attachment",
+      "grade": 2,
+      "price": 3000,
+      "cv": 3300,
+      "category": "magazine"
+    },
+    {
+      "id": "13120000299",
+      "name": "93R 24发弹匣",
+      "group": "attachment",
+      "grade": 2,
+      "price": 6900,
+      "cv": 6900,
+      "category": "magazine"
+    },
+    {
+      "id": "13120000300",
+      "name": "SVD 20发弹匣",
+      "group": "attachment",
+      "grade": 3,
+      "price": 22500,
+      "cv": 21900,
+      "category": "magazine"
+    },
+    {
+      "id": "13120000301",
+      "name": "PKM扩容弹箱",
+      "group": "attachment",
+      "grade": 3,
+      "price": 24200,
+      "cv": 31300,
+      "category": "magazine"
+    },
+    {
+      "id": "13120000307",
+      "name": "勇士45发扩容弹匣",
+      "group": "attachment",
+      "grade": 4,
+      "price": 49600,
+      "cv": 20500,
+      "category": "magazine"
+    },
+    {
+      "id": "13120000313",
+      "name": "AKM30发聚合物弹匣",
+      "group": "attachment",
+      "grade": 2,
+      "price": 3500,
+      "cv": 3400,
+      "category": "magazine"
+    },
+    {
+      "id": "13120000314",
+      "name": "R93 15发弹匣",
+      "group": "attachment",
+      "grade": 4,
+      "price": 16600,
+      "cv": 17700,
+      "category": "magazine"
+    },
+    {
+      "id": "13120000315",
+      "name": "SG552 30发弹匣",
+      "group": "attachment",
+      "grade": 2,
+      "price": 3600,
+      "cv": 3500,
+      "category": "magazine"
+    },
+    {
+      "id": "13120000317",
+      "name": "SG552 45发扩容弹匣",
+      "group": "attachment",
+      "grade": 3,
+      "price": 39600,
+      "cv": 39500,
+      "category": "magazine"
+    },
+    {
+      "id": "13120000318",
+      "name": "SMG45 40发扩容弹匣",
+      "group": "attachment",
+      "grade": 3,
+      "price": 35400,
+      "cv": 35500,
+      "category": "magazine"
+    },
+    {
+      "id": "13120000319",
+      "name": "MP7 30发弹匣",
+      "group": "attachment",
+      "grade": 4,
+      "price": 42100,
+      "cv": 15300,
+      "category": "magazine"
+    },
+    {
+      "id": "13120000320",
+      "name": "MP7 40发弹匣",
+      "group": "attachment",
+      "grade": 4,
+      "price": 34800,
+      "cv": 33600,
+      "category": "magazine"
+    },
+    {
+      "id": "13120000321",
+      "name": "MP7 60发弹鼓",
+      "group": "attachment",
+      "grade": 4,
+      "price": 51500,
+      "cv": 49100,
+      "category": "magazine"
+    },
+    {
+      "id": "13120000327",
+      "name": "AKS74U 30发弹匣",
+      "group": "attachment",
+      "grade": 2,
+      "price": 3600,
+      "cv": 3400,
+      "category": "magazine"
+    },
+    {
+      "id": "13120000329",
+      "name": "5.8新式30发弹匣",
+      "group": "attachment",
+      "grade": 2,
+      "price": 7200,
+      "cv": 7100,
+      "category": "magazine"
+    },
+    {
+      "id": "13120000330",
+      "name": "PSG 20发扩容弹匣",
+      "group": "attachment",
+      "grade": 3,
+      "price": 22500,
+      "cv": 21800,
+      "category": "magazine"
+    },
+    {
+      "id": "13120000331",
+      "name": "SR25 30发扩容弹匣",
+      "group": "attachment",
+      "grade": 4,
+      "price": 51400,
+      "cv": 49300,
+      "category": "magazine"
+    },
+    {
+      "id": "13120000332",
+      "name": "M250 75发弹链",
+      "group": "attachment",
+      "grade": 2,
+      "price": 51500,
+      "cv": 49500,
+      "category": "magazine"
+    },
+    {
+      "id": "13120000333",
+      "name": "AR 60发扩容弹匣",
+      "group": "attachment",
+      "grade": 4,
+      "price": 51400,
+      "cv": 49200,
+      "category": "magazine"
+    },
+    {
+      "id": "13120000334",
+      "name": "M1911 11发扩容弹匣",
+      "group": "attachment",
+      "grade": 2,
+      "price": 6800,
+      "cv": 3400,
+      "category": "magazine"
+    },
+    {
+      "id": "13120000340",
+      "name": "霰弹快速装填器",
+      "group": "attachment",
+      "grade": 2,
+      "price": 5900,
+      "cv": 6700,
+      "category": "secondaryMagazine"
+    },
+    {
+      "id": "13120000341",
+      "name": "新式45发扩容弹匣",
+      "group": "attachment",
+      "grade": 4,
+      "price": 42100,
+      "cv": 40800,
+      "category": "magazine"
+    },
+    {
+      "id": "13120000342",
+      "name": "AR聚合物30发 弹匣",
+      "group": "attachment",
+      "grade": 2,
+      "price": 6800,
+      "cv": 6300,
+      "category": "magazine"
+    },
+    {
+      "id": "13120000343",
+      "name": "5.8新式45发 扩容弹匣",
+      "group": "attachment",
+      "grade": 3,
+      "price": 35300,
+      "cv": 35500,
+      "category": "magazine"
+    },
+    {
+      "id": "13120000345",
+      "name": "45发 K437扩容弹匣",
+      "group": "attachment",
+      "grade": 4,
+      "price": 111500,
+      "cv": 119100,
+      "category": "magazine"
+    },
+    {
+      "id": "13120000348",
+      "name": "K437 60发弹鼓",
+      "group": "attachment",
+      "grade": 4,
+      "price": 24800,
+      "cv": 34000,
+      "category": "magazine"
+    },
+    {
+      "id": "13120000359",
+      "name": "MK4730发弹匣",
+      "group": "attachment",
+      "grade": 3,
+      "price": 43800,
+      "cv": 28800,
+      "category": "magazine"
+    },
+    {
+      "id": "13120000361",
+      "name": "MK4 48发弹匣",
+      "group": "attachment",
+      "grade": 4,
+      "price": 25000,
+      "cv": 38100,
+      "category": "magazine"
+    },
+    {
+      "id": "13120000363",
+      "name": "FS-12短弹匣",
+      "group": "attachment",
+      "grade": 3,
+      "price": 10500,
+      "cv": 10400,
+      "category": "magazine"
+    },
+    {
+      "id": "13120000364",
+      "name": "FS-12加长弹匣",
+      "group": "attachment",
+      "grade": 3,
+      "price": 15600,
+      "cv": 15500,
+      "category": "magazine"
+    },
+    {
+      "id": "13120000365",
+      "name": "FS-12扩容弹鼓",
+      "group": "attachment",
+      "grade": 3,
+      "price": 49000,
+      "cv": 48600,
+      "category": "magazine"
+    },
+    {
+      "id": "13120000371",
+      "name": "M82扩容弹鼓",
+      "group": "attachment",
+      "grade": 3,
+      "price": 15700,
+      "cv": 29700,
+      "category": "magazine"
+    },
+    {
+      "id": "13120000372",
+      "name": "AUG45发扩容弹匣",
+      "group": "attachment",
+      "grade": 3,
+      "price": 37000,
+      "cv": 36000,
+      "category": "magazine"
+    },
+    {
+      "id": "13120000378",
+      "name": "SVCH扩容弹匣",
+      "group": "attachment",
+      "grade": 3,
+      "price": 189800,
+      "cv": 31600,
+      "category": "magazine"
+    },
+    {
+      "id": "13120000379",
+      "name": "SVCH凌风并联弹匣",
+      "group": "attachment",
+      "grade": 4,
+      "price": 51400,
+      "cv": 48800,
+      "category": "magazine"
+    },
+    {
+      "id": "13120000381",
+      "name": "HVK箭匣",
+      "group": "attachment",
+      "grade": 1,
+      "price": 78006,
+      "cv": 85094,
+      "category": "magazine"
+    },
+    {
+      "id": "13120000389",
+      "name": "汤姆逊加长弹匣",
+      "group": "attachment",
+      "grade": 3,
+      "price": 65311,
+      "cv": 70880,
+      "category": "magazine"
+    },
+    {
+      "id": "13120000392",
+      "name": "MDR.308扩容弹匣",
+      "group": "attachment",
+      "grade": 4,
+      "price": 35599,
+      "cv": 32134,
+      "category": "magazine"
+    },
+    {
+      "id": "13120000400",
+      "name": "M250磐石供弹弹舱",
+      "group": "attachment",
+      "grade": 4,
+      "price": 53261,
+      "cv": 58863,
+      "category": null
+    },
+    {
+      "id": "13020000594",
+      "name": "沙漠之鹰镂空竞赛套件",
+      "group": "attachment",
+      "grade": 4,
+      "price": 4500,
+      "cv": 6200,
+      "category": "barrel"
+    },
+    {
+      "id": "13020000595",
+      "name": "HVK格斗套件",
+      "group": "attachment",
+      "grade": 4,
+      "price": 74785,
+      "cv": 56784,
+      "category": "barrel"
+    },
+    {
+      "id": "13020000625",
+      "name": "PKM斗牛无托套件",
+      "group": "attachment",
+      "grade": 4,
+      "price": 74014,
+      "cv": 73466,
+      "category": "barrel"
+    },
+    {
+      "id": "13040000252",
+      "name": "SR25双发套件",
+      "group": "attachment",
+      "grade": 4,
+      "price": 42748,
+      "cv": 46072,
+      "category": "stock"
+    },
+    {
+      "id": "13050000178",
+      "name": "SR25精英护木",
+      "group": "attachment",
+      "grade": 3,
+      "price": 37300,
+      "cv": 39000,
+      "category": "handguard"
+    },
+    {
+      "id": "13050000180",
+      "name": "Mini-14聚合物枪托",
+      "group": "attachment",
+      "grade": 2,
+      "price": 19900,
+      "cv": 18300,
+      "category": "handguard"
+    },
+    {
+      "id": "13050000181",
+      "name": "Mini-14聚合物一体枪托",
+      "group": "attachment",
+      "grade": 2,
+      "price": 20300,
+      "cv": 18200,
+      "category": "handguard"
+    },
+    {
+      "id": "13050000182",
+      "name": "Mini-14先进枪身系统",
+      "group": "attachment",
+      "grade": 3,
+      "price": 30500,
+      "cv": 33700,
+      "category": "handguard"
+    },
+    {
+      "id": "13050000183",
+      "name": "M14先进枪身系统",
+      "group": "attachment",
+      "grade": 3,
+      "price": 121300,
+      "cv": 109200,
+      "category": "handguard"
+    },
+    {
+      "id": "13050000186",
+      "name": "M249导轨护木",
+      "group": "attachment",
+      "grade": 3,
+      "price": 19200,
+      "cv": 26600,
+      "category": "handguard"
+    },
+    {
+      "id": "13050000188",
+      "name": "M1014导轨护木",
+      "group": "attachment",
+      "grade": 2,
+      "price": 6300,
+      "cv": 6300,
+      "category": "handguard"
+    },
+    {
+      "id": "13050000191",
+      "name": "M870导轨护木",
+      "group": "attachment",
+      "grade": 1,
+      "price": 1300,
+      "cv": 1400,
+      "category": "handguard"
+    },
+    {
+      "id": "13050000233",
+      "name": "M14聚合物一体枪托",
+      "group": "attachment",
+      "grade": 3,
+      "price": 17900,
+      "cv": 30800,
+      "category": "handguard"
+    },
+    {
+      "id": "13050000234",
+      "name": "M14导轨一体枪托",
+      "group": "attachment",
+      "grade": 3,
+      "price": 38800,
+      "cv": 52700,
+      "category": "handguard"
+    },
+    {
+      "id": "13050000249",
+      "name": "svd聚合物护木",
+      "group": "attachment",
+      "grade": 3,
+      "price": 25200,
+      "cv": 25300,
+      "category": "handguard"
+    },
+    {
+      "id": "13050000250",
+      "name": "SVD导轨护木",
+      "group": "attachment",
+      "grade": 3,
+      "price": 19200,
+      "cv": 34300,
+      "category": "handguard"
+    },
+    {
+      "id": "13050000254",
+      "name": "SKS先进护木",
+      "group": "attachment",
+      "grade": 4,
+      "price": 54500,
+      "cv": 64500,
+      "category": "handguard"
+    },
+    {
+      "id": "13050000280",
+      "name": "UZI性能护木",
+      "group": "attachment",
+      "grade": 3,
+      "price": 44000,
+      "cv": 16000,
+      "category": "handguard"
+    },
+    {
+      "id": "13050000281",
+      "name": "UZI导轨护木",
+      "group": "attachment",
+      "grade": 2,
+      "price": 16100,
+      "cv": 18500,
+      "category": "handguard"
+    },
+    {
+      "id": "13050000285",
+      "name": "野牛碳纤维护木",
+      "group": "attachment",
+      "grade": 2,
+      "price": 10400,
+      "cv": 11700,
+      "category": "handguard"
+    },
+    {
+      "id": "13050000306",
+      "name": "M700黑色一体枪托",
+      "group": "attachment",
+      "grade": 3,
+      "price": 24100,
+      "cv": 24000,
+      "category": "handguard"
+    },
+    {
+      "id": "13050000307",
+      "name": "M700稳定一体枪托",
+      "group": "attachment",
+      "grade": 3,
+      "price": 40500,
+      "cv": 23800,
+      "category": "handguard"
+    },
+    {
+      "id": "13050000308",
+      "name": "M700先进枪身系统",
+      "group": "attachment",
+      "grade": 3,
+      "price": 38800,
+      "cv": 20000,
+      "category": "handguard"
+    },
+    {
+      "id": "13050000325",
+      "name": "M249脚架护木",
+      "group": "attachment",
+      "grade": 4,
+      "price": 16900,
+      "cv": 16400,
+      "category": "handguard"
+    },
+    {
+      "id": "13050000328",
+      "name": "AKS74U导轨下护木",
+      "group": "attachment",
+      "grade": 3,
+      "price": 5600,
+      "cv": 7100,
+      "category": "handguard"
+    },
+    {
+      "id": "13050000334",
+      "name": "M700军规护木",
+      "group": "attachment",
+      "grade": 3,
+      "price": 21900,
+      "cv": 23300,
+      "category": "handguard"
+    },
+    {
+      "id": "13050000338",
+      "name": "M249军规导轨护木",
+      "group": "attachment",
+      "grade": 3,
+      "price": 115900,
+      "cv": 33500,
+      "category": "handguard"
+    },
+    {
+      "id": "13050000370",
+      "name": "SR-25主宰者护木",
+      "group": "attachment",
+      "grade": 4,
+      "price": 26700,
+      "cv": 33600,
+      "category": "handguard"
+    },
+    {
+      "id": "13050000381",
+      "name": "FS-12人体工学护木",
+      "group": "attachment",
+      "grade": 3,
+      "price": 13000,
+      "cv": 12700,
+      "category": "handguard"
+    },
+    {
+      "id": "13050000402",
+      "name": "SVCH短护木",
+      "group": "attachment",
+      "grade": 3,
+      "price": 34500,
+      "cv": 33700,
+      "category": "handguard"
+    },
+    {
+      "id": "13050000403",
+      "name": "SVCH一体式护木",
+      "group": "attachment",
+      "grade": 4,
+      "price": 47800,
+      "cv": 50200,
+      "category": "handguard"
+    },
+    {
+      "id": "13050000410",
+      "name": "汤姆逊先进枪身系统",
+      "group": "attachment",
+      "grade": 4,
+      "price": 101892,
+      "cv": 97318,
+      "category": "handguardKit"
+    },
+    {
+      "id": "13050000423",
+      "name": "汤姆逊拓展型护木",
+      "group": "attachment",
+      "grade": 3,
+      "price": 41499,
+      "cv": 39772,
+      "category": "handguard"
+    },
+    {
+      "id": "13050000425",
+      "name": "HVK旋风枪身系统",
+      "group": "attachment",
+      "grade": 4,
+      "price": 295225,
+      "cv": 264580,
+      "category": "handguardKit"
+    },
+    {
+      "id": "13110000082",
+      "name": "M157火控光学系统",
+      "group": "attachment",
+      "grade": 4,
+      "price": 57800,
+      "cv": 55200,
+      "category": "scope"
+    },
+    {
+      "id": "13200000006",
+      "name": "AWM穹顶套件",
+      "group": "attachment",
+      "grade": 4,
+      "price": 47600,
+      "cv": 43500,
+      "category": "handguard"
+    },
+    {
+      "id": "13220000001",
+      "name": "95长弓平台套件",
+      "group": "attachment",
+      "grade": 4,
+      "price": 13100,
+      "cv": 18000,
+      "category": "handguard"
+    },
+    {
+      "id": "13320000001",
+      "name": "游侠护木片",
+      "group": "attachment",
+      "grade": 2,
+      "price": 5600,
+      "cv": 5500,
+      "category": "functional"
+    },
+    {
+      "id": "13320000005",
+      "name": "KC猎犬护木片",
+      "group": "attachment",
+      "grade": 2,
+      "price": 5600,
+      "cv": 5500,
+      "category": "functional"
+    },
+    {
+      "id": "13320000010",
+      "name": "DD蟒蛇护木片",
+      "group": "attachment",
+      "grade": 2,
+      "price": 5600,
+      "cv": 5400,
+      "category": "functional"
+    },
+    {
+      "id": "13320000015",
+      "name": "狂蜂护木片",
+      "group": "attachment",
+      "grade": 2,
+      "price": 5600,
+      "cv": 5500,
+      "category": "functional"
+    },
+    {
+      "id": "13320000020",
+      "name": "组合式护木片",
+      "group": "attachment",
+      "grade": 2,
+      "price": 5600,
+      "cv": 5500,
+      "category": "functional"
+    },
+    {
+      "id": "13400000002",
+      "name": "AKS74U导轨上护木",
+      "group": "attachment",
+      "grade": 3,
+      "price": 16900,
+      "cv": 18100,
+      "category": "handguard"
+    },
+    {
+      "id": "13420000005",
+      "name": "SVCH爆发枪机",
+      "group": "attachment",
+      "grade": 4,
+      "price": 68200,
+      "cv": 82900,
+      "category": "functional"
+    },
+    {
+      "id": "13110000040",
+      "name": "全息瞄准镜",
+      "group": "attachment",
+      "grade": 2,
+      "price": 5100,
+      "cv": 5200,
+      "category": "scope"
+    },
+    {
+      "id": "13110000042",
+      "name": "俄式准直二倍瞄准镜",
+      "group": "attachment",
+      "grade": 2,
+      "price": 14200,
+      "cv": 14300,
+      "category": "scope"
+    },
+    {
+      "id": "13110000043",
+      "name": "全景红点瞄准镜",
+      "group": "attachment",
+      "grade": 3,
+      "price": 29200,
+      "cv": 29100,
+      "category": "scope"
+    },
+    {
+      "id": "13110000044",
+      "name": "XRO快速反应瞄准镜",
+      "group": "attachment",
+      "grade": 3,
+      "price": 13300,
+      "cv": 12800,
+      "category": "scope"
+    },
+    {
+      "id": "13110000046",
+      "name": "反射式瞄准镜",
+      "group": "attachment",
+      "grade": 2,
+      "price": 5600,
+      "cv": 5400,
+      "category": "scope"
+    },
+    {
+      "id": "13110000049",
+      "name": "PSO战斗2.5倍瞄准镜",
+      "group": "attachment",
+      "grade": 3,
+      "price": 37200,
+      "cv": 22600,
+      "category": "scope"
+    },
+    {
+      "id": "13110000051",
+      "name": "HAMR组合瞄准镜",
+      "group": "attachment",
+      "grade": 4,
+      "price": 38900,
+      "cv": 37900,
+      "category": "scope"
+    },
+    {
+      "id": "13110000052",
+      "name": "侦察1.5/5可调瞄准镜",
+      "group": "attachment",
+      "grade": 4,
+      "price": 45000,
+      "cv": 43100,
+      "category": "scope"
+    },
+    {
+      "id": "13110000053",
+      "name": "XCOG突击3.5倍瞄准镜",
+      "group": "attachment",
+      "grade": 3,
+      "price": 14800,
+      "cv": 69800,
+      "category": "scope"
+    },
+    {
+      "id": "13110000056",
+      "name": "光学狙击8倍瞄准镜",
+      "group": "attachment",
+      "grade": 4,
+      "price": 35600,
+      "cv": 37400,
+      "category": "scope"
+    },
+    {
+      "id": "13110000057",
+      "name": "3/7可调倍率狙击镜",
+      "group": "attachment",
+      "grade": 4,
+      "price": 68900,
+      "cv": 61400,
+      "category": "scope"
+    },
+    {
+      "id": "13110000061",
+      "name": "okp-7反射瞄准镜",
+      "group": "attachment",
+      "grade": 3,
+      "price": 7100,
+      "cv": 6800,
+      "category": "scope"
+    },
+    {
+      "id": "13110000062",
+      "name": "微型红点瞄准镜",
+      "group": "attachment",
+      "grade": 3,
+      "price": 13300,
+      "cv": 12800,
+      "category": "scope"
+    },
+    {
+      "id": "13110000063",
+      "name": "战斗红点瞄准镜",
+      "group": "attachment",
+      "grade": 3,
+      "price": 13300,
+      "cv": 12900,
+      "category": "scope"
+    },
+    {
+      "id": "13110000064",
+      "name": "Cobra准直式瞄准镜",
+      "group": "attachment",
+      "grade": 3,
+      "price": 16400,
+      "cv": 17500,
+      "category": "scope"
+    },
+    {
+      "id": "13110000065",
+      "name": "全息二型瞄准镜",
+      "group": "attachment",
+      "grade": 2,
+      "price": 5600,
+      "cv": 5200,
+      "category": "scope"
+    },
+    {
+      "id": "13110000066",
+      "name": "先进热融合全息瞄准镜",
+      "group": "attachment",
+      "grade": 6,
+      "price": 51400,
+      "cv": 53800,
+      "category": "scope"
+    },
+    {
+      "id": "13110000067",
+      "name": "先进白热成像战斗瞄准镜",
+      "group": "attachment",
+      "grade": 6,
+      "price": 128300,
+      "cv": 137600,
+      "category": "scope"
+    },
+    {
+      "id": "13110000068",
+      "name": "八倍先进热成像狙击镜",
+      "group": "attachment",
+      "grade": 6,
+      "price": 208600,
+      "cv": 206700,
+      "category": "scope"
+    },
+    {
+      "id": "13110000069",
+      "name": "LPVO多倍率战斗瞄具",
+      "group": "attachment",
+      "grade": 4,
+      "price": 45000,
+      "cv": 36500,
+      "category": "scope"
+    },
+    {
+      "id": "13110000070",
+      "name": "6/12神射手变倍狙击镜",
+      "group": "attachment",
+      "grade": 4,
+      "price": 35600,
+      "cv": 40100,
+      "category": "scope"
+    },
+    {
+      "id": "13110000072",
+      "name": "1p-29俄制3倍瞄准镜",
+      "group": "attachment",
+      "grade": 4,
+      "price": 38900,
+      "cv": 26300,
+      "category": "scope"
+    },
+    {
+      "id": "13110000073",
+      "name": "视点3倍瞄准镜",
+      "group": "attachment",
+      "grade": 4,
+      "price": 60400,
+      "cv": 53200,
+      "category": "scope"
+    },
+    {
+      "id": "13110000076",
+      "name": "侧置全景红点瞄准镜",
+      "group": "attachment",
+      "grade": 4,
+      "price": 14400,
+      "cv": 22200,
+      "category": "scope"
+    },
+    {
+      "id": "13110000077",
+      "name": "侧置XRO快速反应瞄准镜",
+      "group": "attachment",
+      "grade": 4,
+      "price": 23300,
+      "cv": 15500,
+      "category": "scope"
+    },
+    {
+      "id": "13110000078",
+      "name": "侧置微型红点瞄准镜",
+      "group": "attachment",
+      "grade": 4,
+      "price": 39900,
+      "cv": 15300,
+      "category": "scope"
+    },
+    {
+      "id": "13110000079",
+      "name": "侧置战斗红点瞄准镜",
+      "group": "attachment",
+      "grade": 4,
+      "price": 37200,
+      "cv": 15600,
+      "category": "scope"
+    },
+    {
+      "id": "13110000081",
+      "name": "PSO狙击8倍瞄准镜",
+      "group": "attachment",
+      "grade": 2,
+      "price": 11900,
+      "cv": 12200,
+      "category": "scope"
+    },
+    {
+      "id": "13110000085",
+      "name": "AP5000反射式瞄准镜",
+      "group": "attachment",
+      "grade": 2,
+      "price": 5600,
+      "cv": 5500,
+      "category": "scope"
+    },
+    {
+      "id": "13110000087",
+      "name": "Osight微型瞄准镜",
+      "group": "attachment",
+      "grade": 3,
+      "price": 26200,
+      "cv": 26600,
+      "category": "scope"
+    },
+    {
+      "id": "13110000088",
+      "name": "侧置Osight微型瞄准镜",
+      "group": "attachment",
+      "grade": 4,
+      "price": 59200,
+      "cv": 22200,
+      "category": "scope"
+    },
+    {
+      "id": "13110000089",
+      "name": "ACOG精准六倍镜",
+      "group": "attachment",
+      "grade": 3,
+      "price": 12800,
+      "cv": 45400,
+      "category": "scope"
+    },
+    {
+      "id": "13110000090",
+      "name": "M3狙击镜",
+      "group": "attachment",
+      "grade": 3,
+      "price": 46400,
+      "cv": 39200,
+      "category": "scope"
+    },
+    {
+      "id": "13110000091",
+      "name": "灵眼3/7测距狙击瞄准镜",
+      "group": "attachment",
+      "grade": 4,
+      "price": 69600,
+      "cv": 73900,
+      "category": "scope"
+    },
+    {
+      "id": "13110000092",
+      "name": "灵眼6/12测距狙击瞄准镜",
+      "group": "attachment",
+      "grade": 4,
+      "price": 81900,
+      "cv": 99800,
+      "category": "scope"
+    },
+    {
+      "id": "13110000093",
+      "name": "棱镜通用二倍光学瞄具",
+      "group": "attachment",
+      "grade": 4,
+      "price": 65400,
+      "cv": 47400,
+      "category": "scope"
+    },
+    {
+      "id": "13110000095",
+      "name": "复合弓智能倍镜",
+      "group": "attachment",
+      "grade": 4,
+      "price": 23100,
+      "cv": 31700,
+      "category": "scope"
+    },
+    {
+      "id": "13110000096",
+      "name": "杠杆式步枪守望者狙击镜",
+      "group": "attachment",
+      "grade": 2,
+      "price": 11600,
+      "cv": 10100,
+      "category": "scope"
+    },
+    {
+      "id": "13110000098",
+      "name": "UHX全息瞄准镜",
+      "group": "attachment",
+      "grade": 4,
+      "price": 23100,
+      "cv": 12300,
+      "category": "scope"
+    },
+    {
+      "id": "13110000099",
+      "name": "1p33 2/4倍望远镜",
+      "group": "attachment",
+      "grade": 4,
+      "price": 63800,
+      "cv": 59500,
+      "category": "scope"
+    },
+    {
+      "id": "13110000102",
+      "name": "VMX无框瞄具",
+      "group": "attachment",
+      "grade": 4,
+      "price": 14400,
+      "cv": 50500,
+      "category": "scope"
+    },
+    {
+      "id": "13110000104",
+      "name": "复合弓无框瞄具",
+      "group": "attachment",
+      "grade": 4,
+      "price": 14475,
+      "cv": 14500,
+      "category": "scope"
+    },
+    {
+      "id": "13110000105",
+      "name": "APX组合瞄具",
+      "group": "attachment",
+      "grade": 4,
+      "price": 37216,
+      "cv": 35699,
+      "category": "optic"
+    },
+    {
+      "id": "13210000012",
+      "name": "微型瞄具增高架",
+      "group": "attachment",
+      "grade": 3,
+      "price": 24600,
+      "cv": 22200,
+      "category": "scope"
+    },
+    {
+      "id": "13210000013",
+      "name": "多用途战术增高架",
+      "group": "attachment",
+      "grade": 3,
+      "price": 25200,
+      "cv": 22200,
+      "category": "scope"
+    },
+    {
+      "id": "13210000014",
+      "name": "MEO微型瞄具增高架",
+      "group": "attachment",
+      "grade": 4,
+      "price": 8400,
+      "cv": 9900,
+      "category": "scope"
+    },
+    {
+      "id": "13140000021",
+      "name": "实用垂直握把",
+      "group": "attachment",
+      "grade": 2,
+      "price": 3500,
+      "cv": 3400,
+      "category": "foregrip"
+    },
+    {
+      "id": "13140000022",
+      "name": "相位战斗前握把",
+      "group": "attachment",
+      "grade": 4,
+      "price": 44500,
+      "cv": 45300,
+      "category": "foregrip"
+    },
+    {
+      "id": "13140000023",
+      "name": "迷你阻手器",
+      "group": "attachment",
+      "grade": 2,
+      "price": 3500,
+      "cv": 3400,
+      "category": "foregrip"
+    },
+    {
+      "id": "13140000024",
+      "name": "竞赛阻手器",
+      "group": "attachment",
+      "grade": 4,
+      "price": 25000,
+      "cv": 24000,
+      "category": "foregrip"
+    },
+    {
+      "id": "13140000025",
+      "name": "VFG骑士前握把",
+      "group": "attachment",
+      "grade": 3,
+      "price": 11800,
+      "cv": 12000,
+      "category": "foregrip"
+    },
+    {
+      "id": "13140000026",
+      "name": "斜角阻手器",
+      "group": "attachment",
+      "grade": 4,
+      "price": 24800,
+      "cv": 24000,
+      "category": "foregrip"
+    },
+    {
+      "id": "13140000027",
+      "name": "战术三角握把",
+      "group": "attachment",
+      "grade": 4,
+      "price": 25000,
+      "cv": 23800,
+      "category": "foregrip"
+    },
+    {
+      "id": "13140000028",
+      "name": "ZFSG战术握把",
+      "group": "attachment",
+      "grade": 2,
+      "price": 3500,
+      "cv": 3500,
+      "category": "foregrip"
+    },
+    {
+      "id": "13140000029",
+      "name": "RK-0前握把",
+      "group": "attachment",
+      "grade": 4,
+      "price": 37300,
+      "cv": 29900,
+      "category": "foregrip"
+    },
+    {
+      "id": "13140000030",
+      "name": "密令斜角握把",
+      "group": "attachment",
+      "grade": 4,
+      "price": 50000,
+      "cv": 47500,
+      "category": "foregrip"
+    },
+    {
+      "id": "13140000032",
+      "name": "战术垂直握把",
+      "group": "attachment",
+      "grade": 4,
+      "price": 24900,
+      "cv": 23900,
+      "category": "foregrip"
+    },
+    {
+      "id": "13140000033",
+      "name": "幻影垂直握把",
+      "group": "attachment",
+      "grade": 4,
+      "price": 51500,
+      "cv": 49200,
+      "category": "foregrip"
+    },
+    {
+      "id": "13140000034",
+      "name": "共振人体工程握把",
+      "group": "attachment",
+      "grade": 4,
+      "price": 51800,
+      "cv": 50200,
+      "category": "foregrip"
+    },
+    {
+      "id": "13140000035",
+      "name": "X25U斜侧战斗握把",
+      "group": "attachment",
+      "grade": 4,
+      "price": 31800,
+      "cv": 33300,
+      "category": "foregrip"
+    },
+    {
+      "id": "13140000036",
+      "name": "K1精英斜角握把",
+      "group": "attachment",
+      "grade": 4,
+      "price": 27900,
+      "cv": 26500,
+      "category": "foregrip"
+    },
+    {
+      "id": "13140000037",
+      "name": "折叠握把",
+      "group": "attachment",
+      "grade": 3,
+      "price": 10800,
+      "cv": 10400,
+      "category": "foregrip"
+    },
+    {
+      "id": "13140000038",
+      "name": "伸缩脚架握把",
+      "group": "attachment",
+      "grade": 4,
+      "price": 16300,
+      "cv": 18100,
+      "category": "foregrip"
+    },
+    {
+      "id": "13140000039",
+      "name": "共振二代前握把",
+      "group": "attachment",
+      "grade": 4,
+      "price": 51800,
+      "cv": 49100,
+      "category": "foregrip"
+    },
+    {
+      "id": "13140000040",
+      "name": "CR棱镜阻手器",
+      "group": "attachment",
+      "grade": 4,
+      "price": 25100,
+      "cv": 24200,
+      "category": "foregrip"
+    },
+    {
+      "id": "13140000041",
+      "name": "破晓垂直手电握把",
+      "group": "attachment",
+      "grade": 4,
+      "price": 13300,
+      "cv": 13500,
+      "category": "foregrip"
+    },
+    {
+      "id": "13140000042",
+      "name": "黎明三角手电握把",
+      "group": "attachment",
+      "grade": 4,
+      "price": 28400,
+      "cv": 29400,
+      "category": "foregrip"
+    },
+    {
+      "id": "13140000043",
+      "name": "EC通用前阻手",
+      "group": "attachment",
+      "grade": 4,
+      "price": 51400,
+      "cv": 49100,
+      "category": "foregrip"
+    },
+    {
+      "id": "13140000044",
+      "name": "共振三代握把",
+      "group": "attachment",
+      "grade": 4,
+      "price": 51400,
+      "cv": 49300,
+      "category": "foregrip"
+    },
+    {
+      "id": "13030000060",
+      "name": "左轮狙击后握",
+      "group": "attachment",
+      "grade": 2,
+      "price": 4400,
+      "cv": 5000,
+      "category": "rearGrip"
+    },
+    {
+      "id": "13030000106",
+      "name": "G3后握把",
+      "group": "attachment",
+      "grade": 4,
+      "price": 13300,
+      "cv": 21800,
+      "category": "rearGrip"
+    },
+    {
+      "id": "13030000109",
+      "name": "416实用后握把",
+      "group": "attachment",
+      "grade": 2,
+      "price": 3500,
+      "cv": 3400,
+      "category": "rearGrip"
+    },
+    {
+      "id": "13030000110",
+      "name": "M7稳定后握把",
+      "group": "attachment",
+      "grade": 2,
+      "price": 3500,
+      "cv": 3400,
+      "category": "rearGrip"
+    },
+    {
+      "id": "13030000111",
+      "name": "幻影后握把",
+      "group": "attachment",
+      "grade": 4,
+      "price": 119100,
+      "cv": 110200,
+      "category": "rearGrip"
+    },
+    {
+      "id": "13030000112",
+      "name": "侵袭后握把",
+      "group": "attachment",
+      "grade": 4,
+      "price": 26000,
+      "cv": 24400,
+      "category": "rearGrip"
+    },
+    {
+      "id": "13030000113",
+      "name": "飓风D-1后握把",
+      "group": "attachment",
+      "grade": 3,
+      "price": 14200,
+      "cv": 13400,
+      "category": "rearGrip"
+    },
+    {
+      "id": "13030000114",
+      "name": "射手D-2后握把",
+      "group": "attachment",
+      "grade": 3,
+      "price": 58500,
+      "cv": 11600,
+      "category": "rearGrip"
+    },
+    {
+      "id": "13030000117",
+      "name": "实用AK后握把",
+      "group": "attachment",
+      "grade": 3,
+      "price": 16500,
+      "cv": 15800,
+      "category": "rearGrip"
+    },
+    {
+      "id": "13030000121",
+      "name": "射手AK后握把",
+      "group": "attachment",
+      "grade": 3,
+      "price": 25000,
+      "cv": 16600,
+      "category": "rearGrip"
+    },
+    {
+      "id": "13030000122",
+      "name": "稳定AK后握把",
+      "group": "attachment",
+      "grade": 3,
+      "price": 17400,
+      "cv": 16900,
+      "category": "rearGrip"
+    },
+    {
+      "id": "13030000127",
+      "name": "XK防滑纹后握",
+      "group": "attachment",
+      "grade": 2,
+      "price": 27300,
+      "cv": 11700,
+      "category": "rearGrip"
+    },
+    {
+      "id": "13030000128",
+      "name": "XK橡胶套后握",
+      "group": "attachment",
+      "grade": 2,
+      "price": 12800,
+      "cv": 11400,
+      "category": "rearGrip"
+    },
+    {
+      "id": "13030000129",
+      "name": "XK竞技后握",
+      "group": "attachment",
+      "grade": 3,
+      "price": 27300,
+      "cv": 25000,
+      "category": "rearGrip"
+    },
+    {
+      "id": "13030000130",
+      "name": "沙鹰竞技后握",
+      "group": "attachment",
+      "grade": 2,
+      "price": 7400,
+      "cv": 7700,
+      "category": "rearGrip"
+    },
+    {
+      "id": "13030000131",
+      "name": "M9黑色均衡后握",
+      "group": "attachment",
+      "grade": 2,
+      "price": 5100,
+      "cv": 5800,
+      "category": "rearGrip"
+    },
+    {
+      "id": "13030000132",
+      "name": "M9木色稳定后握",
+      "group": "attachment",
+      "grade": 2,
+      "price": 6700,
+      "cv": 6200,
+      "category": "rearGrip"
+    },
+    {
+      "id": "13030000133",
+      "name": "M9肉色操控后握",
+      "group": "attachment",
+      "grade": 2,
+      "price": 5100,
+      "cv": 5800,
+      "category": "rearGrip"
+    },
+    {
+      "id": "13030000164",
+      "name": "MP7平衡后握把",
+      "group": "attachment",
+      "grade": 4,
+      "price": 51500,
+      "cv": 49100,
+      "category": "rearGrip"
+    },
+    {
+      "id": "13030000165",
+      "name": "MP7稳固后握把",
+      "group": "attachment",
+      "grade": 4,
+      "price": 31900,
+      "cv": 38500,
+      "category": "rearGrip"
+    },
+    {
+      "id": "13030000166",
+      "name": "AR重塔握把",
+      "group": "attachment",
+      "grade": 4,
+      "price": 43300,
+      "cv": 33000,
+      "category": "rearGrip"
+    },
+    {
+      "id": "13030000167",
+      "name": "AK重塔握把",
+      "group": "attachment",
+      "grade": 4,
+      "price": 31100,
+      "cv": 42800,
+      "category": "rearGrip"
+    },
+    {
+      "id": "13030000168",
+      "name": "AK镂空握把",
+      "group": "attachment",
+      "grade": 4,
+      "price": 62400,
+      "cv": 66000,
+      "category": "rearGrip"
+    },
+    {
+      "id": "13030000169",
+      "name": "RK3后握把",
+      "group": "attachment",
+      "grade": 4,
+      "price": 24900,
+      "cv": 23900,
+      "category": "rearGrip"
+    },
+    {
+      "id": "13030000170",
+      "name": "天蝎座后握把",
+      "group": "attachment",
+      "grade": 4,
+      "price": 57000,
+      "cv": 62900,
+      "category": "rearGrip"
+    },
+    {
+      "id": "13030000171",
+      "name": "PSG-1后握把",
+      "group": "attachment",
+      "grade": 3,
+      "price": 21400,
+      "cv": 16900,
+      "category": "rearGrip"
+    },
+    {
+      "id": "13030000172",
+      "name": "G3镂空握把",
+      "group": "attachment",
+      "grade": 4,
+      "price": 47100,
+      "cv": 20700,
+      "category": "rearGrip"
+    },
+    {
+      "id": "13030000174",
+      "name": ".357左轮逐风者后握把",
+      "group": "attachment",
+      "grade": 2,
+      "price": 21500,
+      "cv": 17000,
+      "category": "rearGrip"
+    },
+    {
+      "id": "13030000180",
+      "name": "新式尖兵轻型握把",
+      "group": "attachment",
+      "grade": 4,
+      "price": 19100,
+      "cv": 17200,
+      "category": "rearGrip"
+    },
+    {
+      "id": "13030000181",
+      "name": "新式侍剑重型握把",
+      "group": "attachment",
+      "grade": 4,
+      "price": 40400,
+      "cv": 41500,
+      "category": "rearGrip"
+    },
+    {
+      "id": "13030000184",
+      "name": "SVD握把转接",
+      "group": "attachment",
+      "grade": 2,
+      "price": 7700,
+      "cv": 7100,
+      "category": "rearGrip"
+    },
+    {
+      "id": "13030000185",
+      "name": "M1911夜鹰战术后握把",
+      "group": "attachment",
+      "grade": 2,
+      "price": 12800,
+      "cv": 5600,
+      "category": "rearGrip"
+    },
+    {
+      "id": "13030000187",
+      "name": "AR MOE后握把",
+      "group": "attachment",
+      "grade": 3,
+      "price": 21400,
+      "cv": 23700,
+      "category": "rearGrip"
+    },
+    {
+      "id": "13030000189",
+      "name": "兵锋新式握把",
+      "group": "attachment",
+      "grade": 4,
+      "price": 43300,
+      "cv": 43600,
+      "category": "rearGrip"
+    },
+    {
+      "id": "13030000191",
+      "name": "模块化AR后握把",
+      "group": "attachment",
+      "grade": 4,
+      "price": 32200,
+      "cv": 30700,
+      "category": "rearGrip"
+    },
+    {
+      "id": "13030000194",
+      "name": "侍卫稳固后握把",
+      "group": "attachment",
+      "grade": 4,
+      "price": 25700,
+      "cv": 26100,
+      "category": "rearGrip"
+    },
+    {
+      "id": "13030000198",
+      "name": "M249蝎尾握把",
+      "group": "attachment",
+      "grade": 4,
+      "price": 19100,
+      "cv": 20500,
+      "category": "rearGrip"
+    },
+    {
+      "id": "13030000205",
+      "name": "SVCH镂空后握把",
+      "group": "attachment",
+      "grade": 4,
+      "price": 26600,
+      "cv": 28300,
+      "category": "rearGrip"
+    },
+    {
+      "id": "13030000207",
+      "name": "SVCH稳固后握把",
+      "group": "attachment",
+      "grade": 4,
+      "price": 23000,
+      "cv": 22500,
+      "category": "rearGrip"
+    },
+    {
+      "id": "13030000210",
+      "name": "汤姆逊木制防滑纹后握",
+      "group": "attachment",
+      "grade": 2,
+      "price": 22485,
+      "cv": 16740,
+      "category": "rearGrip"
+    },
+    {
+      "id": "13030000212",
+      "name": "汤姆逊聚合物后握把",
+      "group": "attachment",
+      "grade": 3,
+      "price": 58571,
+      "cv": 56237,
+      "category": "rearGrip"
+    },
+    {
+      "id": "13030000213",
+      "name": "汤姆逊人体工学后握把",
+      "group": "attachment",
+      "grade": 4,
+      "price": 58524,
+      "cv": 54883,
+      "category": "rearGrip"
+    },
+    {
+      "id": "13330000001",
+      "name": "稳固握把底座",
+      "group": "attachment",
+      "grade": 4,
+      "price": 24900,
+      "cv": 17500,
+      "category": "rearGrip"
+    },
+    {
+      "id": "13330000002",
+      "name": "平衡握把底座",
+      "group": "attachment",
+      "grade": 4,
+      "price": 19100,
+      "cv": 30500,
+      "category": "rearGrip"
+    },
+    {
+      "id": "13160000005",
+      "name": "PEQ-2红色激光镭指",
+      "group": "attachment",
+      "grade": 4,
+      "price": 27700,
+      "cv": 25900,
+      "category": "functional"
+    },
+    {
+      "id": "13160000006",
+      "name": "LA-3C绿色激光镭指",
+      "group": "attachment",
+      "grade": 4,
+      "price": 26800,
+      "cv": 26800,
+      "category": "functional"
+    },
+    {
+      "id": "13160000007",
+      "name": "耀斑战术手电",
+      "group": "attachment",
+      "grade": 4,
+      "price": 33300,
+      "cv": 31700,
+      "category": "functional"
+    },
+    {
+      "id": "13160000008",
+      "name": "实用枪灯",
+      "group": "attachment",
+      "grade": 3,
+      "price": 7400,
+      "cv": 7900,
+      "category": "functional"
+    },
+    {
+      "id": "13160000009",
+      "name": "PERST-7蓝色激光镭指",
+      "group": "attachment",
+      "grade": 4,
+      "price": 17200,
+      "cv": 27300,
+      "category": "functional"
+    },
+    {
+      "id": "13160000010",
+      "name": "DBAL-X2紫色激光镭指",
+      "group": "attachment",
+      "grade": 4,
+      "price": 29700,
+      "cv": 28100,
+      "category": "functional"
+    },
+    {
+      "id": "13160000013",
+      "name": "CAR15绑手电",
+      "group": "attachment",
+      "grade": 2,
+      "price": 2600,
+      "cv": 2600,
+      "category": "functional"
+    },
+    {
+      "id": "13160000014",
+      "name": "OLIGHT Baldr Pro R多功能手电",
+      "group": "attachment",
+      "grade": 4,
+      "price": 61600,
+      "cv": 31300,
+      "category": "functional"
+    },
+    {
+      "id": "13160000015",
+      "name": "下挂手枪灯",
+      "group": "attachment",
+      "grade": 3,
+      "price": 9300,
+      "cv": 10100,
+      "category": "functional"
+    },
+    {
+      "id": "13160000016",
+      "name": "OLIGHT Odin S战术手电",
+      "group": "attachment",
+      "grade": 4,
+      "price": 37400,
+      "cv": 39100,
+      "category": "functional"
+    },
+    {
+      "id": "13160000018",
+      "name": "OLIGHT WARRIOR 3S战术手电",
+      "group": "attachment",
+      "grade": 4,
+      "price": 92900,
+      "cv": 92100,
+      "category": "functional"
+    },
+    {
+      "id": "13160000020",
+      "name": "JAD下挂激光",
+      "group": "attachment",
+      "grade": 3,
+      "price": 28900,
+      "cv": 29000,
+      "category": "functional"
+    },
+    {
+      "id": "13170000001",
+      "name": "AWM两脚架",
+      "group": "attachment",
+      "grade": 3,
+      "price": 23300,
+      "cv": 22900,
+      "category": "functional"
+    },
+    {
+      "id": "13170000002",
+      "name": "PKM两脚架",
+      "group": "attachment",
+      "grade": 3,
+      "price": 9800,
+      "cv": 9600,
+      "category": "functional"
+    },
+    {
+      "id": "13170000003",
+      "name": "SV98两脚架",
+      "group": "attachment",
+      "grade": 2,
+      "price": 5600,
+      "cv": 5500,
+      "category": "functional"
+    },
+    {
+      "id": "13170000004",
+      "name": "实用两脚架",
+      "group": "attachment",
+      "grade": 3,
+      "price": 15900,
+      "cv": 15400,
+      "category": "functional"
+    },
+    {
+      "id": "13170000005",
+      "name": "AUG脚架",
+      "group": "attachment",
+      "grade": 3,
+      "price": 10400,
+      "cv": 10200,
+      "category": "functional"
+    },
+    {
+      "id": "13170000008",
+      "name": "AK12脚架",
+      "group": "attachment",
+      "grade": 3,
+      "price": 10100,
+      "cv": 9900,
+      "category": "functional"
+    },
+    {
+      "id": "13170000011",
+      "name": "QJB201脚架",
+      "group": "attachment",
+      "grade": 4,
+      "price": 24200,
+      "cv": 16700,
+      "category": "functional"
+    },
+    {
+      "id": "13170000013",
+      "name": "巨像稳定器",
+      "group": "attachment",
+      "grade": 4,
+      "price": 57500,
+      "cv": 53300,
+      "category": "functional"
+    },
+    {
+      "id": "13250000005",
+      "name": "PSG-1精确扳机",
+      "group": "attachment",
+      "grade": 4,
+      "price": 111700,
+      "cv": 114900,
+      "category": "functional"
+    },
+    {
+      "id": "13250000006",
+      "name": "M1911夜鹰战术扳机",
+      "group": "attachment",
+      "grade": 3,
+      "price": 8900,
+      "cv": 8800,
+      "category": "functional"
+    },
+    {
+      "id": "13340000001",
+      "name": "蜜獾小口径快拔套(黑)",
+      "group": "attachment",
+      "grade": 2,
+      "price": 5600,
+      "cv": 5400,
+      "category": "functional"
+    },
+    {
+      "id": "13340000002",
+      "name": "野蜂冲锋枪快拔套(黑)",
+      "group": "attachment",
+      "grade": 2,
+      "price": 5600,
+      "cv": 5500,
+      "category": "functional"
+    },
+    {
+      "id": "13340000003",
+      "name": "郊狼中间威力口径快拔套(黑)",
+      "group": "attachment",
+      "grade": 2,
+      "price": 5600,
+      "cv": 5400,
+      "category": "functional"
+    },
+    {
+      "id": "13340000004",
+      "name": "灰熊全威力口径快拔套(黑)",
+      "group": "attachment",
+      "grade": 2,
+      "price": 5600,
+      "cv": 5400,
+      "category": "functional"
+    },
+    {
+      "id": "13340000005",
+      "name": "蜜獾小口径快拔套(绿)",
+      "group": "attachment",
+      "grade": 2,
+      "price": 5600,
+      "cv": 5400,
+      "category": "functional"
+    },
+    {
+      "id": "13340000006",
+      "name": "野蜂冲锋枪快拔套(绿)",
+      "group": "attachment",
+      "grade": 2,
+      "price": 5600,
+      "cv": 5500,
+      "category": "functional"
+    },
+    {
+      "id": "13340000007",
+      "name": "郊狼中间威力快拔套(绿)",
+      "group": "attachment",
+      "grade": 2,
+      "price": 5600,
+      "cv": 5500,
+      "category": "functional"
+    },
+    {
+      "id": "13340000008",
+      "name": "灰熊全威力快拔套(绿)",
+      "group": "attachment",
+      "grade": 2,
+      "price": 5600,
+      "cv": 5500,
+      "category": "functional"
+    },
+    {
+      "id": "13340000009",
+      "name": "蜜獾小口径快拔套(沙)",
+      "group": "attachment",
+      "grade": 2,
+      "price": 5600,
+      "cv": 5500,
+      "category": "functional"
+    },
+    {
+      "id": "13340000010",
+      "name": "野蜂冲锋枪快拔套(沙)",
+      "group": "attachment",
+      "grade": 2,
+      "price": 5600,
+      "cv": 5500,
+      "category": "functional"
+    },
+    {
+      "id": "13340000011",
+      "name": "郊狼中间威力快拔套(沙)",
+      "group": "attachment",
+      "grade": 2,
+      "price": 5600,
+      "cv": 5500,
+      "category": "functional"
+    },
+    {
+      "id": "13340000012",
+      "name": "灰熊全威力快拔套(沙)",
+      "group": "attachment",
+      "grade": 2,
+      "price": 5600,
+      "cv": 5500,
+      "category": "functional"
+    },
+    {
+      "id": "13370000001",
+      "name": "蜂网遮光罩",
+      "group": "attachment",
+      "grade": 4,
+      "price": 15600,
+      "cv": 16600,
+      "category": "functional"
+    },
+    {
+      "id": "13380000002",
+      "name": "M1911夜鹰战术击锤",
+      "group": "attachment",
+      "grade": 3,
+      "price": 8600,
+      "cv": 8800,
+      "category": "functional"
+    },
+    {
+      "id": "13390000002",
+      "name": "新式腾龙高速导气箍",
+      "group": "attachment",
+      "grade": 4,
+      "price": 42300,
+      "cv": 43700,
+      "category": "functional"
+    },
+    {
+      "id": "13390000003",
+      "name": "新式腾龙稳固导气箍",
+      "group": "attachment",
+      "grade": 4,
+      "price": 90300,
+      "cv": 37500,
+      "category": "functional"
+    },
+    {
+      "id": "13390000006",
+      "name": "QJB201新式高速导气箍",
+      "group": "attachment",
+      "grade": 3,
+      "price": 63600,
+      "cv": 54400,
+      "category": "functional"
+    },
+    {
+      "id": "13390000007",
+      "name": "QJB201新式稳固导气箍",
+      "group": "attachment",
+      "grade": 3,
+      "price": 22300,
+      "cv": 21400,
+      "category": "functional"
+    },
+    {
+      "id": "13410000001",
+      "name": "R93枪管隔热网",
+      "group": "attachment",
+      "grade": 2,
+      "price": 5600,
+      "cv": 5400,
+      "category": "functional"
+    },
+    {
+      "id": "13410000002",
+      "name": "SUR隔热外罩",
+      "group": "attachment",
+      "grade": 4,
+      "price": 80900,
+      "cv": 22600,
+      "category": "functional"
+    },
+    {
+      "id": "13420000002",
+      "name": "QCQ171新式高射速化枪机",
+      "group": "attachment",
+      "grade": 2,
+      "price": 49100,
+      "cv": 44900,
+      "category": "functional"
+    },
+    {
+      "id": "13420000003",
+      "name": "QCQ171新式稳固枪机",
+      "group": "attachment",
+      "grade": 2,
+      "price": 40400,
+      "cv": 39300,
+      "category": "functional"
+    },
+    {
+      "id": "13430000001",
+      "name": "泽宁特拉机柄帽",
+      "group": "attachment",
+      "grade": 2,
+      "price": 1700,
+      "cv": 1700,
+      "category": "functional"
+    },
+    {
+      "id": "13440000002",
+      "name": "复合弓轻型弓臂",
+      "group": "attachment",
+      "grade": 4,
+      "price": 50000,
+      "cv": 63200,
+      "category": "functional"
+    },
+    {
+      "id": "13440000003",
+      "name": "复合弓重型弓臂",
+      "group": "attachment",
+      "grade": 4,
+      "price": 80900,
+      "cv": 78300,
+      "category": "functional"
+    },
+    {
+      "id": "13450000002",
+      "name": "复合弓均衡握把片",
+      "group": "attachment",
+      "grade": 4,
+      "price": 20000,
+      "cv": 18500,
+      "category": "functional"
+    },
+    {
+      "id": "13450000003",
+      "name": "复合弓增强握把片",
+      "group": "attachment",
+      "grade": 4,
+      "price": 19900,
+      "cv": 19500,
+      "category": "functional"
+    },
+    {
+      "id": "13470000002",
+      "name": "复合弓增强弓弦",
+      "group": "attachment",
+      "grade": 4,
+      "price": 161600,
+      "cv": 145800,
+      "category": "functional"
+    },
+    {
+      "id": "13500000002",
+      "name": "复合弓竞赛箭台",
+      "group": "attachment",
+      "grade": 4,
+      "price": 47500,
+      "cv": 103900,
+      "category": "functional"
+    },
+    {
+      "id": "13510000001",
+      "name": "复合弓竞赛平衡杆",
+      "group": "attachment",
+      "grade": 4,
+      "price": 13500,
+      "cv": 13700,
+      "category": "functional"
+    },
+    {
+      "id": "13510000002",
+      "name": "复合弓稳定平衡杆",
+      "group": "attachment",
+      "grade": 4,
+      "price": 13400,
+      "cv": 13200,
+      "category": "functional"
+    },
+    {
+      "id": "13520000002",
+      "name": "杠杆式步枪蜂鸟杠杆",
+      "group": "attachment",
+      "grade": 4,
+      "price": 14900,
+      "cv": 16000,
+      "category": "functional"
+    },
+    {
+      "id": "13520000003",
+      "name": "杠杆式步枪犀牛杠杆",
+      "group": "attachment",
+      "grade": 4,
+      "price": 23400,
+      "cv": 21400,
+      "category": "functional"
+    },
+    {
+      "id": "13530000001",
+      "name": "杠杆式步枪子弹袋",
+      "group": "attachment",
+      "grade": 2,
+      "price": 5800,
+      "cv": 6000,
+      "category": "functional"
+    },
+    {
+      "id": "13540000002",
+      "name": "AR重型握把片",
+      "group": "attachment",
+      "grade": 4,
+      "price": 33300,
+      "cv": 38700,
+      "category": "functional"
+    },
+    {
+      "id": "13540000003",
+      "name": "AR轻薄握把片",
+      "group": "attachment",
+      "grade": 4,
+      "price": 48200,
+      "cv": 62700,
+      "category": "functional"
+    },
+    {
+      "id": "13560000002",
+      "name": "HVK旋风强化导气",
+      "group": "attachment",
+      "grade": 4,
+      "price": 50086,
+      "cv": 67866,
+      "category": "functional"
+    },
+    {
+      "id": "13020000505",
+      "name": "QBZ95战术枪管",
+      "group": "attachment",
+      "grade": 2,
+      "price": 14000,
+      "cv": 14500,
+      "category": "barrel"
+    },
+    {
+      "id": "13020000569",
+      "name": "ASH-12战斧重型枪管",
+      "group": "attachment",
+      "grade": 4,
+      "price": 24900,
+      "cv": 49700,
+      "category": "barrel"
+    },
+    {
+      "id": "13020000603",
+      "name": "HVK双发枪管",
+      "group": "attachment",
+      "grade": 4,
+      "price": 103300,
+      "cv": 100300,
+      "category": "stock"
+    },
+    {
+      "id": "13020000518",
+      "name": "M7灵蜥短枪管",
+      "group": "attachment",
+      "grade": 4,
+      "price": 21300,
+      "cv": 24100,
+      "category": "barrel"
+    },
+    {
+      "id": "13020000570",
+      "name": "SG552猎犬轻型枪管",
+      "group": "attachment",
+      "grade": 4,
+      "price": 21400,
+      "cv": 21000,
+      "category": "barrel"
+    },
+    {
+      "id": "13020000512",
+      "name": "G3平台神射枪管组合",
+      "group": "attachment",
+      "grade": 4,
+      "price": 51600,
+      "cv": 49700,
+      "category": "barrel"
+    },
+    {
+      "id": "13020000561",
+      "name": "AS Val刺客高级枪管",
+      "group": "attachment",
+      "grade": 4,
+      "price": 56900,
+      "cv": 65200,
+      "category": "barrel"
+    },
+    {
+      "id": "13020000513",
+      "name": "新式雪豹短枪管",
+      "group": "attachment",
+      "grade": 3,
+      "price": 60400,
+      "cv": 27000,
+      "category": "barrel"
+    },
+    {
+      "id": "13020000514",
+      "name": "新式蛟龙战术长枪管",
+      "group": "attachment",
+      "grade": 3,
+      "price": 48700,
+      "cv": 57500,
+      "category": "barrel"
+    },
+    {
+      "id": "13020000541",
+      "name": "K437断刃短枪管组合",
+      "group": "attachment",
+      "grade": 4,
+      "price": 51600,
+      "cv": 43400,
+      "category": "barrel"
+    },
+    {
+      "id": "13020000543",
+      "name": "K437长矛手长枪管组合",
+      "group": "attachment",
+      "grade": 4,
+      "price": 336900,
+      "cv": 260800,
+      "category": "barrel"
+    },
+    {
+      "id": "13020000546",
+      "name": "K437特攻一体消音枪管",
+      "group": "attachment",
+      "grade": 4,
+      "price": 88600,
+      "cv": 69000,
+      "category": "barrel"
+    },
+    {
+      "id": "13020000552",
+      "name": "KC17长剑枪管",
+      "group": "attachment",
+      "grade": 4,
+      "price": 25600,
+      "cv": 65400,
+      "category": "barrel"
+    },
+    {
+      "id": "13020000553",
+      "name": "KC17短刃枪管",
+      "group": "attachment",
+      "grade": 4,
+      "price": 35900,
+      "cv": 35200,
+      "category": "barrel"
+    },
+    {
+      "id": "13020000554",
+      "name": "KC17影舞者消音",
+      "group": "attachment",
+      "grade": 4,
+      "price": 33300,
+      "cv": 30200,
+      "category": "barrel"
+    },
+    {
+      "id": "13020000559",
+      "name": "MK47余烬枪管",
+      "group": "attachment",
+      "grade": 4,
+      "price": 103300,
+      "cv": 95800,
+      "category": "barrel"
+    },
+    {
+      "id": "13020000560",
+      "name": "MK47鏖战枪管",
+      "group": "attachment",
+      "grade": 4,
+      "price": 103300,
+      "cv": 97400,
+      "category": "barrel"
+    },
+    {
+      "id": "13020000572",
+      "name": "MCX LT猎手枪管",
+      "group": "attachment",
+      "grade": 3,
+      "price": 28200,
+      "cv": 24100,
+      "category": "barrel"
+    },
+    {
+      "id": "13020000573",
+      "name": "MCX LT焰魂枪管",
+      "group": "attachment",
+      "grade": 4,
+      "price": 25600,
+      "cv": 27200,
+      "category": "barrel"
+    },
+    {
+      "id": "13020000592",
+      "name": "AR57激流超长枪管",
+      "group": "attachment",
+      "grade": 4,
+      "price": 53800,
+      "cv": 49700,
+      "category": "barrel"
+    },
+    {
+      "id": "13020000593",
+      "name": "夜莺一体消音组合",
+      "group": "attachment",
+      "grade": 4,
+      "price": 51700,
+      "cv": 49700,
+      "category": "barrel"
+    },
+    {
+      "id": "13020000601",
+      "name": "RM277重型一体枪管",
+      "group": "attachment",
+      "grade": 4,
+      "price": 51449,
+      "cv": 48899,
+      "category": "barrel"
+    },
+    {
+      "id": "13020000602",
+      "name": "RM277鲸鲨枪管组合",
+      "group": "attachment",
+      "grade": 4,
+      "price": 105800,
+      "cv": 101700,
+      "category": "barrel"
+    },
+    {
+      "id": "13020000615",
+      "name": "MDR.308渗透者短枪管",
+      "group": "attachment",
+      "grade": 3,
+      "price": 30263,
+      "cv": 37592,
+      "category": "barrel"
+    },
+    {
+      "id": "13020000616",
+      "name": "MDR.308对峙者长枪管",
+      "group": "attachment",
+      "grade": 4,
+      "price": 51707,
+      "cv": 48646,
+      "category": "barrel"
+    },
+    {
+      "id": "13020000579",
+      "name": "P90长弓精钢枪管",
+      "group": "attachment",
+      "grade": 3,
+      "price": 56300,
+      "cv": 58300,
+      "category": "barrel"
+    },
+    {
+      "id": "13020000523",
+      "name": "SMG45裂变长枪管",
+      "group": "attachment",
+      "grade": 3,
+      "price": 55500,
+      "cv": 58400,
+      "category": "barrel"
+    },
+    {
+      "id": "13020000522",
+      "name": "SR-3M铸钢战术枪管",
+      "group": "attachment",
+      "grade": 3,
+      "price": 37000,
+      "cv": 40300,
+      "category": "barrel"
+    },
+    {
+      "id": "13020000506",
+      "name": "勇士战术枪管",
+      "group": "attachment",
+      "grade": 3,
+      "price": 21400,
+      "cv": 22200,
+      "category": "barrel"
+    },
+    {
+      "id": "13020000507",
+      "name": "勇士海狸枪管",
+      "group": "attachment",
+      "grade": 3,
+      "price": 32300,
+      "cv": 16800,
+      "category": "barrel"
+    },
+    {
+      "id": "13020000500",
+      "name": "MP7狼牙轻枪管",
+      "group": "attachment",
+      "grade": 4,
+      "price": 49700,
+      "cv": 47300,
+      "category": "barrel"
+    },
+    {
+      "id": "13020000568",
+      "name": "MP7月影镀铬枪管",
+      "group": "attachment",
+      "grade": 4,
+      "price": 51600,
+      "cv": 52300,
+      "category": "barrel"
+    },
+    {
+      "id": "13020000531",
+      "name": "QCQ171新式狡兔短枪管",
+      "group": "attachment",
+      "grade": 4,
+      "price": 37100,
+      "cv": 39800,
+      "category": "barrel"
+    },
+    {
+      "id": "13020000532",
+      "name": "QCQ171新式红缨战术枪管",
+      "group": "attachment",
+      "grade": 4,
+      "price": 87300,
+      "cv": 87500,
+      "category": "barrel"
+    },
+    {
+      "id": "13020000533",
+      "name": "QCQ171新式渗透一体消音枪管",
+      "group": "attachment",
+      "grade": 4,
+      "price": 94400,
+      "cv": 99800,
+      "category": "barrel"
+    },
+    {
+      "id": "13020000563",
+      "name": "MK4击剑手枪管",
+      "group": "attachment",
+      "grade": 4,
+      "price": 37100,
+      "cv": 20600,
+      "category": "barrel"
+    },
+    {
+      "id": "13020000564",
+      "name": "MK4深空镀铬枪管",
+      "group": "attachment",
+      "grade": 4,
+      "price": 124500,
+      "cv": 122600,
+      "category": "barrel"
+    },
+    {
+      "id": "13020000607",
+      "name": "汤姆逊精工长枪管",
+      "group": "attachment",
+      "grade": 4,
+      "price": 73189,
+      "cv": 70036,
+      "category": "barrel"
+    },
+    {
+      "id": "13020000608",
+      "name": "汤姆逊一体冲锋枪管",
+      "group": "attachment",
+      "grade": 4,
+      "price": 26220,
+      "cv": 31701,
+      "category": "barrel"
+    },
+    {
+      "id": "13020000539",
+      "name": "725双管霰弹枪拦截者截短枪管",
+      "group": "attachment",
+      "grade": 3,
+      "price": 27000,
+      "cv": 26100,
+      "category": "barrel"
+    },
+    {
+      "id": "13020000550",
+      "name": "725双管霰弹枪鹰隼长枪管",
+      "group": "attachment",
+      "grade": 4,
+      "price": 33300,
+      "cv": 33400,
+      "category": "barrel"
+    },
+    {
+      "id": "13020000578",
+      "name": "FS-12剑冢长枪管",
+      "group": "attachment",
+      "grade": 3,
+      "price": 23400,
+      "cv": 23000,
+      "category": "barrel"
+    },
+    {
+      "id": "13020000520",
+      "name": "M250侍卫短枪管",
+      "group": "attachment",
+      "grade": 4,
+      "price": 51700,
+      "cv": 28800,
+      "category": "barrel"
+    },
+    {
+      "id": "13020000524",
+      "name": "M250钛金长枪管",
+      "group": "attachment",
+      "grade": 4,
+      "price": 51700,
+      "cv": 49300,
+      "category": "barrel"
+    },
+    {
+      "id": "13020000529",
+      "name": "QJB201新式獠牙短枪管",
+      "group": "attachment",
+      "grade": 4,
+      "price": 75700,
+      "cv": 66700,
+      "category": "barrel"
+    },
+    {
+      "id": "13020000530",
+      "name": "QJB201新式重锤战术枪管",
+      "group": "attachment",
+      "grade": 4,
+      "price": 37200,
+      "cv": 41400,
+      "category": "barrel"
+    },
+    {
+      "id": "13020000556",
+      "name": "杠杆式步枪猎鹿人枪管",
+      "group": "attachment",
+      "grade": 4,
+      "price": 54300,
+      "cv": 51200,
+      "category": "barrel"
+    },
+    {
+      "id": "13020000557",
+      "name": "杠杆式步枪拓荒者枪管",
+      "group": "attachment",
+      "grade": 4,
+      "price": 37100,
+      "cv": 43400,
+      "category": "barrel"
+    },
+    {
+      "id": "13020000599",
+      "name": "SVCH长枪管",
+      "group": "attachment",
+      "grade": 4,
+      "price": 49272,
+      "cv": 42500,
+      "category": "barrel"
+    },
+    {
+      "id": "13020000600",
+      "name": "SVCH短枪管",
+      "group": "attachment",
+      "grade": 4,
+      "price": 85800,
+      "cv": 19300,
+      "category": "barrel"
+    },
+    {
+      "id": "13020000515",
+      "name": "M700猎食军规枪管",
+      "group": "attachment",
+      "grade": 3,
+      "price": 99700,
+      "cv": 99400,
+      "category": "barrel"
+    },
+    {
+      "id": "13020000591",
+      "name": "短吻鳄枪管组合",
+      "group": "attachment",
+      "grade": 4,
+      "price": 22400,
+      "cv": 23400,
+      "category": "barrel"
+    },
+    {
+      "id": "13020000528",
+      "name": "QSZ92G响尾蛇战术枪管",
+      "group": "attachment",
+      "grade": 1,
+      "price": 6600,
+      "cv": 6700,
+      "category": "barrel"
+    },
+    {
+      "id": "13020000508",
+      "name": "93R战术枪管",
+      "group": "attachment",
+      "grade": 2,
+      "price": 13800,
+      "cv": 7800,
+      "category": "barrel"
+    },
+    {
+      "id": "13020000519",
+      "name": "M1911夜鹰战术枪管",
+      "group": "attachment",
+      "grade": 2,
+      "price": 8500,
+      "cv": 8400,
+      "category": "barrel"
+    }
+  ]
+}

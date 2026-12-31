@@ -1,0 +1,399 @@
+{
+  "schemaVersion": 1,
+  "lastRefresh": {
+    "schemaVersion": 1,
+    "trigger": "manual-button",
+    "startedAt": "2026-12-30T02:09:12.210Z",
+    "completedAt": "2026-12-30T02:09:12.832Z",
+    "updatedAt": "2026-12-30T10:09:12+08:00",
+    "sourceUpdatedAt": "2026-12-29 19:36:32",
+    "source": "DerGame 小Der数据报 · POST https://dergame.cn/api/Items/search（表格式 API 响应）",
+    "sourceUrl": "https://dergame.cn/",
+    "queries": 17,
+    "exactNameLookups": 4,
+    "catalogAttachments": 171,
+    "catalogAttachmentsQuoted": 171,
+    "marketRows": 349,
+    "compatibilityDataset": "20261210-midseason-balance.1",
+    "plans": 10,
+    "steps": 81,
+    "summaries": [
+      {
+        "planId": "confidential-112500-save",
+        "mode": "confidential",
+        "threshold": 112500,
+        "variant": "save",
+        "cost": 175500,
+        "cv": 166700,
+        "difference": -8800,
+        "buffer": 54200,
+        "capacity": 34,
+        "gun": "M700狙击步枪",
+        "attachments": 0,
+        "steps": 4
+      },
+      {
+        "planId": "confidential-112500-carry",
+        "mode": "confidential",
+        "threshold": 112500,
+        "variant": "carry",
+        "cost": 306200,
+        "cv": 292400,
+        "difference": -13800,
+        "buffer": 179900,
+        "capacity": 45,
+        "gun": "M700狙击步枪",
+        "attachments": 0,
+        "steps": 4
+      },
+      {
+        "planId": "confidential-187500-save",
+        "mode": "confidential",
+        "threshold": 187500,
+        "variant": "save",
+        "cost": 188300,
+        "cv": 212100,
+        "difference": 23800,
+        "buffer": 24600,
+        "capacity": 34,
+        "gun": "M700狙击步枪",
+        "attachments": 1,
+        "steps": 5
+      },
+      {
+        "planId": "confidential-187500-carry",
+        "mode": "confidential",
+        "threshold": 187500,
+        "variant": "carry",
+        "cost": 306200,
+        "cv": 292400,
+        "difference": -13800,
+        "buffer": 104900,
+        "capacity": 45,
+        "gun": "M700狙击步枪",
+        "attachments": 0,
+        "steps": 4
+      },
+      {
+        "planId": "top-secret-550000-save",
+        "mode": "top-secret",
+        "threshold": 550000,
+        "variant": "save",
+        "cost": 434300,
+        "cv": 559300,
+        "difference": 125000,
+        "buffer": 9300,
+        "capacity": 34,
+        "gun": "SR-25射手步枪",
+        "attachments": 5,
+        "steps": 9
+      },
+      {
+        "planId": "top-secret-550000-carry",
+        "mode": "top-secret",
+        "threshold": 550000,
+        "variant": "carry",
+        "cost": 474586,
+        "cv": 558366,
+        "difference": 83780,
+        "buffer": 8366,
+        "capacity": 45,
+        "gun": "M700狙击步枪",
+        "attachments": 6,
+        "steps": 10
+      },
+      {
+        "planId": "top-secret-600000-save",
+        "mode": "top-secret",
+        "threshold": 600000,
+        "variant": "save",
+        "cost": 467500,
+        "cv": 608100,
+        "difference": 140600,
+        "buffer": 8100,
+        "capacity": 38,
+        "gun": "SR-25射手步枪",
+        "attachments": 7,
+        "steps": 11
+      },
+      {
+        "planId": "top-secret-600000-carry",
+        "mode": "top-secret",
+        "threshold": 600000,
+        "variant": "carry",
+        "cost": 513400,
+        "cv": 609300,
+        "difference": 95900,
+        "buffer": 9300,
+        "capacity": 45,
+        "gun": "K437突击步枪",
+        "attachments": 6,
+        "steps": 10
+      },
+      {
+        "planId": "top-secret-780000-save",
+        "mode": "top-secret",
+        "threshold": 780000,
+        "variant": "save",
+        "cost": 634200,
+        "cv": 788300,
+        "difference": 154100,
+        "buffer": 8300,
+        "capacity": 40,
+        "gun": "SR-25射手步枪",
+        "attachments": 9,
+        "steps": 13
+      },
+      {
+        "planId": "top-secret-780000-carry",
+        "mode": "top-secret",
+        "threshold": 780000,
+        "variant": "carry",
+        "cost": 646500,
+        "cv": 790300,
+        "difference": 143800,
+        "buffer": 10300,
+        "capacity": 45,
+        "gun": "SR-25射手步枪",
+        "attachments": 7,
+        "steps": 11
+      }
+    ],
+    "frontiers": {
+      "112500": [
+        {
+          "price": 175500,
+          "cv": 166700,
+          "buffer": 54200,
+          "capacity": 34,
+          "gun": "M700狙击步枪"
+        },
+        {
+          "price": 181400,
+          "cv": 175700,
+          "buffer": 63200,
+          "capacity": 38,
+          "gun": "M700狙击步枪"
+        },
+        {
+          "price": 207300,
+          "cv": 197200,
+          "buffer": 84700,
+          "capacity": 39,
+          "gun": "M700狙击步枪"
+        },
+        {
+          "price": 213400,
+          "cv": 208100,
+          "buffer": 95600,
+          "capacity": 40,
+          "gun": "M700狙击步枪"
+        },
+        {
+          "price": 239300,
+          "cv": 229600,
+          "buffer": 117100,
+          "capacity": 41,
+          "gun": "M700狙击步枪"
+        },
+        {
+          "price": 274000,
+          "cv": 260300,
+          "buffer": 147800,
+          "capacity": 42,
+          "gun": "M700狙击步枪"
+        },
+        {
+          "price": 280300,
+          "cv": 270900,
+          "buffer": 158400,
+          "capacity": 44,
+          "gun": "M700狙击步枪"
+        },
+        {
+          "price": 306200,
+          "cv": 292400,
+          "buffer": 179900,
+          "capacity": 45,
+          "gun": "M700狙击步枪"
+        }
+      ],
+      "187500": [
+        {
+          "price": 188300,
+          "cv": 212100,
+          "buffer": 24600,
+          "capacity": 34,
+          "gun": "M700狙击步枪"
+        },
+        {
+          "price": 194200,
+          "cv": 221100,
+          "buffer": 33600,
+          "capacity": 38,
+          "gun": "M700狙击步枪"
+        },
+        {
+          "price": 210800,
+          "cv": 200700,
+          "buffer": 13200,
+          "capacity": 39,
+          "gun": "M700狙击步枪"
+        },
+        {
+          "price": 213400,
+          "cv": 208100,
+          "buffer": 20600,
+          "capacity": 40,
+          "gun": "M700狙击步枪"
+        },
+        {
+          "price": 239300,
+          "cv": 229600,
+          "buffer": 42100,
+          "capacity": 41,
+          "gun": "M700狙击步枪"
+        },
+        {
+          "price": 274000,
+          "cv": 260300,
+          "buffer": 72800,
+          "capacity": 42,
+          "gun": "M700狙击步枪"
+        },
+        {
+          "price": 280300,
+          "cv": 270900,
+          "buffer": 83400,
+          "capacity": 44,
+          "gun": "M700狙击步枪"
+        },
+        {
+          "price": 306200,
+          "cv": 292400,
+          "buffer": 104900,
+          "capacity": 45,
+          "gun": "M700狙击步枪"
+        }
+      ],
+      "550000": [
+        {
+          "price": 434300,
+          "cv": 559300,
+          "buffer": 9300,
+          "capacity": 34,
+          "gun": "SR-25射手步枪"
+        },
+        {
+          "price": 438500,
+          "cv": 557200,
+          "buffer": 7200,
+          "capacity": 38,
+          "gun": "SR-25射手步枪"
+        },
+        {
+          "price": 445400,
+          "cv": 559000,
+          "buffer": 9000,
+          "capacity": 40,
+          "gun": "K437突击步枪"
+        },
+        {
+          "price": 456300,
+          "cv": 557300,
+          "buffer": 7300,
+          "capacity": 41,
+          "gun": "K437突击步枪"
+        },
+        {
+          "price": 466900,
+          "cv": 558000,
+          "buffer": 8000,
+          "capacity": 44,
+          "gun": "K437突击步枪"
+        },
+        {
+          "price": 474586,
+          "cv": 558366,
+          "buffer": 8366,
+          "capacity": 45,
+          "gun": "M700狙击步枪"
+        }
+      ],
+      "600000": [
+        {
+          "price": 467500,
+          "cv": 608100,
+          "buffer": 8100,
+          "capacity": 38,
+          "gun": "SR-25射手步枪"
+        },
+        {
+          "price": 476900,
+          "cv": 606500,
+          "buffer": 6500,
+          "capacity": 40,
+          "gun": "SR-25射手步枪"
+        },
+        {
+          "price": 491200,
+          "cv": 606200,
+          "buffer": 6200,
+          "capacity": 41,
+          "gun": "SR-25射手步枪"
+        },
+        {
+          "price": 501500,
+          "cv": 611400,
+          "buffer": 11400,
+          "capacity": 44,
+          "gun": "K437突击步枪"
+        },
+        {
+          "price": 513400,
+          "cv": 609300,
+          "buffer": 9300,
+          "capacity": 45,
+          "gun": "K437突击步枪"
+        }
+      ],
+      "780000": [
+        {
+          "price": 634200,
+          "cv": 788300,
+          "buffer": 8300,
+          "capacity": 40,
+          "gun": "SR-25射手步枪"
+        },
+        {
+          "price": 640500,
+          "cv": 788100,
+          "buffer": 8100,
+          "capacity": 41,
+          "gun": "SR-25射手步枪"
+        },
+        {
+          "price": 642800,
+          "cv": 788700,
+          "buffer": 8700,
+          "capacity": 42,
+          "gun": "SR-25射手步枪"
+        },
+        {
+          "price": 643000,
+          "cv": 789800,
+          "buffer": 9800,
+          "capacity": 44,
+          "gun": "SR-25射手步枪"
+        },
+        {
+          "price": 646500,
+          "cv": 790300,
+          "buffer": 10300,
+          "capacity": 45,
+          "gun": "SR-25射手步枪"
+        }
+      ]
+    }
+  }
+}

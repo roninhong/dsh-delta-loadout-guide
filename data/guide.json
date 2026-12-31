@@ -1,0 +1,661 @@
+{
+  "schemaVersion": 1,
+  "currencyLabel": "哈夫币",
+  "modes": [
+    {
+      "id": "confidential",
+      "name": "机密",
+      "plans": [
+        {
+          "id": "confidential-112500-save",
+          "target": "机密·大坝/长弓｜112,500 · 省钱 → 166,700战备·34格",
+          "updatedAt": "2026-12-30T10:09:12+08:00",
+          "priceSources": [
+            {
+              "label": "DerGame 价格表（API 表格式响应，抓取 2026-12-30 10:09:12）",
+              "url": "https://dergame.cn/"
+            },
+            {
+              "label": "DerGame 战备估值（源自报更新 2026-12-29 19:36:32）",
+              "url": "https://dergame.cn/"
+            },
+            {
+              "label": "NTGame 战备门槛表（2026-11-09 核验）",
+              "url": "https://ntgame.com/delta-force/beginner-guide/"
+            }
+          ],
+          "items": [
+            {
+              "name": "主武器｜M700狙击步枪",
+              "readiness": 112900,
+              "price": 120000
+            },
+            {
+              "name": "头盔｜户外棒球帽（破损） · 听力 +10%",
+              "readiness": 6400,
+              "price": 7000
+            },
+            {
+              "name": "胸挂｜强袭战术背心 · 14格（瞄准速度 -1%）",
+              "readiness": 24600,
+              "price": 25300
+            },
+            {
+              "name": "背包｜GA野战背包 · 20格",
+              "readiness": 22800,
+              "price": 23200
+            }
+          ]
+        },
+        {
+          "id": "confidential-112500-carry",
+          "target": "机密·大坝/长弓｜112,500 · 多带出 → 292,400战备·45格",
+          "updatedAt": "2026-12-30T10:09:12+08:00",
+          "priceSources": [
+            {
+              "label": "DerGame 价格表（API 表格式响应，抓取 2026-12-30 10:09:12）",
+              "url": "https://dergame.cn/"
+            },
+            {
+              "label": "DerGame 战备估值（源自报更新 2026-12-29 19:36:32）",
+              "url": "https://dergame.cn/"
+            },
+            {
+              "label": "NTGame 战备门槛表（2026-11-09 核验）",
+              "url": "https://ntgame.com/delta-force/beginner-guide/"
+            }
+          ],
+          "items": [
+            {
+              "name": "主武器｜M700狙击步枪",
+              "readiness": 112900,
+              "price": 120000
+            },
+            {
+              "name": "头盔｜户外棒球帽（破损） · 听力 +10%",
+              "readiness": 6400,
+              "price": 7000
+            },
+            {
+              "name": "胸挂｜GIR野战胸挂 · 20格",
+              "readiness": 119800,
+              "price": 124200
+            },
+            {
+              "name": "背包｜GT1户外登山包 · 25格（移动速度 -1%）",
+              "readiness": 53300,
+              "price": 55000
+            }
+          ]
+        },
+        {
+          "id": "confidential-187500-save",
+          "target": "机密·航天/巴克什｜187,500 · 省钱 → 212,100战备·34格",
+          "updatedAt": "2026-12-30T10:09:12+08:00",
+          "priceSources": [
+            {
+              "label": "DerGame 价格表（API 表格式响应，抓取 2026-12-30 10:09:12）",
+              "url": "https://dergame.cn/"
+            },
+            {
+              "label": "DerGame 战备估值（源自报更新 2026-12-29 19:36:32）",
+              "url": "https://dergame.cn/"
+            },
+            {
+              "label": "NTGame 战备门槛表（2026-11-09 核验）",
+              "url": "https://ntgame.com/delta-force/beginner-guide/"
+            },
+            {
+              "label": "DFTTK 配件兼容库（数据集 20261210-midseason-balance.1）",
+              "url": "https://dfttk.com/"
+            }
+          ],
+          "items": [
+            {
+              "name": "主武器｜M700狙击步枪",
+              "readiness": 112900,
+              "price": 120000
+            },
+            {
+              "name": "主武器配件·瞄具｜ACOG精准六倍镜",
+              "readiness": 45400,
+              "price": 12800
+            },
+            {
+              "name": "头盔｜户外棒球帽（破损） · 听力 +10%",
+              "readiness": 6400,
+              "price": 7000
+            },
+            {
+              "name": "胸挂｜强袭战术背心 · 14格（瞄准速度 -1%）",
+              "readiness": 24600,
+              "price": 25300
+            },
+            {
+              "name": "背包｜GA野战背包 · 20格",
+              "readiness": 22800,
+              "price": 23200
+            }
+          ]
+        },
+        {
+          "id": "confidential-187500-carry",
+          "target": "机密·航天/巴克什｜187,500 · 多带出 → 292,400战备·45格",
+          "updatedAt": "2026-12-30T10:09:12+08:00",
+          "priceSources": [
+            {
+              "label": "DerGame 价格表（API 表格式响应，抓取 2026-12-30 10:09:12）",
+              "url": "https://dergame.cn/"
+            },
+            {
+              "label": "DerGame 战备估值（源自报更新 2026-12-29 19:36:32）",
+              "url": "https://dergame.cn/"
+            },
+            {
+              "label": "NTGame 战备门槛表（2026-11-09 核验）",
+              "url": "https://ntgame.com/delta-force/beginner-guide/"
+            }
+          ],
+          "items": [
+            {
+              "name": "主武器｜M700狙击步枪",
+              "readiness": 112900,
+              "price": 120000
+            },
+            {
+              "name": "头盔｜户外棒球帽（破损） · 听力 +10%",
+              "readiness": 6400,
+              "price": 7000
+            },
+            {
+              "name": "胸挂｜GIR野战胸挂 · 20格",
+              "readiness": 119800,
+              "price": 124200
+            },
+            {
+              "name": "背包｜GT1户外登山包 · 25格（移动速度 -1%）",
+              "readiness": 53300,
+              "price": 55000
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "top-secret",
+      "name": "绝密",
+      "plans": [
+        {
+          "id": "top-secret-550000-save",
+          "target": "绝密·巴克什｜550,000 · 省钱 → 559,300战备·34格",
+          "updatedAt": "2026-12-30T10:09:12+08:00",
+          "priceSources": [
+            {
+              "label": "DerGame 价格表（API 表格式响应，抓取 2026-12-30 10:09:12）",
+              "url": "https://dergame.cn/"
+            },
+            {
+              "label": "DerGame 战备估值（源自报更新 2026-12-29 19:36:32）",
+              "url": "https://dergame.cn/"
+            },
+            {
+              "label": "NTGame 战备门槛表（2026-11-09 核验）",
+              "url": "https://ntgame.com/delta-force/beginner-guide/"
+            },
+            {
+              "label": "DFTTK 配件兼容库（数据集 20261210-midseason-balance.1）",
+              "url": "https://dfttk.com/"
+            }
+          ],
+          "items": [
+            {
+              "name": "主武器｜SR-25射手步枪",
+              "readiness": 269900,
+              "price": 286200
+            },
+            {
+              "name": "主武器配件·枪管｜SR25新星超长枪管",
+              "readiness": 72100,
+              "price": 24300
+            },
+            {
+              "name": "主武器配件·枪托｜锚点导轨后托",
+              "readiness": 35900,
+              "price": 17200
+            },
+            {
+              "name": "主武器配件·瞄具｜XCOG突击3.5倍瞄准镜",
+              "readiness": 69800,
+              "price": 14800
+            },
+            {
+              "name": "主武器配件·后握把｜平衡握把底座",
+              "readiness": 30500,
+              "price": 19100
+            },
+            {
+              "name": "主武器配件·功能配件｜PERST-7蓝色激光镭指",
+              "readiness": 27300,
+              "price": 17200
+            },
+            {
+              "name": "头盔｜户外棒球帽（破损） · 听力 +10%",
+              "readiness": 6400,
+              "price": 7000
+            },
+            {
+              "name": "胸挂｜强袭战术背心 · 14格（瞄准速度 -1%）",
+              "readiness": 24600,
+              "price": 25300
+            },
+            {
+              "name": "背包｜GA野战背包 · 20格",
+              "readiness": 22800,
+              "price": 23200
+            }
+          ]
+        },
+        {
+          "id": "top-secret-550000-carry",
+          "target": "绝密·巴克什｜550,000 · 多带出 → 558,366战备·45格",
+          "updatedAt": "2026-12-30T10:09:12+08:00",
+          "priceSources": [
+            {
+              "label": "DerGame 价格表（API 表格式响应，抓取 2026-12-30 10:09:12）",
+              "url": "https://dergame.cn/"
+            },
+            {
+              "label": "DerGame 战备估值（源自报更新 2026-12-29 19:36:32）",
+              "url": "https://dergame.cn/"
+            },
+            {
+              "label": "NTGame 战备门槛表（2026-11-09 核验）",
+              "url": "https://ntgame.com/delta-force/beginner-guide/"
+            },
+            {
+              "label": "DFTTK 配件兼容库（数据集 20261210-midseason-balance.1）",
+              "url": "https://dfttk.com/"
+            }
+          ],
+          "items": [
+            {
+              "name": "主武器｜M700狙击步枪",
+              "readiness": 112900,
+              "price": 120000
+            },
+            {
+              "name": "主武器配件·枪口｜M7实用消音器",
+              "readiness": 36300,
+              "price": 23800
+            },
+            {
+              "name": "主武器配件·枪托｜通用托腮板",
+              "readiness": 16200,
+              "price": 16100
+            },
+            {
+              "name": "主武器配件·瞄具｜XCOG突击3.5倍瞄准镜",
+              "readiness": 69800,
+              "price": 14800
+            },
+            {
+              "name": "主武器配件·前握把｜相位战斗前握把",
+              "readiness": 45300,
+              "price": 44500
+            },
+            {
+              "name": "主武器配件·后握把｜平衡握把底座",
+              "readiness": 30500,
+              "price": 19100
+            },
+            {
+              "name": "主武器配件·功能配件｜HVK旋风强化导气",
+              "readiness": 67866,
+              "price": 50086
+            },
+            {
+              "name": "头盔｜户外棒球帽（破损） · 听力 +10%",
+              "readiness": 6400,
+              "price": 7000
+            },
+            {
+              "name": "胸挂｜GIR野战胸挂 · 20格",
+              "readiness": 119800,
+              "price": 124200
+            },
+            {
+              "name": "背包｜GT1户外登山包 · 25格（移动速度 -1%）",
+              "readiness": 53300,
+              "price": 55000
+            }
+          ]
+        },
+        {
+          "id": "top-secret-600000-save",
+          "target": "绝密·航天基地｜600,000 · 省钱 → 608,100战备·38格",
+          "updatedAt": "2026-12-30T10:09:12+08:00",
+          "priceSources": [
+            {
+              "label": "DerGame 价格表（API 表格式响应，抓取 2026-12-30 10:09:12）",
+              "url": "https://dergame.cn/"
+            },
+            {
+              "label": "DerGame 战备估值（源自报更新 2026-12-29 19:36:32）",
+              "url": "https://dergame.cn/"
+            },
+            {
+              "label": "NTGame 战备门槛表（2026-11-09 核验）",
+              "url": "https://ntgame.com/delta-force/beginner-guide/"
+            },
+            {
+              "label": "DFTTK 配件兼容库（数据集 20261210-midseason-balance.1）",
+              "url": "https://dfttk.com/"
+            }
+          ],
+          "items": [
+            {
+              "name": "主武器｜SR-25射手步枪",
+              "readiness": 269900,
+              "price": 286200
+            },
+            {
+              "name": "主武器配件·枪口｜M7实用消音器",
+              "readiness": 36300,
+              "price": 23800
+            },
+            {
+              "name": "主武器配件·枪管｜SR25新星超长枪管",
+              "readiness": 72100,
+              "price": 24300
+            },
+            {
+              "name": "主武器配件·枪托｜锚点导轨后托",
+              "readiness": 35900,
+              "price": 17200
+            },
+            {
+              "name": "主武器配件·瞄具｜XCOG突击3.5倍瞄准镜",
+              "readiness": 69800,
+              "price": 14800
+            },
+            {
+              "name": "主武器配件·前握把｜ZFSG战术握把",
+              "readiness": 3500,
+              "price": 3500
+            },
+            {
+              "name": "主武器配件·后握把｜平衡握把底座",
+              "readiness": 30500,
+              "price": 19100
+            },
+            {
+              "name": "主武器配件·功能配件｜PERST-7蓝色激光镭指",
+              "readiness": 27300,
+              "price": 17200
+            },
+            {
+              "name": "头盔｜户外棒球帽（破损） · 听力 +10%",
+              "readiness": 6400,
+              "price": 7000
+            },
+            {
+              "name": "胸挂｜强袭战术背心 · 14格（瞄准速度 -1%）",
+              "readiness": 24600,
+              "price": 25300
+            },
+            {
+              "name": "背包｜野战徒步背包 · 24格（移动速度 -2%）",
+              "readiness": 31800,
+              "price": 29100
+            }
+          ]
+        },
+        {
+          "id": "top-secret-600000-carry",
+          "target": "绝密·航天基地｜600,000 · 多带出 → 609,300战备·45格",
+          "updatedAt": "2026-12-30T10:09:12+08:00",
+          "priceSources": [
+            {
+              "label": "DerGame 价格表（API 表格式响应，抓取 2026-12-30 10:09:12）",
+              "url": "https://dergame.cn/"
+            },
+            {
+              "label": "DerGame 战备估值（源自报更新 2026-12-29 19:36:32）",
+              "url": "https://dergame.cn/"
+            },
+            {
+              "label": "NTGame 战备门槛表（2026-11-09 核验）",
+              "url": "https://ntgame.com/delta-force/beginner-guide/"
+            },
+            {
+              "label": "DFTTK 配件兼容库（数据集 20261210-midseason-balance.1）",
+              "url": "https://dfttk.com/"
+            }
+          ],
+          "items": [
+            {
+              "name": "主武器｜K437突击步枪",
+              "readiness": 219600,
+              "price": 224300
+            },
+            {
+              "name": "主武器配件·枪口｜M7实用消音器",
+              "readiness": 36300,
+              "price": 23800
+            },
+            {
+              "name": "主武器配件·枪托｜锚点导轨后托",
+              "readiness": 35900,
+              "price": 17200
+            },
+            {
+              "name": "主武器配件·瞄具｜XCOG突击3.5倍瞄准镜",
+              "readiness": 69800,
+              "price": 14800
+            },
+            {
+              "name": "主武器配件·前握把｜折叠握把",
+              "readiness": 10400,
+              "price": 10800
+            },
+            {
+              "name": "主武器配件·后握把｜平衡握把底座",
+              "readiness": 30500,
+              "price": 19100
+            },
+            {
+              "name": "主武器配件·功能配件｜PERST-7蓝色激光镭指",
+              "readiness": 27300,
+              "price": 17200
+            },
+            {
+              "name": "头盔｜户外棒球帽（破损） · 听力 +10%",
+              "readiness": 6400,
+              "price": 7000
+            },
+            {
+              "name": "胸挂｜GIR野战胸挂 · 20格",
+              "readiness": 119800,
+              "price": 124200
+            },
+            {
+              "name": "背包｜GT1户外登山包 · 25格（移动速度 -1%）",
+              "readiness": 53300,
+              "price": 55000
+            }
+          ]
+        },
+        {
+          "id": "top-secret-780000-save",
+          "target": "绝密·潮汐监狱｜780,000 · 省钱 → 788,300战备·40格",
+          "updatedAt": "2026-12-30T10:09:12+08:00",
+          "priceSources": [
+            {
+              "label": "DerGame 价格表（API 表格式响应，抓取 2026-12-30 10:09:12）",
+              "url": "https://dergame.cn/"
+            },
+            {
+              "label": "DerGame 战备估值（源自报更新 2026-12-29 19:36:32）",
+              "url": "https://dergame.cn/"
+            },
+            {
+              "label": "九游/鹰眼 战备门槛攻略（2026-12-05）",
+              "url": "https://www.9game.cn/sjzxd/12255365.html"
+            },
+            {
+              "label": "DFTTK 配件兼容库（数据集 20261210-midseason-balance.1）",
+              "url": "https://dfttk.com/"
+            }
+          ],
+          "items": [
+            {
+              "name": "主武器｜SR-25射手步枪",
+              "readiness": 269900,
+              "price": 286200
+            },
+            {
+              "name": "主武器配件·枪口｜M7实用消音器",
+              "readiness": 36300,
+              "price": 23800
+            },
+            {
+              "name": "主武器配件·枪管｜SR25新星超长枪管",
+              "readiness": 72100,
+              "price": 24300
+            },
+            {
+              "name": "主武器配件·枪托｜锚点导轨后托",
+              "readiness": 35900,
+              "price": 17200
+            },
+            {
+              "name": "主武器配件·弹匣｜SR25 20发弹匣",
+              "readiness": 27000,
+              "price": 25000
+            },
+            {
+              "name": "主武器配件·护木｜SR-25主宰者护木",
+              "readiness": 33600,
+              "price": 26700
+            },
+            {
+              "name": "主武器配件·瞄具｜XCOG突击3.5倍瞄准镜",
+              "readiness": 69800,
+              "price": 14800
+            },
+            {
+              "name": "主武器配件·前握把｜X25U斜侧战斗握把",
+              "readiness": 33300,
+              "price": 31800
+            },
+            {
+              "name": "主武器配件·后握把｜平衡握把底座",
+              "readiness": 30500,
+              "price": 19100
+            },
+            {
+              "name": "主武器配件·功能配件｜AR轻薄握把片",
+              "readiness": 62700,
+              "price": 48200
+            },
+            {
+              "name": "头盔｜户外棒球帽（破损） · 听力 +10%",
+              "readiness": 6400,
+              "price": 7000
+            },
+            {
+              "name": "胸挂｜突击者战术背心 · 16格（移动速度 -1%）",
+              "readiness": 57000,
+              "price": 57300
+            },
+            {
+              "name": "背包｜D2战术登山包 · 24格（移动速度 -1%）",
+              "readiness": 53800,
+              "price": 52800
+            }
+          ]
+        },
+        {
+          "id": "top-secret-780000-carry",
+          "target": "绝密·潮汐监狱｜780,000 · 多带出 → 790,300战备·45格",
+          "updatedAt": "2026-12-30T10:09:12+08:00",
+          "priceSources": [
+            {
+              "label": "DerGame 价格表（API 表格式响应，抓取 2026-12-30 10:09:12）",
+              "url": "https://dergame.cn/"
+            },
+            {
+              "label": "DerGame 战备估值（源自报更新 2026-12-29 19:36:32）",
+              "url": "https://dergame.cn/"
+            },
+            {
+              "label": "九游/鹰眼 战备门槛攻略（2026-12-05）",
+              "url": "https://www.9game.cn/sjzxd/12255365.html"
+            },
+            {
+              "label": "DFTTK 配件兼容库（数据集 20261210-midseason-balance.1）",
+              "url": "https://dfttk.com/"
+            }
+          ],
+          "items": [
+            {
+              "name": "主武器｜SR-25射手步枪",
+              "readiness": 269900,
+              "price": 286200
+            },
+            {
+              "name": "主武器配件·枪口｜M7实用消音器",
+              "readiness": 36300,
+              "price": 23800
+            },
+            {
+              "name": "主武器配件·枪管｜SR25新星超长枪管",
+              "readiness": 72100,
+              "price": 24300
+            },
+            {
+              "name": "主武器配件·枪托｜锚点导轨后托",
+              "readiness": 35900,
+              "price": 17200
+            },
+            {
+              "name": "主武器配件·护木｜SR-25主宰者护木",
+              "readiness": 33600,
+              "price": 26700
+            },
+            {
+              "name": "主武器配件·瞄具｜XCOG突击3.5倍瞄准镜",
+              "readiness": 69800,
+              "price": 14800
+            },
+            {
+              "name": "主武器配件·后握把｜平衡握把底座",
+              "readiness": 30500,
+              "price": 19100
+            },
+            {
+              "name": "主武器配件·功能配件｜AR轻薄握把片",
+              "readiness": 62700,
+              "price": 48200
+            },
+            {
+              "name": "头盔｜户外棒球帽（破损） · 听力 +10%",
+              "readiness": 6400,
+              "price": 7000
+            },
+            {
+              "name": "胸挂｜GIR野战胸挂 · 20格",
+              "readiness": 119800,
+              "price": 124200
+            },
+            {
+              "name": "背包｜GT1户外登山包 · 25格（移动速度 -1%）",
+              "readiness": 53300,
+              "price": 55000
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

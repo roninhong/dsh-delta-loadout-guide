@@ -1,0 +1,146 @@
+{
+  "source": "https://orzice.com/v/info/{oid}",
+  "retrievedAt": "2026-12-25T08:38:02.266Z",
+  "items": [
+    {
+      "oid": 90,
+      "name": "DASH战术背包",
+      "grade": 3,
+      "price": 15156,
+      "type": "backpack",
+      "capacity": 20,
+      "equipmentInfo": "装备信息 背包格数 20格 军需处兑换 DASH战术背包 12级解锁 1 限购 3次 刷新 8小时 1 1 评论 （{{ commentTotal }}条） 加载中... 暂无评论 {{ (item.nickname || '?').charAt(0) }} {{ item.nickname || '匿名' }} {{ formatTime(item.create_time) }} {{ item.content }} 评论{{ commentTotal ? '(' + commentTotal + ')' : '' }} 请 登录 后发表评论 💡 温馨提示： 我们的运营成本很高，如果您有能力的话,可以通过赞助的方式支持我们的运营",
+      "sourceUrl": "https://orzice.com/v/info/90"
+    },
+    {
+      "oid": 135,
+      "name": "大型登山包",
+      "grade": 3,
+      "price": 8890,
+      "type": "backpack",
+      "capacity": 16,
+      "equipmentInfo": "装备信息 背包格数 16格 移动速度 -1% 军需处兑换 大型登山包 12级解锁 1 限购 3次 刷新 8小时 2 评论 （{{ commentTotal }}条） 加载中... 暂无评论 {{ (item.nickname || '?').charAt(0) }} {{ item.nickname || '匿名' }} {{ formatTime(item.create_time) }} {{ item.content }} 评论{{ commentTotal ? '(' + commentTotal + ')' : '' }} 请 登录 后发表评论 💡 温馨提示： 我们的运营成本很高，如果您有能力的话,可以通过赞助的方式支持我",
+      "sourceUrl": "https://orzice.com/v/info/135"
+    },
+    {
+      "oid": 249,
+      "name": "GA野战背包",
+      "grade": 3,
+      "price": 22500,
+      "type": "backpack",
+      "capacity": 20,
+      "equipmentInfo": "装备信息 背包格数 20格 军需处兑换 GA野战背包 12级解锁 1 限购 3次 刷新 8小时 1 1 1 评论 （{{ commentTotal }}条） 加载中... 暂无评论 {{ (item.nickname || '?').charAt(0) }} {{ item.nickname || '匿名' }} {{ formatTime(item.create_time) }} {{ item.content }} 评论{{ commentTotal ? '(' + commentTotal + ')' : '' }} 请 登录 后发表评论 💡 温馨提示： 我们的运营成本很高，如果您有能力的话,可以通过赞助的方式支持我们的运营",
+      "sourceUrl": "https://orzice.com/v/info/249"
+    },
+    {
+      "oid": 577,
+      "name": "雨林猎手背包",
+      "grade": 3,
+      "price": 19665,
+      "type": "backpack",
+      "capacity": 21,
+      "equipmentInfo": "装备信息 背包格数 21格 军需处兑换 雨林猎手背包 12级解锁 1 限购 3次 刷新 8小时 1 1 1 评论 （{{ commentTotal }}条） 加载中... 暂无评论 {{ (item.nickname || '?').charAt(0) }} {{ item.nickname || '匿名' }} {{ formatTime(item.create_time) }} {{ item.content }} 评论{{ commentTotal ? '(' + commentTotal + ')' : '' }} 请 登录 后发表评论 💡 温馨提示： 我们的运营成本很高，如果您有能力的话,可以通过赞助的方式支持我们的运营",
+      "sourceUrl": "https://orzice.com/v/info/577"
+    },
+    {
+      "oid": 596,
+      "name": "3H战术背包",
+      "grade": 3,
+      "price": 15960,
+      "type": "backpack",
+      "capacity": 18,
+      "equipmentInfo": "装备信息 背包格数 18格 移动速度 -1% 军需处兑换 3H战术背包 12级解锁 1 限购 3次 刷新 8小时 1 1 评论 （{{ commentTotal }}条） 加载中... 暂无评论 {{ (item.nickname || '?').charAt(0) }} {{ item.nickname || '匿名' }} {{ formatTime(item.create_time) }} {{ item.content }} 评论{{ commentTotal ? '(' + commentTotal + ')' : '' }} 请 登录 后发表评论 💡 温馨提示： 我们的运营成本很高，如果您有能力的话,可以通过赞助的方式",
+      "sourceUrl": "https://orzice.com/v/info/596"
+    },
+    {
+      "oid": 83,
+      "name": "MAP侦察背包",
+      "grade": 4,
+      "price": 28638,
+      "type": "backpack",
+      "capacity": 24,
+      "equipmentInfo": "装备信息 背包格数 24格 军需处兑换 MAP侦察背包 17级解锁 1 限购 1次 刷新 24小时 2 2 特勤处制造 MAP侦察背包 1级防具台 1 制造时间 12小时 1 评论 （{{ commentTotal }}条） 加载中... 暂无评论 {{ (item.nickname || '?').charAt(0) }} {{ item.nickname || '匿名' }} {{ formatTime(item.create_time) }} {{ item.content }} 评论{{ commentTotal ? '(' + commentTotal + ')' : '' }} 请 登录 后发表评论 💡 温馨提示： 我",
+      "sourceUrl": "https://orzice.com/v/info/83"
+    },
+    {
+      "oid": 170,
+      "name": "野战徒步背包",
+      "grade": 4,
+      "price": 29190,
+      "type": "backpack",
+      "capacity": 24,
+      "equipmentInfo": "装备信息 背包格数 24格 移动速度 -2% 军需处兑换 野战徒步背包 17级解锁 1 限购 1次 刷新 24小时 1 2 1 特勤处制造 野战徒步背包 1级防具台 1 制造时间 12小时 1 评论 （{{ commentTotal }}条） 加载中... 暂无评论 {{ (item.nickname || '?').charAt(0) }} {{ item.nickname || '匿名' }} {{ formatTime(item.create_time) }} {{ item.content }} 评论{{ commentTotal ? '(' + commentTotal + ')' : '' }} 请 登录 后发表评论 \ud83d",
+      "sourceUrl": "https://orzice.com/v/info/170"
+    },
+    {
+      "oid": 199,
+      "name": "DRC先进侦察胸挂",
+      "grade": 4,
+      "price": 85595,
+      "type": "chestRig",
+      "capacity": 17,
+      "equipmentInfo": "装备信息 背包格数 17格 特勤处制造 DRC先进侦察胸挂 1级防具台 1 制造时间 8小时 1 1 刷新容器 放射性储物箱 航空箱 评论 （{{ commentTotal }}条） 加载中... 暂无评论 {{ (item.nickname || '?').charAt(0) }} {{ item.nickname || '匿名' }} {{ formatTime(item.create_time) }} {{ item.content }} 评论{{ commentTotal ? '(' + commentTotal + ')' : '' }} 请 登录 后发表评论 💡 温馨提示： 我们的运营成本很高，如果您有能力的话,可以通",
+      "sourceUrl": "https://orzice.com/v/info/199"
+    },
+    {
+      "oid": 226,
+      "name": "突击者战术背心",
+      "grade": 4,
+      "price": 54261,
+      "type": "chestRig",
+      "capacity": 16,
+      "equipmentInfo": "装备信息 背包格数 16格 移动速度 -1% 特勤处制造 突击者战术背心 1级防具台 1 制造时间 8小时 1 刷新容器 航空箱 放射性储物箱 评论 （{{ commentTotal }}条） 加载中... 暂无评论 {{ (item.nickname || '?').charAt(0) }} {{ item.nickname || '匿名' }} {{ formatTime(item.create_time) }} {{ item.content }} 评论{{ commentTotal ? '(' + commentTotal + ')' : '' }} 请 登录 后发表评论 💡 温馨提示： 我们的运营成本很高，如果您有能力的",
+      "sourceUrl": "https://orzice.com/v/info/226"
+    },
+    {
+      "oid": 289,
+      "name": "GT1户外登山包",
+      "grade": 4,
+      "price": 53625,
+      "type": "backpack",
+      "capacity": 25,
+      "equipmentInfo": "装备信息 背包格数 25格 移动速度 -1% 军需处兑换 GT1户外登山包 17级解锁 1 限购 1次 刷新 24小时 3 2 3 特勤处制造 GT1户外登山包 1级防具台 1 制造时间 12小时 1 评论 （{{ commentTotal }}条） 加载中... 暂无评论 {{ (item.nickname || '?').charAt(0) }} {{ item.nickname || '匿名' }} {{ formatTime(item.create_time) }} {{ item.content }} 评论{{ commentTotal ? '(' + commentTotal + ')' : '' }} 请 登录 后发表",
+      "sourceUrl": "https://orzice.com/v/info/289"
+    },
+    {
+      "oid": 332,
+      "name": "D2战术登山包",
+      "grade": 4,
+      "price": 51660,
+      "type": "backpack",
+      "capacity": 24,
+      "equipmentInfo": "装备信息 背包格数 24格 移动速度 -1% 军需处兑换 D2战术登山包 17级解锁 1 限购 1次 刷新 24小时 3 5 1 特勤处制造 D2战术登山包 1级防具台 1 制造时间 12小时 1 评论 （{{ commentTotal }}条） 加载中... 暂无评论 {{ (item.nickname || '?').charAt(0) }} {{ item.nickname || '匿名' }} {{ formatTime(item.create_time) }} {{ item.content }} 评论{{ commentTotal ? '(' + commentTotal + ')' : '' }} 请 登录 后发表评论",
+      "sourceUrl": "https://orzice.com/v/info/332"
+    },
+    {
+      "oid": 398,
+      "name": "强袭战术背心",
+      "grade": 4,
+      "price": 24080,
+      "type": "chestRig",
+      "capacity": 14,
+      "equipmentInfo": "装备信息 背包格数 14格 瞄准速度 -1% 特勤处制造 强袭战术背心 1级防具台 1 制造时间 8小时 1 刷新容器 航空箱 放射性储物箱 评论 （{{ commentTotal }}条） 加载中... 暂无评论 {{ (item.nickname || '?').charAt(0) }} {{ item.nickname || '匿名' }} {{ formatTime(item.create_time) }} {{ item.content }} 评论{{ commentTotal ? '(' + commentTotal + ')' : '' }} 请 登录 后发表评论 💡 温馨提示： 我们的运营成本很高，如果您有能力的话",
+      "sourceUrl": "https://orzice.com/v/info/398"
+    },
+    {
+      "oid": 576,
+      "name": "GIR野战胸挂",
+      "grade": 4,
+      "price": 121663,
+      "type": "chestRig",
+      "capacity": 20,
+      "equipmentInfo": "装备信息 背包格数 20格 特勤处制造 GIR野战胸挂 1级防具台 1 制造时间 8小时 1 3 2 刷新容器 放射性储物箱 航空箱 评论 （{{ commentTotal }}条） 加载中... 暂无评论 {{ (item.nickname || '?').charAt(0) }} {{ item.nickname || '匿名' }} {{ formatTime(item.create_time) }} {{ item.content }} 评论{{ commentTotal ? '(' + commentTotal + ')' : '' }} 请 登录 后发表评论 💡 温馨提示： 我们的运营成本很高，如果您有能力的话,可以通",
+      "sourceUrl": "https://orzice.com/v/info/576"
+    },
+    {
+      "oid": 603,
+      "name": "生存战术背包",
+      "grade": 4,
+      "price": 50635,
+      "type": "backpack",
+      "capacity": 28,
+      "equipmentInfo": "装备信息 背包格数 28格 军需处兑换 生存战术背包 17级解锁 1 限购 1次 刷新 24小时 3 2 1 特勤处制造 生存战术背包 1级防具台 1 制造时间 12小时 1 2 评论 （{{ commentTotal }}条） 加载中... 暂无评论 {{ (item.nickname || '?').charAt(0) }} {{ item.nickname || '匿名' }} {{ formatTime(item.create_time) }} {{ item.content }} 评论{{ commentTotal ? '(' + commentTotal + ')' : '' }} 请 登录 后发表评论 💡 温馨提示：",
+      "sourceUrl": "https://orzice.com/v/info/603"
+    }
+  ]
+}
